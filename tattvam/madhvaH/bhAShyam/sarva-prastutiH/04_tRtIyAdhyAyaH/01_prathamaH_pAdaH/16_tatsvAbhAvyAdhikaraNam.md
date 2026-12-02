@@ -25,6 +25,15 @@ title = "१६ तत्स्वाभाव्याधिकरणम्"
 
 यथा जीवः परं ब्रह्म ब्रह्मेदं जगदित्यपीति’ ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**The attaining (to the state of another) consists in attaining to a state similar to that of another, on account of this being possible (reasonable).**
+
+The attaining to the state of smoke, etc., is only entering into smoke and other things, to go when they go, to stop where they stop, and so on. For it is not possible that one should attain to a state of absolute indentity with another; nor can it be attaining to the rank of smoke, etc. This is also said in the Gâruda; "The attaining to the state of being smoke, etc., is but moving along with them (when they) are in motion, stopping while they stop, entering into them and becoming as light, etc., as they are. For it is not admitted by the wise that one becomes another or, attains to the rank of another; and (any celestial) rank is only to be reached by (superior) knowledge; consequently it cannot be obtained by works. By participating in their character, it is just possible to speak of them as being indentical (non-different), just as the soul is called the Supreme Brahman, and Brahman this world."
+
+It seems that the soul that has once attained to Svarga by virtue of his sacrificial acts takes a long time to enter into a body after he starts from Svarga; and, as he has to pass, and stay at, many stages on the way, that may occupy him all the time till the end of Brahmakalpa. To remove this doubt the Sutrakara says:
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 अवसितोऽवाग्गतिविशेषविचारः । या पुनरसौ पुण्यवतां पुनरागतिरगादि तत्प्रकारोऽयमतः प्रपञ्च््यते । ‘तस्मिन्यावत्सम्पातमुषित्वाऽथैतमेवाध्वानं पुनर्न निवर्तन्ते यथैतमाकाशमाकाशाद्वायुं वायुर्भूत्वा धूमो भवति’ इत्यादिना विचार्यते । किं मुख्यत एव किंवा तत्पदाप्तिरथवा तत्सादृश्या-पत्तिरिति । तत्र तावन्मुख्यत इति प्राप्तम् । तथा श्रुतेरेव । न च युक्तिविरोधमात्रेण श्रुतपरित्यागो युक्तः श्रुतिशरणानाम् । विरोधे युक्तेर्दुर्बलत्वात् । अथाप्यदृष्टत्वान्न साक्षादन्यस्यान्यभाव इत्याग्रहिष्ट । अस्तु तर्हि सञ्चितपुण्यस्य तस्य यथाक्रमं चरतो धूमाद्यभिमानिदेवतापदप्राप्तिर्धूमादिभावः । अन्यथा श्रुतिवैयर्थ्यात् । न च तत्सादृश्यभावमात्रेण तद्भावापत्तिश्रुतेरर्थवत्त्वं कल्प्यम् । अगतिकत्वा-त्तत्कल्पनाया इत्यत आह ॥ ॐ तत्स्वाभाव्यापत्तिरुपपत्तेः ॐ ॥ धूमादिषु प्रविश्य तद्गतौ गतिः स्थितौ स्थितिरादिशब्दाल्लघुत्वं पृथगभिमानाभावश्चेति तत्स्वाभाव्यापत्तिरेव तद्भावापत्तिः । तस्य धूमादेः स्वभावसदृशः स्वभावो यस्य स ‘तत्स्वभावः’ । गजमुख इतिवत् । तत्स्वभावता ‘तत्स्वाभाव्यं’ तदापत्तिस्तत्सादृश्यापत्तिरित्यर्थः । न ह्यन्यस्यान्यभावो युज्यते । न च मृदो घटभावेऽप्यमृद्भावः, मृद्घट इति प्रतीतेः । न च मृदन्यो घटो भवति । न चान्यस्यान्यभाव श्रुतः । न च तत्पदप्राप्तिस्तस्य कर्मिणो युज्यते । विद्यागम्यत्वात्तस्य । ब्रह्मदर्शिनां हि जीवन्मुक्तानां पदप्राप्तिर्गम्यते । तत्परतो मुक्तिश्रवणात् । ईषत्सादृश्येऽप्यभेदोक्तिर्युज्यते । तदाह– ‘एकदेश’ इत्यादि । एकदेशस्वभावसादृश्येन भेदरहिता वाग्युज्यते । यथाऽत्यन्तविलक्षणो जीवः किञ्चित्सादृश्यात्परमात्मेत्युच्यते । श्रुतियुक्त्यनुभवसम्प्रतिपत्तिबलादयं दृष्टान्त उपात्तः ।

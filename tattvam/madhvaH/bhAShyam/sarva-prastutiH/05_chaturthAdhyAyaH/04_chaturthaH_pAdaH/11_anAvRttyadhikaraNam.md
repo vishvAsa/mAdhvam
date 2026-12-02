@@ -33,6 +33,19 @@ title = "११ अनावृत्त्यधिकरणम्"
 
 श्रीमद्ब्रह्मसूत्रभाष्ये चतुर्थाध्यायस्य चतुर्थः पादः ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+***(Of the released there is)* no *returning, according to the Word,* no *returning, according to the Word.***
+
+“(He who thus spends the whole of his life time attains to the world of Brahman) and he does not return, does not return.” (Ch. VIII. 15. 1). “(In the world of Vishnu he attains to immortality and) having obtained all the blessings wished for enjoys them for ever, enjoys them for ever, enjoys them for ever (AA. II. 5. 1-15).” From these and other Srutis, (non-return of the released to the corporeal existence becomes established).
+
+Reverence be to Vishnu who is perfect in all excellences, wisdom, bliss, etc., who is my preceptor, who is always and in every way most beloved of me.
+
+Of (the god) Vāyu (the Lord of breaths) whose three blessed forms are distinctly spoken of in the words of the Vedas, whose essence is pure strength and wisdom, is the support and activity of the world, is highly worshipful, and is ordained to manifest itself only thus (*i.e.*, without any diminution of power, etc., in his avataras),—of such Vāyu the first manifestation is that which bore the words of Rama (to Sita); the second, that which proved the ruin of (the Kuru) forces; and the third is Madhwa by whom indeed this Bhashya is produced showing the Supremacy of Hari.
+
+[The eternally blessed and perfect Hari be ever gracious to me; reverence to Him, reverence to the Glorious Lord Vishnu.]
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 स्थानान्तरेभ्य इव तस्माद्यदा कदाचिदपि नैवावृत्तिः शङ्कनीयेत्याह– अनावृत्तिः शब्दादनावृत्तिः शब्दात् ॥ ‘स खल्वेवं वर्तयन्यावदायुषं ब्रह्मलोकमभिसम्पद्यते । न च पुनरावर्तते न च पुनरावर्तते,’ ‘स एवं विद्वानस्माच्छरीरभेदादूर्ध्वम् उत्क्रम्यामुष्मिन्स्वर्गे लोके सर्वान्कामानाप्त्वाऽमृतः समभव-त्समभवत्’ ‘यो वा एतामेवं वेदापहत्य पाप्मानमन्ते स्वर्गे लोके ज्येये प्रतितिष्ठति प्रतितिष्ठति’ इत्यादिश्रुतिभ्यः । अत्र सम्भवो भोगः । श्रीमन्महैतरेयोपनिषद्भाष्ये च– ‘‘स्वरानन्दो विष्णुरत्रग इति स्वर्गलोको विष्णुलोकः । अमृतः सन्सर्वान्कामानाप्त्वा तानेव सर्वान्कामान्समभवद् अनुभवति । अपेक्षितवस्तुस्वीकार आप्तिः । सम्भवो भोगः । ‘तां समभवत्ततो मनुष्या अजायन्त’ इत्यादिवत् । मुक्त्यनन्तरमेव ह्यनुपचरितसर्वकामावाप्तिः । मुख्य एव चार्थः स्वीकार्यः । अमुक्तानां विष्णुलोकगमनेऽपि न सर्वकामावाप्तिः । जयविजयादीनामप्रियदर्शनात् । अतोऽमृतः सन्सर्वान्कामानाप्त्वेत्यर्थः ।
@@ -401,3 +414,13 @@ title = "११ अनावृत्त्यधिकरणम्"
 ॥ इति चतुर्थाध्यायस्य चतुर्थः पादः ॥
 
 ॥ इति चतुर्थाध्यायः समाप्तः ॥
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+मुक्तस्यानावृत्तिपुनरावृत्तिः नास्ति । कुतः शब्दात् "न च पुनरावर्तते’ इति (छां.८-१५-१) श्रुतेरित्यर्थः ।
+द्विरुक्तिरुक्तार्थस्यैवमेवेत्यवधारणार्था ।
+मन्मानसाम्बुजस्थेन हरिणा चेक्षयाञ्जसा ।
+भूतिदायकया कृष्णः प्रीयतां कमलालयः ॥
+इति श्रीमत्परमहंसपरिव्राजकाचार्याणां श्रीमद्रघुनाथतीर्थपुज्यपादानां शिष्येण जगन्नाथयतिना कृतायां ब्रह्मसूत्रदीपिकायां चतुर्थाध्यायस्य चतुर्थः पादः ॥ ४ ॥
+</details>
+

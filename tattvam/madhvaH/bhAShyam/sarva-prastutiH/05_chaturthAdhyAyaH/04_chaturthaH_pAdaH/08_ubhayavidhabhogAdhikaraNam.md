@@ -13,6 +13,13 @@ title = "०८ उभयविधभोगाधिकरणम्"
 
 अशरीरो वाव तदा भवत्यशरीरं वाव सन्तं न प्रियाप्रिये स्पृशतो याभ्यां ह्येष उन्मथ्यत’ इत्येवं कौण्ठरव्यश्रुतावाह हि ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**Badari considers that the released have no physical frame (and their enjoyment proceeds with the essentially intelligent body); for Scripture speaks to that effect.**
+
+Badari says that except one of pure intelligence, the released have no other body; for it is said in the Kauntharavya Sruti thus: "Indeed he then becomes destitute of body; and him that is without a body, pleasure and pain do not touch, with which indeed this embodied being is afflicted."
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 मुक्तानां प्राकृतदेहोऽस्ति वा न वेत्याकाङ्क्षायामुच्यते– अभावं बादरिराह ह्येवम् ॥ स्वतः प्राकृतदेहस्याभावं बादरिः । अवरेषामिच्छयाऽपि न भवतीति च । तेषामिच्छाया एवाभावात् । भोगस्याल्पीयस्त्वेन तदर्थं शरीरान्तरस्यानपेक्ष्यत्वात् । ‘न प्रियाप्रिये स्पृशत’ इत्यत्र प्राकृत-प्रियास्पृष्टिरभिप्रेता । ‘याभ्यां ह्येष उन्मथ्यत’ इति वाक्यशेषात् । तेन ह्यनित्यत्वादिनोन्माथो भवति । अन्यथा बहुप्रमाणविरोधाच्च ॥
@@ -67,11 +74,25 @@ title = "०८ उभयविधभोगाधिकरणम्"
 
 ॐ भावं जैमिनिर्विकल्पाम्नानात् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+।
+
+प्राकृतदेहाभावमङ्गीकृत्य चिन्मात्रदेहेन मुक्तस्य भोगोऽस्ति । एवं बादरिराचार्यो मन्यते । कुतः हि यस्मात् । अभावं प्राकृतशरीराभावम् । "अशरीरो वाव’ इति (कौण्ठरव्य) श्रुतिराह । तस्मादित्यर्थः ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ भावं जैमिनिर्विकल्पाम्नानात् ॐ ॥ ११ ॥
 
 ‘स वा एष एवंवित्परमभिपश्यत्यभिशृृणोति ज्योतिषैव रूपेण चिता वाऽचिता वा नित्येन वाऽनित्येन वाऽथाऽनन्दी ह्येवैष भवति नानानन्दं कञ्चिदुपस्पृशति’ इत्यौद्दालकश्रुतौ विकल्पाम्नानादन्यदेहस्यापि भावं जैमिनिर्मन्यते ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**Gaimini asserts the existence of a physical body (too), on account of alternatives declared (in the Sruti).**
+
+Gaimini thinks that there is also the other body (i.e., other than the body consisting of pure intelligence) in the case of the released as optional assumption of such a body is spoken of in the Uddalaka Sruti thus: "He who thus knows the Supreme Lord, when released, sees Him, hears Him distinctly, with a lustrous body consisting only of intelligence or non-intelligent matter (Suddhasatva), everlasting or temporary; and thereby he becomes simply blessed and blessed only, and nothing that is not blissful touches him."
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -105,11 +126,25 @@ title = "०८ उभयविधभोगाधिकरणम्"
 
 ॐ द्वादशाहवदुभयविधं बादरायणोऽतः ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+जैमिनिः मुक्तानां भावं चिन्मात्रतिरिक्तदेहसद्भावं मन्यते । कुतः विकल्पाम्नानात् विकल्पस्योभयविधदेहस्याम्नानात् । चितावाऽचिता (उद्दालक) श्रुत्या प्रतिपादनादित्यर्थः ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ द्वादशाहवदुभयविधं बादरायणोऽतः ॐ ॥ १२ ॥
 
 यथा द्वादशाहः क्रत्वात्मकः सत्रात्मकश्च भवति । एवं मुक्तभोगो बाह्यशरीर-कृतश्चिन्मात्रकृतश्च भवति’ इति बादरायणो मन्यते ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**Hence (i.e., on account of both being facts as stated in Scripture) Badarayana accepts both the views, as in the case of the twelve days' sacrifice.**
+
+Just as the sacrifice extending over twelve days may be an (Ahina) Kratu as well as a Satrayaga, in the same way the enjoyment of blessings by the released may take place by means of an external body as well as by the body of pure intelligence identical with (each) self. Thus Badarayana judges.
+
+And there is also reason (as shown below).
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -147,6 +182,11 @@ title = "०८ उभयविधभोगाधिकरणम्"
 
 ॐ तन्वभावे सन्ध्यवदुपपत्तेः ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+बादरायणः उभयविधं प्राकृतदेहभावाभावाख्यम् । मतं स्वमतं मन्यते । कुतः अतः प्रमाणसद्भावात् । कथमेतद्युज्यते । द्वादशाहवत् यथा द्वादशाहात्कः क्रतुरहीनसत्रोभयात्मकः तथैवेत्यर्थः ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 उपपत्तिश्च
@@ -154,6 +194,13 @@ title = "०८ उभयविधभोगाधिकरणम्"
 ॥ ॐ तन्वभावे सन्ध्यवदुपपत्तेः ॐ ॥ १३ ॥
 
 सन्ध्यं स्वप्नः । ‘सन्ध्यं तृतीयं स्वप्नस्थानम्’ इति श्रुतेः ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**In the absence of an external body, it (the experience or enjoyment) may arise as in the Sandhya (the state of dreaming).**
+
+Sandhya is the state of dreaming as may be seen from the explanation given in the Sruti: "Sandhya is the third state, viz., of dreaming" (Bri. VI-3-9).
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -195,6 +242,16 @@ title = "०८ उभयविधभोगाधिकरणम्"
 
 ॐ भावे जाग्रद्वत् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+सन्ध्यवत् यथा स्वप्नावस्थायां बाह्यदेहाभावेऽपि भोगसम्बन्ध; तद्वन्मुक्तावपि । तन्वभावेऽपि प्राकृतदेहाभावेऽपि । उपपत्तेः भोगस्य युक्तत्वात् देहाभावपक्षो युज्यत इत्यर्थः ।
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : अत इति मतद्वयोक्तप्रमाणपरामर्शः । उभयविधं मुक्तानां देहभावा-भावाष्यं प्रागुक्तमुभयविधं बादरायणः स्वमतं मन्यते । कुतः । अतः उभयोरपि प्रमाण-त्वादित्यर्थः । विरुद्धं कथं स्वमतमत उक्तम् द्वादेशेति । यथा द्वादशाहाख्ययागस्य कतुत्वं सत्रत्वं च यजमानेच्छया एकानेकयजमानत्वाभ्यामविरुद्धम् । तथा मुक्तानामिच्छया देहभावाभावौ न विरुद्धाविति । अत्र भाष्ये कतुशब्दोऽहर्गणाख्याहीनपर इति गुरुषादाः । तदुक्तं तत्त्वप्रदीपे । कतुरित्यहीनो विवक्ष्यते । अहीनैकाहेष्वस्य श्रेष्ठत्वादत्र कृतशब्दः प्रयुक्तः । तथा च श्रुतिः "श्रेष्ठयज्ञो वा एष यत् द्वादशाह" इत्यादि । तेन कस्यचिन्मीमांसाविरोधप्रलापाऽनवकाशः ॥ नन्वेवमविरोधेऽपि देहाभावे कथं भोग इत्यत आह । तंत्र : तन्वभावे मुक्तौ बाह्यदेहाभावेऽप्युपपत्तेः । भोगस्येति शेषः । कथं । संध्यवत् । स्वप्नावस्थायां देहाभिमानाभावेऽपि यथा भोगस्तथेति । अभिमानस्याभावसाम्यात् । स्वामार्थानां सत्यत्वोक्तेरिति भावः ॥ देहभावे तु सुतरां भोगो युक्त इत्याह । तंत्र : यथा जाग्रद्दशायां देहभावे भोगस्तथा मुक्तावपि देहभावे भोगो युक्त इत्यर्थः । देहसत्त्वपक्षे भोगायोगाभावादयं योगोऽवक्तुं शक्य इति चेन्न । "प्रदीपवदि"ति वक्ष्यमाणदोषनिरासप्रस्तावार्थत्वादस्य । अन्यथैतद्विषयता तस्य न ज्ञायेतेति भावः ॥ देह-भावे दुःखभोगोऽपि स्यादत आह ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ भावे जाग्रद्वत् ॐ ॥ १४ ॥
@@ -208,6 +265,13 @@ title = "०८ उभयविधभोगाधिकरणम्"
 स्वेच्छया वा शरीराणि तेजोरूपाणि कानिचित् ।
 
 स्वीकृत्य जागरितवद्भुक्त्वा त्यागः कदाचन’ इति ॥ १४ ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**When the external body is present, (i.e., is assumed by the Mukta at his will) (the enjoyment may take place) as in the state of wakefulness.**
+
+And this is said in the Brahmavaivarta: "Just as the experience (of pleasure, etc.) rises without any reference to a body in those that are in the state of dreaming; so also in heaven the experience of bliss may arise without an external body; or at their will the released may assume different bodies of lustrous character and cast them off after having enjoyed certain blessings as in the state of wakefulness."
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -259,11 +323,25 @@ title = "०८ उभयविधभोगाधिकरणम्"
 
 ॐ प्रदीपवदावेशस्तथा हि दर्शयति ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+जाग्रद्वत् यथा जाग्रदवस्थायाम् । देहसद्भावेऽपि गोगसम्भवः । तद्वन्मुक्तावपि । भावे प्राकृतदेहसद्भावेऽपि भोगो यज्यत इत्यर्थः ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ प्रदीपवदावेशस्तथा हि दर्शयति ॐ ॥ १५ ॥
 
 शरीरमनुविश्यापि तत्प्रकाशयन्तः पुण्यानेव भोगाननुभवन्ति न तु दुःखादीन् । यथा प्रदीपो दीपिकादिषु प्रविष्टस्तत्स्थं तैलाद्येव भुङ्क्ते न तु कार्ष्ण्यादि । ‘तीर्णो हि तदा सर्वाञ्छोकान्हृदयस्य, भवति’ इति हि दर्शयति ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**Their entering into a body is like the presence of the flame (in the wick), (is only for the enjoyment of blessings); for scripture shows that**
+
+Though they enter a body, they light it up (with their own lustre) and enjoy only blessings that are the results of virtues (practised after the sight of Brahman); and are never liable to the experience of miseries, etc., just as the lustrous flame in a lamp, etc., consumes only the oil, etc., in it but not the soot, etc. For the Sruti declares thus: "For then, indeed, the soul has got over all miseries and become directly related to the Lord who is seated in the heart of all" (Bri. VI-3-22).
+
+And it should not be supposed that the above statement refers to him that has attained to Svarga and other regions, on the strength of such texts as: "In the world of Svarga there is no fear whatever" (Kath I-12). For
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -308,3 +386,57 @@ title = "०८ उभयविधभोगाधिकरणम्"
 
 
 [Load More](javaऽcriptःvoid(0))
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+प्रदीपवत् यथा प्रदीपस्य दीपिकादिप्रवेशः तद्गततैलादिभोगः कार्ष्ण्याद्यभोगश्च । तद्वन्मुक्तानामावेशः जडशरीरप्रवेशः । तत्र साधुभोगानुभवः दुःखाद्यननुभवश्चास्ति । कुतः हि यस्मात् । "तीणरे हि’ इति (बृ.६-३-२२) श्रुतिः । तथा दर्शयति तथा प्रतिपादयति । तस्मादित्यर्थः ।
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : मुक्तानामावेशः शुद्धप्रकृतिमयज्योतीरूपबाह्यदेहप्रवेशः प्रदीपवत् प्रदीपाय दीपिकावेश इव । यथा प्रदीपो दीपिकविष्टः सन् तत्स्थतैलाद्येव भुङ्क्ते । न काष्र्यादि । तथा मुक्तो जडदेहं प्रविष्टोऽपि न दुःखं भुङ्क्ते । किं तु सुखमेव । कुतः । "तीर्णो हि तदा सर्वांश्छोकान् हृदयस्य भवती" ति श्रुति स्तथा मुक्तौ दुःखाभावं दर्शयति हि यतोऽत इति । यथा दीपो दीपिकां प्रकाशयन्नेव तैलादि भुङ्क्ते । तथा मुक्तोऽपि जडदेहं प्रकाशयन्नेव सुखं भुङ्क्ते नं तु तद्देहध्र्मेसंस्पृष्ट इति च बोतनाय प्रदीपद्दष्टांतोक्तिः ॥ "तीर्णो ही" ति वाक्यं स्वर्गस्त्यपरं किं न स्याथ्दत आह । तंत्र : स्वाप्ययः सुप्तिः । संपत्तिर्मुक्तिः । अन्यतरशब्दोऽत्रोभयपरः । "तीर्णो ही" ति वाक्यं सुप्तिमुक्त्युभयपरम् । न स्वर्गविषयम् । कुतः । हि यस्मादाविष्कृतं तदुभयविषयत्वमस्य वाक्यस्य विस्पष्टमत इत्यर्थः । "अत्र पितामहपितामहपिता भवत्यनन्वागतं
+</details>
+
+## ॐ स्वाप्ययसम्पत्त्योरन्यतरापेक्षमाविष्कृतं हि ॐ
+
+## **सूत्रभाष्यम्**
+
+॥ ॐ स्वाप्ययसम्पत्त्योरन्यतरापेक्षमाविष्कृतं हि ॐ॥ १६॥
+
+सुप्तौ मोक्षे वा तदुच्यते । ‘अत्र पितापिता भवत्यनन्वागतं पुण्येनानन्वागतं पापेन' इत्याद्याविष्कृतत्वात् । ब्रह्मवैवर्ते च-  
+ज्योतिर्मयेषु देहेषु स्वेच्छया विश्वमोक्षिणः । भुञ्जते सुसुखान्येव न दुःखादीन् कदाचन ।।  
+तीर्णा हि सर्वशोकास्ते पुण्यपापादिवर्जिताः । सर्वदोषनिवृत्तास्ते गुणमात्रस्वरूपिणः ।। इति ।।16।।  
+।। इति उभयविधभोगाधिकरणम् ।।8।।
+
+<details><summary>Subba Rau (English)</summary>
+
+**(The scriptural passage) has reference to either of the two states of sleep and release; for (this) is evident.**
+
+The text quoted above: "For then indeed, etc." refers either to the state of deep sleep or release; (and accordingly) the text speaks of that (crossing the Samsara, i.e., wordly existence). This is made manifest by the complementary passage thus: "Here (during this state) (the soul) being in the embrace of the Lord, the father ceases to be father; the mother ceases to be mother...... he is not pursued by virtue, he is not pursued by sin (Bri. VI-3-22)." The Brahmavaivarta says: "Those that have attained the final release (from corporeal existence), assume of their own accord luminous bodies and through them enjoy only pure pleasures and are never subject to miseries, etc. For they are rid of all miseries, as well as all undesirable merit together with demerit; and they are freed from all defects and consist only of intelligent essence, bliss, etc."
+</details>
+
+<details><summary>त्रिविक्रमपण्डिताचार्यः (तत्त्वप्रदीपः)</summary>
+
+स्वाप्ययसम्पत्त्योरन्यतरापेक्षमाविष्कृतं हि ॥
+
+सुप्तौ मोक्षे वा तदुच्यते ।
+अत्र पिताऽपिता भवत्यनन्वागतं पुण्येनानन्वागतं पापेनेत्याद्याविष्कृतत्वात् ॥
+
+ब्रह्मवैवर्ते च-- ज्योतिर्मयेषु देहेषु स्वेच्छया विश्वमोक्षिणः । भुञ्जते सुसुखान्येव न दुःखादीन्कदाचन ॥
+
+तीर्णा हि सर्वशोकांस्ते पुण्यपापादिवर्जिताः ।
+सर्वदोषनिवृत्तास्ते गुणमात्रस्वरुपिण इति ॥
+
+॥ इत्युभयविधभोगाधिकरणम् ॥ ६ ॥
+
+शरीराणामेव यथायोग्यं तद्धर्मयोग इत्येतदाह--तत्प्रकाशयन्तो न दुःखादीनिति । ज्योतिर्मयेष्वपि तेषु शरीरेषु प्राकृतत्वसामान्यात् दुःखायतनत्वं सम्भाव्यं मन्येरन्निति दीपिकायां सम्भवदपि कार्ष्ण्यं यथा न प्रदीपो भुङ्क्त इति । यद्यपि तेषां बहुरुपत्वेन चित्सुखात्मकैरनेकैर्देहैस्सुलभ एवातिबहुलो भोगः , तथाऽपि वश्यप्रकृतीनां वैचित्र्यकौतुकवता शरीरयोगेन च सुशक इति गुण एव । हृदयस्य भवति हृदयनाद्धृदयो भगवान् , तस्यैव भवति स्वदृष्ट्याऽपीत्यर्थः ॥ ॥ छ ॥
+
+"स्वर्गे लोके न भयं किञ्चनास्ति न तत्र त्वं न जरया बिभेति । उभे तीर्त्वाऽशनायापिपासे शोकातिगो मोदते स्वर्गलोक "इति स्वर्गे शोकाद्यभावश्रवणात्तत्रस्थस्यैतच्छोकतरणमिति चेन्न । स्वाप्ययेत्यादिसूत्रम् ॥ सुप्तौ मोक्षे च "तीर्णो ही "त्यादिशोकतरणमुच्यते । "अत्र पिताऽपिता भवति माताऽमाता लोका अलोका देवा अदेवा वेदा अवेदा "इत्याद्युक्त्वा "अनन्वागतं पुण्येनानन्वागतं पापेने "ति दर्शितत्वात् । जन्ममृत्यादिदं पुण्यं वर्जितं विवक्षितं , मोक्षे ब्रह्मदर्शिकृतमल्पमपि पुण्यं भूरिभोगप्रदमनन्तकालीनं च भवति । उक्तो बृहदारण्यकभाष्ये च सूत्रार्थः "तीर्णो हि तदे " त्यादिश्रुत्यर्थविवेके--"सुषुप्तिमोक्षोभयविवक्षयैव तद्वचनमिति भगवताऽप्युक्तं ’ स्वाप्ययसम्पत्त्योरन्यतरापेक्षमाविष्कृतं ही ’ ति । उभयापेक्षमित्युक्त मोक्षस्थसुषुप्तिरित्यपि १ मन्दस्याऽशङका स्यात् , अतो मोक्षे सुप्तिरेव नास्तीति पा.४]ब्रह्मसूत्रभाष्यम्
+</details>
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+"स्वर्गे लोके’ इति (कठ.१-१२) वाक्यं स्वाप्ययसम्पत्त्योरन्यरतरापेक्षं अन्यतरविषयः । कुतः हि यस्मात् । अस्य चात्र पिता अपि तेति (बृ.६-३-२२) श्रुत्या सुप्तिमुक्तिविषयत्वं आविष्कृतं प्रकटीकृतम् । तस्मादित्यर्थः ।
+
+॥ ९ ॥ जगद्वयापाराधिकरणम् ॥
+</details>

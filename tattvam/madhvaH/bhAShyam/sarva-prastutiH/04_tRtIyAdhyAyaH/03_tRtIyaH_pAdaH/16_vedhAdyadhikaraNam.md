@@ -15,6 +15,15 @@ title = "१६ वेधाद्यधिकरणम्"
 
 अयोग्योपासनादीयुरनर्थं चार्थनाशनम्’इति बृहत्तन्त्रे ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**(The attributes conveyed by such terms as) 'Kill, etc.,' (of piercing, etc.,) (are not meant to be comprehended in contemplation by all), on account of the result being of a different character.**
+
+The Brihat Tantra says thus: "To such forms of contemplation, as 'O Lord break (the strength of the wicked); pierce them; destroy them;' all are not entitled; for it is not fit that ascetics should contemplate in such manner, since the purpose thereof is of a different character, i.e., does not become ascetics. Hence eligibility is not the same in all. And by the improper form of contemplation, they (souls) might not only spoil their purpose, but bring positive evil upon themselves."
+
+A question arises whether the released soul (in heaven) has or has not to perform meditation. In reply the Sutrakara says :
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 इतश्च नाधिकारिणामेकरूपता ॥ वेधाद्यर्थभेदात् ॥ ‘ताभिर्विध्यहृदये यातुधानात्’ ‘अग्ने त्वचं यातुधानस्य भिन्धि’ ‘प्रपर्वाणि जातवेदः श्रुणीहि’ इत्याद्युपासनस्य दुष्टनाशनत्वेन फलवैलक्षण्यात् । यत्यादीनां तन्निग्रहायोग्यत्वाच्च ।
@@ -68,3 +77,9 @@ title = "१६ वेधाद्यधिकरणम्"
 ॐ वेधाद्यर्थभेदात् ॐ ॥ वेधभेदनादिगुणजातं न सर्वोपास्यं, कुतो ऽर्थभेदाद् अर्थस्य तत्फलस्य भेदाद् विलक्षणत्वादित्यर्थः । फलाद् अहिंसारूपाद् आकाङ्क्षाक्रमेण स्मृर्तिव्याचष्टे ॥ भिन्धि विद्धीत्यादिना ॥ एकताशब्दार्थः साम्यमिति साधारण्यमित्यर्थः । तत्तात्पर्यमाह ॥ एतदिति ॥
 
 ॥ इति वेधाद्यधिकरणम् ॥ १६ ॥
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+अर्थभेदात् वेधाद्युपासनफलस्य हिंसादेर्यत्यादियोग्यफलाद्विलक्षणत्वात् वेधादि भिन्धि विद्धि शृणीही (बृहत्तन्त्रे) त्युक्तवेधादिकं न सर्वोपास्यमित्यर्थः ।
+</details>
+

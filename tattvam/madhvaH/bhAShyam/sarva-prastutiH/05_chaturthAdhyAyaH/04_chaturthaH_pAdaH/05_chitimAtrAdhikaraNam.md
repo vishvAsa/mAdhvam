@@ -21,6 +21,13 @@ title = "०५ चितिमात्राधिकरणम्"
 
 ॥ इति चितिमात्राधिकरणम् ॥ ५ ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**It being also thus declared and the aforesaid views also being true, Badarayana sees no contradiction (between the two views).**
+
+"He indeed becomes completely freed from this mortal frame and stands out in his pure intelligent person, then by that frame only, he sees well, he hears well, he thinks well, he understands well, and this state they call RELEASE." Thus in the Sauparna Sruti the enjoyment of blessings by the intelligent (and) essential body being declared, and what Gaimini has said being also a fact, Badarayana thinks that there is no contradiction between the two views. All this is said in the Narayanadhyatma: "The souls during release are freed from the mortal frame and standing in their absolutely intelligent form, their organs of sense, etc. also consisting of the same pure intelligence, enter into the immutable Vishnu, do everything with their own members assisted by the members of the Lord's Person and enjoy the blessings in and out of Him, and actuated by His grace they go about and sport as they like."
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 उभयत्रापि प्रमाणसद्भावाच्चिन्मात्रकेन स्वदेहेन ब्रह्मदेहेन च साहित्येन भोगाविरोधं भगवान् बादरायणो मन्यते । साहित्यमनुग्राह्यानुग्राहकभावेन । उक्तं प्रागेव जीवानां सामान्यतः पारतन्त्र्यम् । तद् आमुक्तेरेवेति शङ्का मा भूदित्ययं निर्णयः । प्रत्यक्षत एव सिद्धो मुक्तानां भगव-न्नियतो भोग इति च प्रदर्शनाय ॥
@@ -66,6 +73,18 @@ title = "०५ चितिमात्राधिकरणम्"
 ॐ ब्राह्मेण जैमिनिरुपन्यासादिभ्यः ॐ
 
 ५. चितिमात्राधिकरणम्
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+एवं डुलोम्युक्तप्रकारस्य । उपन्यासात् "स वा एषः’ इति (सौपर्ण) श्रुतावुक्तत्वात् । पूर्वभावात् पूर्वस्मिन् जैमिन्युक्तपक्षेऽपि भावात् प्रमाणसद्भावात् । अविरोधं पक्षद्वयस्याविरोधम् । बादरायणाचार्ये मन्यत इत्यर्थः ।
+
+॥ ६ ॥ सङ्कल्पाधिकरणम् ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+४ च. कांश्चिद्धोगान्.... जां तद्धोज्यानेव कांश्चिद्भुञ्जते ५ च. देहाभावेपि .... ६ च. आदिपदात् .... १ च. मुक्तस्यैवंविधः .... २ च. मुक्तस्य .... ३ घ. ज. सायुज्यभाजामीशमुक्तभोक्तृत्वं तंत्र : चितिमात्रेण चिन्मात्ररूपेण देहेन मुक्तो भोगान् भुङ्क्ते । न चैवं देहित्वे संसारिसमानत्वम् । चिन्मात्रदेहस्य तदात्मकत्वात् मुक्तस्वरूपत्वात् । तस्याकृत्रिमदेहस्यैव कृत्रिमदेहस्यैव तत्साम्यापादकत्वमि त्यौडुलोमि र्मन्यत इत्यर्थः । "चिन्मात्र एवैष भवती"ति श्रुत्या मुक्तस्य तदात्मकत्वात् चिन्मात्रात्मकत्वादित्यप्यर्थः । तेन मुक्तस्य कुतः चिद्रूपत्व-मिति निरस्तम् ॥ देहभावाभावयोर्विरोधात्समाधिद्वयमयुक्तमित्यत आह । सूत्रम् : ५४७. ॥ ॐ एवमप्युपन्यासात्पूर्वभावादविरोधं बादरायणः ॐ ॥ तंत्र : एवमपि चिन्मात्रदेहेन भोगान् भुञ्जत इत्येवं प्रकारेणापि "स वा एष एतस्मान्मर्त्यादिमुक्तश्चिन्मात्रो भवत्येनैव रूपेणाभिपश्यत्यभिशृणोती"ति श्रुतावुपन्यासात् पूर्वभावात् पूर्वस्य जैमिन्युक्तदेहाभावस्यापि भावात् तत्रोक्त श्रुत्या सत्त्वागमात् । द्वयोरपि प्रामाणिकत्वादिति यावत् । अविरोधं जैमिन्यौडुलोमिमतयोर्मर्त्यामर्त्यदेहाभावभाव्यभ्युपगमेनाविरोधं बादरायणो मन्यत इत्यर्थः । अविरोधप्रकारश्च "मर्त्यं देहं परित्यज्य चिन्मात्रात्म-देहिन" इत्यादिस्मृत्यनुसारेण चिन्मात्रकेण स्वदेहेन ब्राह्मदेहेन च साहित्येन भोगाविरोध बादरायणो मन्यते । साहित्यं च तत एव दर्शनश्रवणाद्युक्तेः तदनुग्राहानुग्राहकभोगेनेति तत्वप्रदीपोक्तरीत्या ध्येयम् । औडुलोमिमते प्राङ्मानानुक्तिरिहोपन्यासादित्युक्तिः । २१५. संकल्पाधिकरणम्
+</details>
 
 ## **सूत्रभाष्यम्**
 

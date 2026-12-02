@@ -27,6 +27,17 @@ title = "०७ तदभिध्यानाधिकरणम्"
 
 ‘स ब्रह्मणा विसृजति स रुद्रेण विलापयति सोऽनुत्पत्तिरलय एक एव हरिः परः परानन्द’ इति च महोपनिषदि ॥ इति तदभिध्यानाधिकरणम् ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**He (Brahman) is the destroyer; for there is the direct statement of scripture as to His WILL being the cause (of destruction), which itself is the indicatory mark.**
+
+"Through the gracious will of the Lord whose grace is obtained by devoting the mind to Him and constantly contemplating Him in the true light, the mundane bondage which has no beginning completely melts away at the end" (Sv. 1-10). From this text which discloses the indicatory mark, that the Lord's grace is the cause of the slackening of the mundane bondage, it distinctly appears that He is the cause of final release. Then it naturally follows that He is the cause of the dissolution of the world that has a beginning. From this single characteristic only of the Lord, (that He is the cause of the final release referred to in the text quoted above), the destroyer of all, it becomes clear, is Vishnu only. Then what more need be said, when a number of Srutis speak to the same effect? The Srutis are: "That Hari, to whom the world returns in the deluge and after release, may accept the offering of clarified butter for the prolongation of our life." "He who destroys all this (creation) is Hari, the absolutely different, Paramatman)," etc. This is the force of the particle of emphasis 'Eva' used in the aphorism.
+
+The Skânda Purana also says, "The creator, protector and destroyer is the one Hari, the Lord of Lords. Creation, etc., are attributed to other gods like unto dolls (wooden images) and that too, only as partial agents but not as absolute agents. On the other hand, creation, etc., wholly proceed from Vishnu, the Supreme Being." "In the matter of creating and destroying the world, Hiranyagarbha and Rudra are but nominal instruments of Thee, the Almighty Lord, working under the name and form of time." (Bhagavata). And the Mahopanishad says: "He creates through the instrumentality of Brahma, brings about destruction through that of Rudra, and He is Hari who alone is without beginning or end, who is perfect and is of perfect bliss."
+
+"From the same Lord indeed this world is produced in (perfect) order and is withdrawn in (perfect) order; but He neither rises nor sets." From this Bhâllaveya text, the withdrawal (dissolution) of the world seems to take place in (the same) order. But the Chaturveda Sikha shows that it takes place in the reverse order thus "Only from the Supreme Lord, the imperishable, all (this) is produced in order and into the same Supreme Lord everything is withdrawn in the reverse order " To reconcile this contradiction, the Sutrakara says :
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 न च स्वयमुत्पाद्य पालयितुर्विष्णोर् जगत्संहरणं न्याय्यमिति युक्तेश्श्रुतेश्च विष्णोरन्यो जगत्संहर्तेत्यत आह– तदभिध्यानादेव तु तल्लिङ्गात्सः ॥ तस्य विष्णोरभिध्यानाद्विश्व-मायानिवृत्तिः । कुतो जातात् ? योजनात् तस्मिन्नेव मनोयोजनात्, भूयो भूयस्तत्त्वभावनया च । अन्तेऽपरोक्षज्ञाने जाते विश्वबन्धकमायानिवृत्तिद्वारको मोक्षो भवतीत्यर्थः ।
@@ -114,3 +125,18 @@ title = "०७ तदभिध्यानाधिकरणम्"
 तदभावेति ॥ आदिपदोक्तसंहारकर्तृत्वाभावेत्यर्थः । यथाकथञ्चिद् उक्तप्रकारद्वयेनापि तदेव व्यनक्ति ॥ तस्येति ॥ भाक्तार्थत्वेनेति ॥ ‘रुद्रो’माविशान्तक इति श्रुतेर्विष्णुसंहृतभिन्न-पदार्थसंहर्तृत्वरूपविभागविषयत्वेनेत्यर्थः ॥ युक्तीति ॥ क्वचिदपि विष्णोः संहारकर्तृत्वेनाङ्गीकारेऽपि पितृत्वरूपयुक्तिविरोधानिस्तारादित्यर्थः । असि आविशेति मध्यमपुरुषानुरोधेनाह ॥ रुद्र त्वमिति ॥ मेत्येतदस्मच्छब्दादेशरूपं निषेधार्थकं च तन्त्रेणोपात्तमिति भावेनाह ॥ मा मां विशेति ॥ मेत्यस्यानुवृत्तिं मत्वाह ॥ मामाप्यायस्वेति ॥ ॐ तदभिध्यानादेव तु तल्लिङ्गात्सः ॐ ॥ स तु विष्णुरेव संहर्ता कुतः संसारमोक्षस्य तदभिध्यानात्तस्य भगवतोभिध्यानमिच्छा-तदधीनत्वात् । किं तत इति चेत् तल्लिङ्गात् । तस्मान्मोक्षस्य भगवदिच्छाधीनत्वलिङ्गात् स परमात्मा संहारकर्तृत्वेनानुमीयत इत्यर्थः । किं चात इति प्रश्नोत्तरमाह ॥ तदिच्छेति ॥ तत्कृत इत्यनन्तरं मोक्ष इत्यनुवर्तते भूयश्चेति चशब्दाद्वीप्सालोप इत्याशयेन भूयोभूय इत्युक्तम् । तत्वभावादित्यस्यार्थो यथार्थध्यानाच्चेति ॥ शक्तस्यैवेति ॥ प्रामाणिकत्वाल्लयस्तावदङ्गीकार्यः । स च कार्यत्वात्सकर्तृकः कर्ताच शक्त एव भवेच्छक्तश्च विष्णुरेवेति संहर्तेति भावः । ईरितमित्यस्य नपुंसकत्वे क्रियाशब्दवृत्त्ययोगादाह ॥ सृष्ट्यादिकमिति ॥ पूर्वत्रापीत्यर्थः । तेन समस्तमित्यस्य न विशेष्यानुक्तिदोषः । आख्यारूपे नामशरीरे यस्यासावितीन्प्रत्ययार्थः । संहर्तृत्वेति कलसंहरण इति धातोरिति भावः ॥ ममत्वेति ॥ अनेन ममत्वादिदोषयुक्तत्वाख्यसाधनधर्मावच्छिन्नसाध्यव्यापक-रूपोपाधिरुक्तो भवति ।
 
 ॥ इति तदभिध्यानाधिकरणम् ॥
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+तुशब्दोऽवधारणे । अभिध्यानशब्देनेच्छोच्यते । तच्छब्देन विष्णुर्ग्रह्यते । तथा च स विष्णुरेव संहारकर्ता न रुद्रः । कुतः तदभिध्यानात् "तस्याभिध्यानात्’ (श्वे.१-१०) इति श्रुत्यक्तत्वात् तस्य विष्णोः
+
+अभिध्यानरूपशब्दज्ञापितसाञ्जिहीर्षाविशेषितादनादिबन्धसंहारेच्छारूपात्तल्लिङ्गादेव सादिजगत्संहर्तृत्वसाधकादेवेत्यथर्ः । एवकारस्तु भाष्यरीत्या किमु श्रुतिभ्य इति कैमुत्यसूचकः ॥
+
+॥ विपर्ययाधिकरणम् ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तक" इति तत्संहारकश्रुत्यविरोध उच्यते । अभिध्यानामिच्छा । तुः तद्वतसंजिहीर्षाव्यरूप-विशेषवाची । एवेति कैमुत्यसूचकः । तल्लिंगेति तच्छब्देन बुद्धिस्थं विश्वसंहर्तृत्वमुच्यते । स इति प्रकृतो विष्णुः । संहर्तेति योग्यतयाऽन्वेति । स विष्णुः संहर्ता न तु रुद्रः । कुतः । तदभिध्यानात् । तस्य विष्णोरभिध्यानात् "तस्याभिध्यानादि"ति श्रुत्युक्तादि-नादिबंधसंजिहीर्षारूपादेव । तल्लिंगात् । तस्य सादिजगत्संहर्तृत्वस्य साधकाल्लिंगादित्यर्थः । अनादेरपिबंधस्य लयकर्ता किल विष्णुः । किमु सादेर्जगत इत्येवकारतात्पर्यम् । स इति "स नो हरिर्धृतमि"ति श्रुतिसूचकम् । अयं च चंद्रिकोक्तः । टीकायां तु तस्य बंधलयस्य तदभिध्याना "तस्ये"ऽति श्रुतौ तदभिध्यानहेतुकत्वश्रवणात् । तथा च तल्लिंगात् तदिच्छाधीनत्वलिंगाद्बंधलयकर्ता विष्णुरित्यनुमीयते । अनादिबंधसंहर्तृत्वात् विष्णुः सादिजगत्संहर्तानुमीयत इति पंचम्योर्वैय्यधिकरण्यमुपेत्य परंपरया हेतुर्वोक्तिर्भाष्यस्यैव व्याख्या । एके तु तुरेव स एवेत्यन्येत्याहुः । तत्वप्रदीपादौ विशेषवाचीत्युक्तम् ।
+</details>
+

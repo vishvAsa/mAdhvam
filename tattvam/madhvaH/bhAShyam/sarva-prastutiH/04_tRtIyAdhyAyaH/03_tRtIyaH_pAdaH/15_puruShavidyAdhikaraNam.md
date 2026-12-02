@@ -19,6 +19,13 @@ title = "१५ पुरुषविद्याधिकरणम्"
 
 तत्रापि नैव सर्वेऽपि तस्मात्कार्योपसंहृतिः’ इति ब्रह्मतर्के ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**The attributes are to be comprehended from all the Vidyas because even in Purusha-Vidya, (while some only are mentioned), some others are not.**
+
+For even in the Vidya or knowledge conveyed by the Purusha Sukta (which is considered the highest of all the Vidyas), some of the qualities required to be known by the eligible are not declared. The Brahma Tarka says: "Throughout the Purusha Sukta, the qualities of Vishnu are declared more than in any other; even there all the qualities are not exhaustively described; hence they are to be comprehended from a study of all Scripture."
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 यस्मिन्वेदप्रकरणे महासङ्ख्या गुणा उच्यन्ते, बहुगुणा इत्यर्थः, तदुत्तमाधिकारिणामित्यत आह– पुरुषविद्यायामपि चेतरेषामनाम्नानात् । पुरुषसूक्तमित्युक्ता विद्या पूरुषसूक्तोक्तविद्या ।
@@ -81,3 +88,11 @@ title = "१५ पुरुषविद्याधिकरणम्"
 ॐ पुरुषविद्यायामपि चेतरेषामनाम्नानात् ॐ ॥ अपि सर्वविद्योत्तमायां पुरुषविद्यायां पुरुष-सूक्तोक्तविद्यायाम् इतरेषां केचिद्गुणानाम् अनाम्नानाद् अपठितत्वात्केषाञ्चिदेव पठितत्वान्नैकत्र सर्वगुणोक्तिरित्यर्थः । ननु पुरुषसूक्तमेव गुणप्रतिपादकविद्या न तु तत्र तादृशविद्यान्तरोक्तिः । अदर्शनात् तत्कथं पुरुषसूक्तोक्तविद्यायामित्युक्तमित्यतो व्याचष्टे ॥ पुरुषसूक्तमित्युक्तेति ॥ पुरुषसूक्तमित्येवं प्रमाणान्तरोक्तविद्यायामित्यर्थः । चतुर्मुखस्येत्यनन्तरं सर्वविद्याभ्य इति शेषः ॥ सङ्ख्यासाम्येति ॥ स्वोपास्यगुणसमसङ्ख्याकगुणान्तरप्रतिपादनस्यापि सम्भवेन स्वोपास्यानामेव तत्रोक्तनियमाभावादित्यर्थः ।
 
 **॥ इति पुरुषविद्याधिकरणम् ॥ १५ ॥**
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+पुरुषविद्यायामपि सर्वविद्योत्तमत्वेन प्रतिज्ञातायामपि । पुरुषसूक्ताख्यविद्यायां केषाञ्चिदेवोक्तत्वादितरेषां तत्रोक्तेभ्योऽन्येषाञ्च गुणानामनाम्नानात् । कर्तव्य एव सर्वविद्यागुणोपसंहार इत्यर्थः ।
+
+॥ १६ ॥ वेधाधिकरणम् ॥
+</details>
+

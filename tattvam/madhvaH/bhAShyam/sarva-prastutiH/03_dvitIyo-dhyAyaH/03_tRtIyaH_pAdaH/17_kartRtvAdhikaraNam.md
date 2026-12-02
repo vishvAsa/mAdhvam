@@ -13,6 +13,13 @@ title = "१७ कर्तृत्वाधिकरणम्"
 
 जीवस्य कर्तृत्वाभावे शास्त्रस्याप्रयोजकत्वप्राप्तेर्जीवोऽपि कर्ता ।
 
+<details><summary>Subba Rau (English)</summary>
+
+**(The soul too) is an agent, for (then only) scripture (consisting of permission and prohibition), has a (real) purport; (otherwise scripture would be purportless).**
+
+If the soul should not be an agent, there would result that scripture has no purpose to serve. Therefore the individual soul also is an agent.
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 जीवस्य कर्तृत्वाभावे स्वर्गादिफलार्थं प्रवर्तमानं शास्त्रमनर्थकं स्यात् । तथाहि ‘ज्योतिष्टोमेन स्वर्गकामो यजेत’ ‘ब्राह्मणो न हन्तव्यः’ इत्येवञ्जातीयकं विधिप्रतिषेधात्मकमिष्टं प्रेप्सन्तमनिष्टं परिजिहीर्षन्तमधिकारिणं शास्ति ।
@@ -53,11 +60,28 @@ title = "१७ कर्तृत्वाधिकरणम्"
 
 ॐ विहारोपदेशात् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+जीवोऽपि कर्ता । कुतः तथा सत्येव शास्त्रार्थवत्वात् विधिनिषेधरूपाशास्त्रस्य प्रयोजनवत्त्वात् अन्यथा वैयर्थ्यप्रसङ्गादित्यर्थः ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : अत्र "यत्कर्म कुरुते तदभिसंपद्यते" "नान्यः कर्ता"ति जीवकर्तृत्वकर्तृत्व श्रुत्यविरोध उच्यते । ज्ञ इत्यस्ति । ज्ञः कर्ता । शास्त्रार्थवत्वात् । विधिनिषेध रूपशास्त्रार्थवत्वात् । अन्यथा शास्त्रार्थकयं न स्यादित्यर्थः । जडेशमुक्तानां तदाविषयत्वादिति भावः । ज्ञस्याकर्तृत्वेऽपि काल्पनिकर्तृत्वेन शास्त्रार्थक्यमस्त्विवत्यत आह । तंत्र : ज्ञः कर्तैव न कल्पितकर्तृत्ववान् । "जक्षन् क्रीडन् रमाणः, स्त्रीभिर्वा यानैर्वे"ति मुक्तौ बिहारकर्तृत्वोपदेशादित्यर्थः । अस्त्वेवं मुक्तौ, संसारे तु काल्पनिकमस्तु कर्तृत्वं तावता शास्त्रार्थक्यादित्यत आह । तंत्र : मोक्षाद्युपदेशेन साधनाद्युपादानात् । उपादानप्रतीतेर्ज्ञः कर्तैवेत्यर्थः । प्रत्यक्ष सिद्धत्वात्कर्तृत्वं न काल्पनिकमिति भावः ॥ एवं शास्त्रार्थक्यान्यथानुपपत्या प्रत्यक्षेण च कर्तृत्वं प्रसाध्य श्रुत्याऽप्याह । तंत्र : "आत्मानमेव लोकमुपासीते" ति उपासनादिक्रियायां कर्तृत्वेन व्यपदेशाच्च ज्ञः कर्ता । न चेज्जीवस्योपासीतेत्यत्र कर्तृत्वव्यपदेशो न चेत् परमात्मन एव कर्तृत्वापत्त्या "आत्मानमि" ति निर्देशस्य विपर्ययो व्यत्यासः स्यात् । आत्मेति निर्देशः स्यादित्यर्थः ॥ एवमक्षयुक्तिश्रुतिभ्यो ज्ञः कर्ता चेत् कथं "नान्यः कर्ते" ति श्रुतिः "इतरे" ति सूत्रे प्राक्कर्तृत्वनिरासश्चेत्यतस्तदाशयमाह ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ विहारोपदेशात् ॐ ॥ ३४ ॥
 
 ‘स्त्रीभिर्वा यानैर्वा ज्ञातिभिर्वाऽज्ञातिभिर्वा’ (छां.उ. ८-१२-३) इत्यादि मोक्षेऽपि ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**(The soul is an agent in reality), on account of scripture declaring the blissful activities (of the released soul).**
+
+For instance in the text, "With women, or with vehicles, or with those who obtain release along with him, or those that had obtained release before him, (he diverts himself)," (Ch. VIII. 12.3), &c., (his real activity is spoken of) even in heaven.
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -101,11 +125,23 @@ title = "१७ कर्तृत्वाधिकरणम्"
 
 ॐ उपादानात् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+मुक्तावपि "जक्षन् क्रीडन्’ इति विहारकर्तृत्वोक्तेः जीवः परमार्थत एव कर्ता । न काल्पनिककर्तेत्यथर्ः ॥
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ उपादानात् ॐ ॥ ३५ ॥
 
 साधनाद्युपादानप्रतीतेश्च ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**(Here too, the soul is a real agent), on account of his adapting (means to ends).**
+
+Further, since the soul is seen (in this world) to adapt means, etc., to ends (for obtaining salvation as well as accomplishing the desired results), he is a real agent.
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -147,11 +183,25 @@ title = "१७ कर्तृत्वाधिकरणम्"
 
 ॐ व्यपदेशाच्च क्रियायां न चेन्निर्देशविपर्ययः ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+जीवस्य मोक्षार्थे साधनाद्यनुष्ठानदर्शनात् ततः फलदर्शनाच्च न जीवः संसारेऽपि काल्पनिककर्तेत्यर्थः ॥
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ व्यपदेशाच्च क्रियायां न चेन्निर्देशविपर्ययः ॐ ॥ ३६ ॥
 
 ‘आत्मानमेव लोकमुपासीत’ (बृ.उ.३-४-१५) इति क्रियायां व्यपदेशाच्च । अन्यथाऽऽत्मैव लोकमिति निर्देशः स्यात् ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**The soul is an agent, also on the ground of his being directed to do the work of meditation, otherwise the commandment should have been differently worded.**
+
+For Scripture as in the text, "Meditate on the Lord only who is resplendent, and the abode of all." (Bri. III. 4.15), directs the soul to do the work of meditation, (which implies that he is a real agent). If such were not the intention of scripture, the wording should have been "(Parama) Atman Himself shall contemplate the world."
+
+Then how does this agree with the statement that the Lord is the sole agent? In reply to this question, the Sutrakara says :
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -185,6 +235,18 @@ title = "१७ कर्तृत्वाधिकरणम्"
 
 ॐ उपलब्धिवदनियमः ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+क्रियायां "आत्मानमेव लोकमुपासीत’ इति (बृ.३-४-१५) उक्तोपासनक्रियायां व्यपदेशाज्जीवस्य कतरृत्वोक्तेश्च । जीवः कर्ता न चेत् कर्तृत्वं न चेत् । निर्देशविपर्ययः निर्देशस्य जीवस्य कर्तृत्वेन ईश्वरस्य कर्मत्वेन वचनस्य विपर्ययः आत्मैवोपासीतेत्येवं रूपवैपरीत्यं स्यादित्यर्थः ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : क्रियायामित्यस्ति । उपलब्धावनियमो यथा एवं क्रियायामनियम इत्यर्थः । इदं सुरूपं सुगंधं सुस्वरं वा ज्ञास्यामि विपरीतं न पश्यामि न जिघ्राणीति स्पृहयतोपि तद्ज्ञानालाभो यथा । एवमिदं कुर्यामीच्छतोपि न क्रियायां नियम इति नियतकर्तृत्वाभावपरं तद्वयमिति भावः । कुतो ज्ञस्यानियमः क्रियादावित्यतोऽप्यस्तन्त्रत्वादिति भावेनास्वातंत्र्ये हेतुमाह । १ ज. आत्मेति निर्देशापत्त्या ३ क. न जिघ्राणि न शृणोमीति २ घ. विपरीतं पश्यामि न जिघ्राणीति स्पृहावतोपि दिति भावः । ज्ञस्याकर्तृत्वेऽपि काल्पनिकर्तृत्वेन शास्त्रार्थक्यमस्त्विवत्यत आह । तंत्र : ज्ञः कर्तैव न कल्पितकर्तृत्ववान् । "जक्षन् क्रीडन् रमाणः, स्त्रीभिर्वा यानैर्वे"ति मुक्तौ बिहारकर्तृत्वोपदेशादित्यर्थः । अस्त्वेवं मुक्तौ, संसारे तु काल्पनिकमस्तु कर्तृत्वं तावता शास्त्रार्थक्यादित्यत आह । तंत्र : मोक्षाद्युपदेशेन साधनाद्युपादानात् । उपादानप्रतीतेर्ज्ञः कर्तैवेत्यर्थः । प्रत्यक्ष सिद्धत्वात्कर्तृत्वं न काल्पनिकमिति भावः ॥ एवं शास्त्रार्थक्यान्यथानुपपत्या प्रत्यक्षेण च कर्तृत्वं प्रसाध्य श्रुत्याऽप्याह । तंत्र : "आत्मानमेव लोकमुपासीते" ति उपासनादिक्रियायां कर्तृत्वेन व्यपदेशाच्च ज्ञः कर्ता । न चेज्जीवस्योपासीतेत्यत्र कर्तृत्वव्यपदेशो न चेत् परमात्मन एव कर्तृत्वापत्त्या "आत्मानमि" ति निर्देशस्य विपर्ययो व्यत्यासः स्यात् । आत्मेति निर्देशः स्यादित्यर्थः ॥ एवमक्षयुक्तिश्रुतिभ्यो ज्ञः कर्ता चेत् कथं "नान्यः कर्ते" ति श्रुतिः "इतरे" ति सूत्रे प्राक्कर्तृत्वनिरासश्चेत्यतस्तदाशयमाह ।
+
+तंत्र : क्रियायामित्यस्ति । उपलब्धावनियमो यथा एवं क्रियायामनियम इत्यर्थः । इदं सुरूपं सुगंधं सुस्वरं वा ज्ञास्यामि विपरीतं न पश्यामि न जिघ्राणीति स्पृहयतोपि तद्ज्ञानालाभो यथा । एवमिदं कुर्यामीच्छतोपि न क्रियायां नियम इति नियतकर्तृत्वाभावपरं तद्वयमिति भावः । कुतो ज्ञस्यानियमः क्रियादावित्यतोऽप्यस्तन्त्रत्वादिति भावेनास्वातंत्र्ये हेतुमाह । तंत्र : ईशशक्त्यपेक्षया ह्यस्य विपर्ययात् अल्पशक्तित्वादस्वातंत्र्यमिति शेषः ॥ इतश्चास्वातंत्र्यमियाह । तंत्र : समाधिरलंबुद्धित्वभावाच्चा पूर्णकाम्त्वाच्चास्वातंत्र्यं ज्ञायत इत्यर्थः । ततश्च "अनियम" इति परंपरयैमौ हेतू बोध्यौ ॥ नन्वस्यास्वतंत्रकर्तृत्वे कथं कर्तेरयुक्तिः स्वतंत्रः खलु कर्तेत्यत आह । तंत्र : यथा तक्षोभयथा कारयितृनियतत्वेन कर्तृत्वेन चोच्यते । तथा झोपीशानियतोपि कर्तोच्यत इत्यर्थः । च: दार्ष्टांतिकसमुच्चायकः ॥ किं तक्षवद्वस्य कर्तृत्वशक्तिः स्वाधीना । नेत्याह । तंत्र : तुरेव । शक्तिरिति विभज्याऽऽह्नि । ह्यस्य कर्तृत्वशक्तिः परादेवेशाधीनैव । तच्छ्रुतेः । "कर्तृत्वं करणत्वं चे" तीशाधीनत्वश्रुतेरित्यर्थः ॥ एवं तहींशत्यैव स्यात्कर्तृत्वं न ह्यस्येति पुनः शास्त्रवैयर्थ्यमित्यत आह ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 तर्हि कथमीश्वरस्यैव कर्तृत्वमित्यतो वक्ति –
@@ -192,6 +254,15 @@ title = "१७ कर्तृत्वाधिकरणम्"
 ॥ ॐ उपलब्धिवदनियमः ॐ ॥ ३७ ॥
 
 यथा ज्ञाने इदं ज्ञास्यामीत्यनियमः प्रतीयते एवं कर्मण्यपि जीवस्य । ‘य आत्मानमन्तरो यमयति’ इति च श्रुतिः ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**He has not the freedom (absolute power) of action, as of perception.**
+
+Just as it is not a necessary rule in the matter of perception that the soul perceives (anything) when he proposes (or wishes), "I shall know this," so also in the matter of action, the soul has no absolute agentship; (i.e., he does not accomplish or even proceed with whatever he proposes to do, his activity being controlled by the Lord). For the text says, "He who standing within, guides the soul," and so on (Mādhyandina reading).
+
+For what reason?
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -235,6 +306,11 @@ title = "१७ कर्तृत्वाधिकरणम्"
 
 ॐ शक्तिविपर्ययात् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+उपलब्धिवत् उपलब्धाविव । यथा जीवस्योपलब्धौ ज्ञाने । अनियमः स्वेच्छानुसारेण ज्ञानालाभः । तथा क्रियायामपि अनियमो युक्त इत्यर्थः ॥
+</details>
+
 ## **सूत्रभाष्यम्**
 
 कुतः ?
@@ -242,6 +318,13 @@ title = "१७ कर्तृत्वाधिकरणम्"
 ॥ ॐ शक्तिविपर्ययात् ॐ ॥ ३८ ॥
 
 अल्पशक्तित्वाज्जीवस्य ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**On account of the difference of power.**
+
+(The soul is not an absolute agent as the Lord is), for the soul is of very limited power.
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -281,11 +364,23 @@ title = "१७ कर्तृत्वाधिकरणम्"
 
 ॐ समाध्यभावाच्च ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+ईशजीवयोः शक्तिविपर्ययात् पूर्णापूर्णरूपशक्तिभेदमपेक्ष्य कतरृत्वमपि स्वतन्त्रपरतन्त्रभेदभिन्नमित्यर्थः । यद्वा ईश्वरवत् जीवे पूर्णशक्त्यभावान्न तस्य स्वतन्त्रकर्तृत्वमित्यर्थः ॥
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ समाध्यभावाच्च ॐ ॥ ३९ ॥
 
 समाध्यभावाच्चास्वातन्त्र्यं प्रतीयते ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**And on account of the absence of the feeling in him of being perfect (accomplished).**
+
+And because the dependent state of the soul appears from the absence of the sense of being accomplished (i.e., the feeling of satisfaction and confidence in himself), therefore (the absolute agentship of the Lord and the dependent agentship of the soul) are to be distinctly understood.
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -331,6 +426,11 @@ title = "१७ कर्तृत्वाधिकरणम्"
 
 ॐ यथा च तक्षोभयथा ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+समाधिरलम्बुद्धिस्तदभावात् न जीवस्य स्वतन्त्रकर्तृत्वं किन्तु परतन्त्रकर्तृत्वमेवेत्यर्थः ॥
+</details>
+
 ## **सूत्रभाष्यम्**
 
 अतः –
@@ -338,6 +438,13 @@ title = "१७ कर्तृत्वाधिकरणम्"
 ॥ ॐ यथा च तक्षोभयथा ॐ ॥ ४० ॥
 
 यथा तक्ष्णः कारयितृनियतत्वं कर्तृत्वं च विद्यते एवं जीवस्यापि ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**And even as the carpenter, (the soul is an agent) in double fashion.**
+
+As the carpenter is an agent under the master who causes him to work and is also an agent by himself so in the case of the soul, there is the guidance of the Lord, as well as the soul's own capability of action.
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -377,6 +484,11 @@ title = "१७ कर्तृत्वाधिकरणम्"
 
 ॐ परात्तु तत् श्रुतेः ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+दार्ष्यान्तिकसमुच्चये चशब्दः । यथा तक्षा वर्धकिः । उभयथा प्रासादादिकारयितृप्रेरितत्वेन तत्कर्तृत्वेन च व्यपदिश्यते तथा ईश्वरनियतोऽपि जवः कर्तेति वक्तुं शक्यत इत्यर्थः ॥
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ परात्तु तत् श्रुतेः ॐ ॥ ४१ ॥
@@ -386,6 +498,13 @@ title = "१७ कर्तृत्वाधिकरणम्"
 ‘कर्तृत्वं करणत्वं च स्वभावश्चेतना धृतिः ।
 
 यत्प्रसादादिमे सन्ति न सन्ति यदुपेक्षया’ ॥ इति हि पैङ्गिश्रुतिः ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**And (it) is but dependent upon the perfect Lord (only), (as seen) from scripture to that effect.**
+
+And that capability of action is derived (by the soul) from the perfect Lord only. "The power of an agent, instrumentality, character, the tenacious memory, physical endurance, all states and qualities exist by the grace of the Lord, and when his grace is withdrawn, they all cease to exist." Thus indeed says the Paingins' Sruti.
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -431,3 +550,75 @@ title = "१७ कर्तृत्वाधिकरणम्"
     
 
 [Load More](javaऽcriptःvoid(0))
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+जीवस्य कर्तृत्वशक्तिः परात्तु परमात्मानमनुसृत्यैव तदधीनैवास्ति । कुतः । तच्छतेः ।कर्तृत्वं करणत्वञ्चेति (पौङ्गिश्रुतौ) जीवकर्तृत्वस्येशादीनत्वश्रवणादित्यर्थः ॥
+</details>
+
+## ॐ कृतप्रयत्नोपेक्षस्तु विहितप्रतिषिद्धावैयर्थ्यादिभ्यः ॐ
+
+## **सूत्रभाष्यम्**
+
+॥ ॐ कृतप्रयत्नोपेक्षस्तु विहितप्रतिषिद्धावैयर्थ्यादिभ्यः ॐ॥ ४२॥
+
+ततोप्रयोजकत्वं शास्त्रस्य नापद्यते । कृतप्रयत्नापेक्षत्वात् तत्प्रेरकत्वस्य । आदिशब्देनावैषम्यादि ।   
+‘पूर्वकर्म प्रयत्नं च संस्कारं चाप्यपेक्ष्य तु । ईश्वरः कारयेत् सर्वं तच्चेश्वरकृतं स्वयम् ।।  
+अनादित्वाददोषश्च पूर्णशक्तित्वतो हरेः ।।' इति भविष्यत्पर्वणि ।  
+‘एतदेवं न चाप्येवमेतदस्ति च नास्ति च' इति च मोक्षधर्मे ।।42।।  
+।। इति कर्तृत्वाधिकरणम् ।।17।।  
+‘अंशा एव हीमे जीवा अंशो हि परमेश्वरः । स्वयमंशैरिदं सर्वं कारयत्यचलो हरिः ।।' इति गौपवनश्रुतौ अंशत्वं जीवस्योपलभ्यते ।  
+‘नैवांशो न सम्बन्धो नापेक्ष्यो जीवः परस्य । तथापि तु यथायोगं फलदः प्रभुरेकराट् ।।  
+न नियम्यः स कस्यापि स सर्वस्य नियामकः ।।' इति च भाल्लवेयश्रुतौ ।।   
+अतो ब्रवीति-
+
+<details><summary>Subba Rau (English)</summary>
+
+**The Lord impels the soul to action, only according to (the tendency of) his previous actions and his effort (or aptitude), so that the injunctions and prohibitions are not purportless, etc.**
+
+Thence (from accepting the Lord as the absolute controller guiding the action of the soul) scripture does not become purportless. For the guiding of the Lord is according to the souls' previous works and his effort or natural aptitude. By the term, etc., the absence of partiality, etc., is to be taken. All this is said in the Bhavishyat Parvan,—"Only with reference to the previous action, the effort and preparation (aptitude) of the soul, the Supreme Lord makes him do everything; and that action is also said to be done by the Lord, (being done under the guidance of the Lord). The series of actions having no beginning, the Lord being all powerful (and perfect) no objection arises (here)." In the Mokshadharma, the following is said, "This (agentship) is true of the soul, when it is understood to be under the control of the Lord; the same is denied of him when taken in the absolute sense (Lit. This is so and this is not so. This is and it is not)."
+
+"Parts indeed are these souls and the whole is the Lord indeed. The immutable Hari himself causes all this to be done by (His) parts." Thus from the Gaupavana Sruti, it appears that the soul is the part of the Lord.
+
+But the contrary appears from the Bhallaveya Sruti. "The soul is no part whatever of the Lord, in no way connected with Him or helpful to him. But it is the Lord, omnipotent and absolute, that bestows fruits on the soul according to (his) desert. For the Lord is not ruled by any other, while He is the ruler of all." Hence the Sutrakara says :
+</details>
+
+<details><summary>त्रिविक्रमपण्डिताचार्यः (तत्त्वप्रदीपः)</summary>
+
+कृतप्रयत्नापेक्षस्तु विहितप्रतिषेधावैयर्थ्यादिभ्यः ॥
+
+ततोऽप्रयोजकत्वं शास्त्रस्य नाऽपद्यते ।
+कृतप्रयत्नापेक्षत्वात्तत्प्रेरकत्वस्य ॥
+
+आदिशब्देनावैषम्यादि ॥
+
+पूर्वकर्म प्रयत्नं च संस्कारं चाप्यपेक्ष्य तु ।
+ईश्वरः कारयेत्सर्वं तच्चेश्वरकृतं स्वयम् ।
+अनादित्वाददोषश्च पूर्णशक्तित्वतो हरेरिति भविष्यत्पर्वणि ॥
+
+एतदेवं नचाप्येवमेतदस्ति च नास्ति चेति च मोक्षधर्मे ॥
+
+॥ इति कर्तृत्वाधिकरणम् ॥ १७ ॥
+
+कृतप्रयत्नापेक्षस्तु विहितप्रतिषेधावैयर्थ्यादिभ्यः ॥ तर्हि विहितकारणे प्रतिषिद्धवर्जने चाशक्तं प्रति प्रवर्तमानं शास्त्रमप्रयोजकमिति न वाच्यम् । पूर्वकृतप्रयत्नापेक्ष एव हीश्वरस्तं भोगे प्रेरयति । तत्संस्कारमपेक्ष्य कर्मणि प्रेरयति । अतो विहिककारिणं पुण्यं भोजयति , कारयति च। ततोऽप्रयोजकत्वं शास्त्रस्य नाऽपद्यते । धर्मात्सुखमधर्माद्दुःखमिचि शास्त्रस्य स्थितिः । नच तत एवाप्रयोजकत्वं शास्तुरापद्यते १ । स्वकारितप्रयत्नापेक्षत्वात्तत्प्रेरकत्वस्य । प्रागेव प्रपञ्चितमेतत् । नच पूर्वपूर्वकर्मणां कार्यकारणरुपाणामीश्वरकारितत्वे तत एवाप्रयोजकत्वं शास्त्रस्येति वाच्यम् । ईश्वरः शास्त्रेण धर्ममधर्मं च प्रकाशयति , पुण्यस्वभावं तत्रावतारयति , पापाद्व्यावर्तयति , अपरमपरत्र । तं च चीर्णपुण्यं दुःखात्तारयति , सुखेन योजयति । अपरमपरथा करोति । एवं कृतप्रयत्नापेक्षः परमो नारायणः सर्वांस्तत्तत्कारयति , विधिप्रतिषेधावैयर्थ्याय वैषम्याभावाय नैर्घृण्याभावाय चेति रमणीयम् । वैषम्यनैर्घृण्ये परस्य स्वातन्त्र्यप्रसङ्गागते पुनर्निरस्ते इत्यदोषः । उक्तमेव मुहुर्मुहुर्मोक्षधर्मवचनेनापि संवादयति ॥ ॥ छ ॥
+
+इति कर्तृत्वाधिकरणम् अंशा एव हीमे जीवा अंशी हि परमेश्वरः । स्वयमंशैरिदं सर्वं कारयत्यचलो हरिरिति गौपवनश्रुतावंशत्वं जीवस्योपलभ्यते ॥
+
+नैवांशो न सम्बन्धो नापेक्ष्यो जीवः परस्य ।
+तथाऽपि तु यथायोगं फलदः प्रभुरेकराट् ।
+न नियम्यः स कस्यापि स सर्वस्य नियामक इति भाल्लवेयश्रुतौ ॥
+
+अतो ब्रवीति--
+</details>
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+तुरवधारणे । यतः परमात्मा विहितप्रतिषेदावैर्थ्यादिभ्य; । तादथ्यरे चतुर्थी । विधिनिषधशास्त्राऽऽवैयर्थ्याय स्वस्य वैषम्यनैर्घ्रण्यपरिहाराय च । कृतप्रयत्नापेक्षः जीवकर्मप्रयत्नयोग्यतामपेक्षमाण एव जीवं प्रेरयति न त्वनपेक्षः सन् अतो जीवशक्तेरीशधीनत्वेऽपि तस्यापेक्षितकृतिमत्त्वमस्येवेत्यर्थः ॥
+
+॥ अंशाधिकरणम् ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : तुरेव । परं इत्यनुषज्यते । कृतमिति कर्मोच्यते । प्रयत्नेत्युपलक्षणम् । आदिपदादवैषम्यादि गृह्यते । जीवानादि कर्मप्रयत्नयोग्यताऽपेक्ष एव परः ङ्ग प्रेरयतीति शेषः । किमशक्त्या नेत्याह । विहितोति । विधिनिषेधशास्त्रावैयर्थ्याय स्वस्य वैषम्यनैर्घृण्यनिरासाय चेत्यर्थः । एतदर्थमेवं कर्मावपेक्षेति भावः । प्रागुक्ताषम्यादि अन्तादिपदेन स्मारितमिति ध्येयम् ।
+</details>

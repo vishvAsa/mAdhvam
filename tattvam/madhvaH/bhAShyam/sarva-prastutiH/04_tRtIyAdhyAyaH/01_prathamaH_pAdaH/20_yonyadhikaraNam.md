@@ -33,6 +33,13 @@ title = "२० योन्यधिकरणम्"
 
 तृतीयाध्यायस्य प्रथमः पादः ॥ ३, १ ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**(The soul does pass from the father) into the mother (in the act of generation), (and then obtains) the gross body.**
+
+From the body of the father, having duly entered into the mother, there and then only, he obtains the (fresh) body (i.e., he has a gross body built up for him). This is seen from the Paushyayana Sruti, "The soul (returning) from svarga (to the earth) enters into the bodies of the inanimate (immobile), from the immobile (he goes) to the father, from the father to the mother, from the mother to the body, with the body he is born; this is the general rule. Now the exception; he is born of the immobile, of the father, of the mother, somewhere between (father and mother), or enters directly into a ready-made body in the womb, or he is born somewhere outside." The following is in the Brahmapurāṇa :—" From svarga he reaches the immobile, and from these the male body, from the latter he goes to the woman (mother), and then regularly obtains the body; with the body the soul is born; this is the general rule of birth; and (exceptional) special kinds of birth also to be described by me, carefully understand thou. The soul may be born out of the immobile only, the father only, or woman (the mother) only; or may enter into a body in the womb or may obtain a body outside or in various other places."
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 ‘देहं गर्भस्थितं क्वापि प्रविशेत्स्वर्गतो गत’ इति वचनाद्रेतोरक्तसंयोगात्पश्चादेव प्रविशतीत्यत आह– ॐ योनेः शरीरम् ॐ ॥ पितृक्रमेण मातृयोनेः प्रवेशानन्तरमेव शरीरं लभते पूर्वोक्तन्यायेन । सम्मितं साधारणं जननम् । अथासम्मितं, असाधारणं विशिष्टमुत्तमानामेव लभ्यम् । स्थास्राभ्यो जायते यथा शुकोऽरण्याम् । पितुर्मान्धाता । मातुरेवाङ्गः । अतश्चैतदाह ‘स्वर्गादवाग्गतो देही मातुरेवोदरं व्रजेत्’ इति । अन्तरे द्रुपदादयः । गर्भे प्रवेशो विरलः । अतः सूत्रावतारकवचन एत-त्सूचनार्थत्वेन च युक्ते क्वापीत्युक्तम् । अतश्चातिविशिष्टविषयं बहिःप्रवेशवचनमवगम्यते । सञ्जाते शरीरे प्रवेष्टुर्गर्भवासादिप्रसूत्यादिदुःखग्रामलेशस्पर्शाद्विनैव यथाकामं देहग्रहणसम्भवात्तस्य च जन्मभाजामतिदुर्लभत्वात् । अतो नारायणपरायणस्य कस्यचित्तत्प्रसादसामग्रीसमुद्भूतप्रभूतप्रभावस्यैव तत्सुलभमुपलभामहे । स्वयं चावोचदनुव्याख्याने–
@@ -138,3 +145,18 @@ title = "२० योन्यधिकरणम्"
 ॥ इति श्रीमत्तत्त्वप्रकाशिकाव्याख्यायां वाक्यार्थमञ्जर्यां तृतीयाध्यायस्य प्रथमः पादः ॥
 
 ॥ इति योन्यधिकरणम् ॥ २० ॥
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+ल्यबूलोपे पञ्चमी । कर्मी पितृद्वारा मातृयोनिं प्रविश्यैवाथ तत्र शरीरं न तद्विनेत्यर्थः ।
+
+इति श्रीजगन्नाथयतिकृतायां सूत्रदीपिकायां तृतीयाध्यायस्य प्रथमः पादः ।
+
+॥ १ ॥ सन्ध्याधिकरणम् ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+१९ ॥ १ क. व्यर्थहिंसावत ३ क. रेतःसिच पितरमेवानुप्रविशत्यथ २ क. अपेक्ष्यत्वेन.... तंत्र : अत्र कर्मिणः पितृद्वारा योनिप्रवेशेन देहप्राप्तिः साध्यते । अथेत्यास्ति । तत्प्रकृतादर्थादर्थांतरे वर्तते । कर्मी पितृक्रमेण योनेः प्रवेशानंतरं शरीरं लभते । अथ क्वचित् मांधातृदोणदुपदशुकादौ तपःशक्त्या तेन विनैव शरीरप्राप्तिरित्यर्थः । २० ॥ इति श्रीमद्राघवेंद्रयतिकृतायां तंत्रदीपिकायां तृतीयाध्यायस्य प्रथमः पादः । श्रीमध्येशार्पणमस्तु ।
+</details>
+

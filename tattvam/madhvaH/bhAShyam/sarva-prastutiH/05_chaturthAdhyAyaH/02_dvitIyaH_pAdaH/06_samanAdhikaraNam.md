@@ -11,6 +11,15 @@ title = "०६ समनाधिकरणम्"
 
 देशतः कालतश्च व्याप्त्या समो ना परमपुरुषो यस्याः सा समना । संसारानुपक्रमात्स्वत एवामृतत्वं तस्याः । बृहच्छ्रुतिश्च– ‘द्वौ वाव सृत्यनुपक्रमौ प्रकृतिश्च परमश्च द्वावेतौ नित्यमुक्तौ नित्यौ च सर्वगतौ चेतौ ज्ञात्वा विमुच्यत’ इति । नैतावता साम्यम् ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**The intelligent Prakriti is not withdrawn into the Lord; for she is co-existent with the Person (the Lord) (in time and space), never subject to mundane bondage; and she is blessed eternally, but not in consequence of meditation.**
+
+(The word 'Samanâ' used in the original is interpreted thus; "(She) to whom Nâ (the Supreme Being) is Sama (equal) in point of pervasion in time and space is Samanâ.
+
+She is, by her very nature, immortal and eternally blessed; for Samsara (the state of embodied existence) never approached (assailed) her; and Brihat Sruti also says: "Two indeed are unassailed by Samsara, viz., Prakriti and Parama (the Supreme Being); both these are eternally blessed, are of immutable essence, are present everywhere; on knowing these two, the soul is released. But by this, however, (it should not be supposed) they are both equal (in all respects).
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 ‘तेजः परस्यां देवतायाम्’ इति श्रुतेः श्रीदेव्याश्चेतरदेववत् परमात्मप्रवेशात्मको मोक्षोऽस्तीत्या-शङ्कायां पुनः प्रत्यभिधत्ते । समना चेत्यादि सूत्रम् ॥ समनेति बहुव्रीहिसमासान् मुख्यार्थत्वान्न स्वरूपमात्रेण, देशतः कालतश्च व्याप्तिः, ज्ञानानन्दात्मभिर्देहेन्द्रियादिभिरपीत्यङ्गीकर्तव्यम् । प्रथमायाः षष्ठ्यर्थत्वेन तस्याः श्रीदेव्याः संसारानुपक्रमादित्यन्वयः । कदाचिदपि संसारो नासीदित्येतदर्थमनुपक्रमादिति भाष्यपदम् । न तु वयं कदाचिदपि सूत्रपदं व्याख्यातुमिच्छामः शक्नुमो वा । न हि देवजातिरपि कोऽपि वेदैकपतेः साक्षात्परमपुरुषस्य श्रीमद्बादरायणभगवतोऽनन्तसद्गुणस्य सकलविषयसततविकसितसुमतेर्मतिविलसितं समवगाहितुं शक्नुयात् । यस्यानन्तदेशकालव्यापिनि विज्ञाने बत परमाणुतामणति निखिलोऽपि निगमसमूहसम्भृतोऽर्थसार्थः । यत्तु खलु गिरिश-गरुडादिगुरवोऽप्यत्याश्चर्यमनुवर्णयाञ्चक्रुः–
@@ -85,11 +94,23 @@ title = "०६ समनाधिकरणम्"
 
 ॐ तदपीतेः संसारव्यपदेशात् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+आद्यश्चो नञः समाकर्षणार्थः । "द्वौवावेति’ श्रुतिसमुच्चयो द्वितीयः । तथा च लक्ष्मीर्न लीयते । कुतः यतस्तस्याः अनुपेष्य परमात्मानमनुपास्यैव । अमृतत्वं नित्यमुक्तत्वम् । तत्कुतः । असृथ्युपक्रमात् कदाऽपि संसारोपक्रमाभावात् । सोऽपि कुतः यतः समना देशतः कालतः समो ना परमपुरुषो यस्याः सा समना तस्मादित्यर्थः ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॐ तदपीतेः संसारव्यपदेशात् ॐ ॥ ८ ॥
 
 ‘समावेतौ प्रकृतिश्च परमश्च नित्यौ सर्वगतौ नित्यमुक्तावसमावेतौ प्रकृतिश्च परमश्च विलीनो हि प्रकृतौ संसारमेति विलीनः परमे ह्यमृतत्वमेति’ इति सौपर्णश्रुतेः ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**For, to enter into her (to be withdrawn into her) is said to be the beginning of Samsâra; (while to enter into Him is to be released from Samsara).**
+
+This distinctly appears from the Sauparna Sruti which runs thus: "These two are equal, viz., Prakriti and Parama; they are of immutable essence, are present everywhere, and are eternally blessed; again these two are not equal, viz., Prakriti and Parama; (for) the individual withdrawn into Prakriti goes to the Samsara; but he who is withdrawn into the Parama indeed attains to immortality.”
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -127,6 +148,13 @@ title = "०६ समनाधिकरणम्"
 
 ॐ सूक्ष्मं प्रमाणतश्च तथोपलब्धेः ॐ
 
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : अत्र श्रियो विष्णौ लयाभावः साध्यते । आचश्वो नञोऽनुकर्षकः । अंत्योऽ ऽवधारणे । न श्रीरीशे लीयते । कुतः अनुपोष्व च अनुपास्यैव । स्वत एवामृतत्वं नित्यमुक्तत्वमस्या इति यावत् । यतोऽत इति योज्यम् । तदेव कुतः असृत्युपक्रमात् सृतिः संसारः कदापि संसारोपक्रमणाभावात् । तदपि कुतः । समना देशकालाभ्यां व्याप्त्या समो ना परमपुरुषो विष्णुर्यस्याः सा । ङीभावश्छांदसः । हेतुगर्भम् । ईशवन्नित्यत्वासर्वगतत्वादित्युत्तरोत्तरं प्रति पूर्वपूर्वस्य हेतुत्वं बोध्यम् । "तेजः परस्यामि" इति श्रुतिस्तु "हरेरत्यंतसामीप्यं लयो लक्ष्म्या" इत्युक्तेरतिसामीप्यपरेति भावः । असृतेरित्येव पूर्वाबुपक्रमेत्युक्तिः कदापि संसारो नेति वक्तुम् । असृत्युपक्रमादित्युक्त्या "द्वौ वाव सृत्यनुपक्रमौ प्रकृतिश्च परमश्चे" ति श्रुतिः सूचिता । "अनुपोष्ये" त्यकारस्योत्वं छांदसम् । यद्वोप पूर्वस्य वसतेः संप्रसारणे रूपमेतत् । उपवासादिक्लेशमकृत्वा । अनुपास्येति यावत् । "कामादि" त्यत्रार्बोक्ताविपीशेन सर्वसाम्यापत्तेरबंधो न युक्त इति तदाक्षेपादीशाधीनत्वयुक्त्या श्रुत्या च लयशंकायामयमारंभः ॥ नित्यमुक्तत्वे सर्वसाम्यमीशेन स्यादत आह । सूत्रम् : ५१०. ॥ ॐ तदपीतेः संसारव्यपदेशात् ॐ ॥ (४, २, ६) २
+
+तंत्र : तदपीतेः प्रस्तुतप्रकृतौ लयस्य संसारव्यपदेशात् । ईशे लयस्य मुक्तिव्यपदेशात् । "विलीनो हि प्रकृतौ संसारमेति विलीनः परमे ह्यमृतत्वमेति" इति श्रुताविव्युपलक्षणत्वेन योज्यम् । अतो न सर्वसाम्यमित्यर्थः । तत्वप्रदीपे तु आ समंतादपीतेरित्यविज्ञातत्वं प्रवेशस्योक्तम् । अविज्ञातं प्रविष्टं यदपीतमि" ति वचनस्य "स्वाप्ययोऽर्थं समुद्दिष्टस्तदन्येषामदर्शनमि" ति वचनात्सावकाशत्वशंका स्यादिति "तदापीतेरि" त्युक्तम् । स्वस्याप्यविज्ञात एव तदा प्रकृतौ प्रवेश इत्यर्थ इत्याद्युक्त्या "तदा पीतेरि"ति पाठोऽभिमत इति भाति ॥ इतश्च न सर्वसाम्यमित्याह । सूत्रम् : ५११. ॥ ॐ सूक्ष्मं प्रमाणतश्च तथोपलब्धेः ॐ ॥ (४, २, ६),३ तंत्र : तदिति विभज्यास्ति । आवर्तते च । आवं पंच्म्यंतं त्रिपरिणाम्यम् । तस्याः प्रकृतेरपि तत् ब्रह्म सूक्ष्मं प्रमाणतश्च परिमाणतश्च ज्ञानानंदादिगुणपरिमाणेन चाधिकमिति शेषः । कुतः । "सर्वतः प्रकृतिः सूक्ष्मा प्रकृतेः परमेश्वर" इत्यादि श्रुतौ तथा दर्शनादित्यर्थः । अतोऽपि न सर्वसाम्यमिति भावः ॥ एवं हि साम्यमपि न स्यात् ब्रह्मादिवादित्यत आह । तंत्र : अतः साम्यतदभावयोरेवं साधितत्वात्तंत्रादीशगुणासाधारण्यानुपमर्देन नित्यमुक्तत्वादिना साम्यमित्यर्थः । "नोपमर्देने"ति "नसमासः" ॥ इतश्च किंचित्साम्यमित्याह ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॐ सूक्ष्मं प्रमाणतश्च तथोपलब्धेः ॐ ॥ ९ ॥
@@ -136,6 +164,13 @@ title = "०६ समनाधिकरणम्"
 ‘सर्वतः प्रकृतिः सूक्ष्मा प्रकृतेः परमेश्वरः ।
 
 ज्ञानानन्दौ तथैश्वर्यं गुणाश्चान्येऽधिकाः प्रभोः’ इति च तुरश्रुतिः ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**And the Lord is greater than She in point of subtlety and in the extent of qualities; (they are not equals); as seen from the Sruti announcing it.**
+
+And the subtlety of Brahman is greater than that of Prakriti. The extent of the qualities such as knowledge, bliss, power, authority is (incomparably) greater in Brahman than in Prakriti, for the Tura Sruti says: “Prakriti is more subtle than all other things and the Supreme Lord is more subtle than Prakriti; knowledge, bliss, power and authority, and all other qualities are (infinitely) more extensive (absolutely perfect) in the Lord than in Prakriti.”
+</details>
 
 ### ***तत्त्वप्रकाशिका***
 
@@ -165,6 +200,11 @@ title = "०६ समनाधिकरणम्"
 
 ॐ नोपमर्देनातः ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+प्रकृतेरपि सूक्ष्मं ब्रह्म प्रमाणतः ज्ञानान३न्दादिगुरपरिमाणतश्चाधिकम् । कुतः तथोपलब्धेः "सर्वत’ इति (तरश्रु) तथा श्रुतेः । अतोऽपि प्रकृतेः न ब्रह्म साम्यमित्यर्थः ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॐ नोपमर्देनातः ॐ ॥ १० ॥
@@ -180,6 +220,13 @@ title = "०६ समनाधिकरणम्"
 प्रकृतेः प्राकृतस्यापि ये गुणास्ते तु विष्णुना ।
 
 नियता नैव केनापि नियता हि हरेर्गुणा’ इति भविष्यत्पर्वणि ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**Hence, without prejudice (to the supremacy, i.e., the special attributes of the Lord, there is the aforesaid equality between Prakriti and the Lord).**
+
+Hence, i.e., as the equality and the absence of equality have been pointed out without any prejudice whatever to those that are His special attributes, (i.e., His supremacy), the equality between Prakriti and the Lord obtains (as declared in Scripture). Accordingly the Bhavishyat Parvan says: “With regard to time and place, Prakriti is on an equality with the Supreme Lord. The absolute freedom from bondage is also common to both; but her freedom depends upon the Lord’s grace; while the perfect Lord is absolutely free by virtue of His own nature. Further, she meditates on the Lord through eternity; the qualities of Prakriti and of the souls under the control of Prakriti are (both) ruled by Vishnu, whereas the qualities of Hari are not limited by any other."
+</details>
 
 ### ***तत्त्वप्रकाशिका***
 
@@ -213,11 +260,25 @@ title = "०६ समनाधिकरणम्"
 
 ॐ अस्यैव चोपपत्तेरूष्मा ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+अतः साम्यतदभावयोः साधितत्वात् ।
+
+नोपमर्देन स्वातन्त्रादिगुणाबाधेन । प्रकृतेः परमात्मना नित्यमुक्तत्वादिनैवसाम्यमित्यर्थः ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॐ अस्यैव चोपपत्तेरूष्मा ॐ ॥ ११ ॥
 
 ‘द्विधा हीदमवदृश्यते ऊष्मावदनूष्मावच्च । तत्रोष्मावत्परं ब्रह्म यन्न जिघ्रन्ति न पश्यन्ति न शृृण्वन्ति न विजानन्ति । अथानूष्मावत्प्रकृतिश्च प्राकृतं च यन्न जिघ्रन्ति जिघ्रन्ति च यन्न पश्यन्ति पश्यन्ति च यन्न शृृण्वन्ति शृृण्वन्ति च यन्न जानन्ति जानन्ति च’ इति सौपर्णश्रुतेः किञ्चित्साम्योपपत्तेः ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**And to show the reason for this (such qualified equality) only, the Ushma-Sruti (proceeds).**
+
+And the reason for the equality (only limited) is seen from the following Sauparna Sruti; "Indeed this appears to be of two kinds that possessed of power to remain unperceived and that which is not possessed of such power. Of these, that possessed of the power is the perfect Brahman which they neither smell, nor see, nor hear, nor perceive. Then that which is not possessed of the power comprises Prakriti, (Prakrita) and other intelligent beings which they do or do not smell, see, hear or perceive."
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -263,11 +324,25 @@ title = "०६ समनाधिकरणम्"
 
 ॐ प्रतिषेधादिति चेन्न शारीरात् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+ऊष्मावत्वानूष्मावत्वप्रतिपादिका "द्विधा हीदम्’ इति (सौपर्ण) श्रुतिरप्यस्यैव किञ्चित्साम्यरूपार्थस्यैवोपपत्तेः घटनायोपपादिका भवतीत्यथर्ः ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॐ प्रतिषेधादिति चेन्न शारीरात् ॐ ॥ १२ ॥
 
 ‘असमो वा एष परो न हि कश्चिदेवं दृश्यते सर्वे ह्येतेऽणवो जायन्ते च म्रियन्ते च छिद्रा ह्येते भवन्ति । अथ परो न जायते न म्रियते पूर्णश्चैष भवति’ इति चतुर्वेदशिखायां साम्यप्रतिषेधान्नेति चेन्न । शारीराद्धि साम्यं प्रतिषिध्यते ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**If it be said that the equality with the Lord being denied of all, (Prakriti too cannot be on an equality with Him) it is to be denied; for the equality with the Lord is denied) of the individual soul.**
+
+From the following text, it may appear that the said equality of Prakriti is prohibited to be accepted: "This perfect Lord is indeed without an equal; for no other of this description is (ever) seen; (and) all these indeed are atoms, they are born and go to death; and they are indeed imperfect, while the Lord has no birth, no death and He is perfect" (Chaturveda Sikha). But the objection is to be rejected; for it is the equality with the soul that is denied in the text.
+
+Whence (is this ascertained)?
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -301,6 +376,11 @@ title = "०६ समनाधिकरणम्"
 
 ॐ स्पष्टो ह्येकेषाम् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+प्रतिषेधात् ईश्वरस्यान्यसाम्यप्रतिषेधात् । प्रकृतेः देशकालव्याप्त्यादिनापि परमात्मसाम्यं नेति चेन्न । कुतः यतः शारीरात् जीवेनैवेश्वरस्य साम्यं प्रतिषिध्यते न प्रकृतितः । अत इत्यथर्ः ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 कुतः
@@ -308,6 +388,13 @@ title = "०६ समनाधिकरणम्"
 ॐ स्पष्टो ह्येकेषाम् ॐ ॥ १३ ॥
 
 ‘अथातः समाश्चासमाश्चाभिधीयन्ते समासमाश्चाथ समानि ब्रह्मणो रूपाणि यैरुत्पत्तिः स्थितिर्लयो नियतिरायतिश्चैकं ह्येवैतद्भवत्यथासमा ब्रह्मेन्द्रो रुद्रः प्रजापतिर्बृहस्पतिर्ये के च देवा गन्धर्वा मनुष्याः पितरोऽसुरा यत्किञ्चेदं चरमचरं चाथ समाऽसमा प्रकृतिर्वाव समाऽसमा सैषा हि नित्याऽजरा तद्वशा च’ इति स्पष्टो हि माध्यन्दिनायनानां समादिवादः ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**(For) distinct is the statement (of equality and inequality) (in the texts) of some Sakhins.**
+
+"Then, therefore, those that are equals and those that are not equals are told; as well as those that are both equal and unequal. Now the equals are the manifestations of Brahman by whom creation, subsistence, destruction, order and activity are brought about ; for it is all one ; now those that are not equal, viz., Brahmâ, Indra, Rudra, Prajâpati, Brihaspati and the rest of the gods, Gandharvas, men, fathers, Asuras and what else remains of the animate and the inanimate nature. Now that which is both equal and unequal. Indeed Prakriti is both equal and not equal to the Lord ; for she is eternal, destitute of old age, and obedient to Him.” Thus very distinct is the statement of equality, etc., of the Madhyandinayanas.
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -334,3 +421,46 @@ title = "०६ समनाधिकरणम्"
 एकेषां माध्यन्दिनानामथासमा इति श्रुतौ जीवानामसमत्वादिवादः स्पष्टोऽस्ति हि यस्मा-त्तच्छरीरादेवासमत्वोक्तिरित्यर्थः ।
 
 [Load More](javaऽcriptःvoid(0))
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+हि यस्मात् । एकेषां शाखासु प्रकृतेः अथेति (माध्यन्दिन) समाऽसमत्ववादः स्पष्योऽस्ति तस्मादित्यर्थः ।
+</details>
+
+## ॐ स्मर्यते च ॐ
+
+## **सूत्रभाष्यम्**
+
+॥ ॐ स्मर्यते च ॐ॥ १४॥
+
+मत्स्यकूर्मवराहाद्याः समाः विष्णोरभेदतः । ब्रह्माद्यास्त्वसमाः प्रोक्ताः प्रकृतिश्च समासमा ।। इति च वाराहे ।।14।।  
+।। इति समनाधिकरणम् ।।6।।
+
+<details><summary>Subba Rau (English)</summary>
+
+**(And) this is also said in the Smriti.**
+
+In the Varaha Purana it is said, “ Matsya, Kurma, Varâha and others are equals ; for they are not different from Vishnu ; Brahma and others are said to be non-equals ; while Prakriti is both equal and not equal.”
+</details>
+
+<details><summary>त्रिविक्रमपण्डिताचार्यः (तत्त्वप्रदीपः)</summary>
+
+स्मर्यते च ॥
+
+मत्स्यकूर्मवराहाद्याः समा विष्णोरभेदतः ।
+ब्रह्माद्यास्त्वसमाः प्रोक्ताः प्रकृतिश्च समासमेति च वाराहे ॥
+
+॥ इति समनाधिकरणम् ॥ ६ ॥
+</details>
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+कृष्णादिभिरुक्तार्थे मत्स्य इति (वाराहे) स्मर्यते चेत्यर्थः ।
+
+॥ ७ ॥ पराधिकरणम् ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : अस्येति प्रस्तुतं किंचित्साम्यमुच्यते । चः समुच्चये । उपपत्तेरिति षष्ठी । ऊष्मेति तत्पदोपेतश्रुतिरुच्यते । "द्विधा हीदमवदृश्यते ऊष्मावदनूष्मावच्च । तत्रोष्मावत्परं ब्रह्म यत्र जिघ्रती"त्यादिनेशस्योष्मात्वं देव्या उष्मात्वमनूष्मात्वं च वदंती श्रुतिर्देवदेव्योरस्यैव किंचित्साम्यस्यैव उपपत्तेरर्थे भवति तस्योपपादिका भवति । यतोऽतश्च किंचित्साम्यं तयोरित्यर्थः ॥ उक्तमाक्षिप्याऽऽह । तंत्र : अस्येत्यास्ति । "सर्वे ह्येतेऽणवो जायंत म्रियंते चे" त्यादि श्रुतावीशादन्येषु नित्यसर्वगतत्वाद्यभावस्येश तद्भावस्य चोक्त्या अस्य देशकालव्याप्त्यादिनाऽपि साम्यस्य प्रतिषेधात् देवदेव्योर्देशादिव्याप्त्यादिनापि साम्यमिति चेन्न । शारीरात् जीवात् साम्यस्यैवेशस्य श्रुतौ प्रतिषेधात् । प्रकृतेस्तत्प्रतिषेधाभावादित्यर्थः । शारीरादित्युक्तिस्तस्य शारीरत्वेन नित्यसर्वगतत्वायोगादिति सूचयितुम् । कुतः सामान्यश्रुतेः शारीरसाम्यभावरूपविशेषपरत्वमित्यत आह । तंत्र : एकेषां माध्यंदिनानां "अथाऽसमा ब्रह्मेंद्रो रुद्र" इति श्रुतौ जीवानामेत्रासमलोक्तिपूर्वकं प्रकृतेः समासमत्ववादः स्पष्टोऽस्ति यतोऽत इत्यर्थः । न विशेषश्रुत्यैव सामान्यश्रुतेर्बाधः ॥ विशेषस्मृत्या चेत्याह । तंत्र : "ब्रह्माबास्वसमाः प्रोक्ताः प्रकृतिश्च समासमे"ति स्मर्यते असमत्वं समासमत्वं चातश्चैवमित्यर्थः ।
+</details>

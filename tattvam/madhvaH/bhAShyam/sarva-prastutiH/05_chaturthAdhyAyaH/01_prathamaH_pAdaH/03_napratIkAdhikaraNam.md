@@ -21,6 +21,13 @@ title = "०३ नप्रतीकाधिकरणम्"
 
 ॥ इति नप्रतीकाधिकरणम् ॥ ३ ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**In the case of the symbol, it should not be contemplated as Atman (the Lord); for He is not the symbol: (but He is in the symbol).**
+
+From a wrong notion that may be caused by the words of such texts as: "Meditate on Name as Brahman, &c.," (Ch. VII. 1.5), the symbol should not be identified with Brahman; but Brahman is to be contemplated as present in the symbol. And this is said in the Brahma Tarka: "From Naman to Prana both being spoken of in the nominative case (as identical) the dull-witted may mistake and identify Naman, etc., with Brahman. Only the presence of Brahman in Naman and other symbols is meant to be declared by the passage. Accordingly the words in the nominative case are taken to be in the locative; for the nominative can stand for all the cases."
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 न प्रतीके नहि सः ॥ शब्दभ्रान्त्या शब्दतो भ्रान्त्या । न प्रतीके विष्णोः प्रतिमात्मके नामादौ तद्भावदृष्टिः कार्या प्रतीकं ब्रह्मेति । न हि स भगवान् प्रतीकं भवति । अविद्यमानोपासने च महान् दोषः । उभयोः प्रतीकब्रह्मशब्दयोः प्रथमात्वत ऐक्यदृष्टिर्विहितेति भ्रान्तिर्भवति । प्रथमात्वत इति सन्निकृष्टोपलक्षणम् । प्रथमात्वाद्द्वितीयात्वाद्वेत्यर्थः । शाखान्तरे प्रथमात्वाद्वा तथोक्तम् । ‘‘षट्सु द्वितीया’’ इति च सूत्रम् ॥

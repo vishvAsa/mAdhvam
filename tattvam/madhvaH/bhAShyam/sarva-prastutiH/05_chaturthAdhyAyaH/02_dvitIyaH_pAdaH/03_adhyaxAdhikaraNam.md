@@ -27,6 +27,15 @@ title = "०३ अध्यक्षाधिकरणम्"
 
 ॥ इति अध्यक्षाधिकरणम् ॥ ३ ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**He (Prana) enters into the Supreme Lord (the omniscient Lord), as seen from the statements, etc., (as to Prana’s) going to Him.**
+
+He, Prana, enters into the Supreme Lord ; for the text declares thus : “All go to Prana, Prana goes to the Perfect (Being) ; all the gods act after (are guided by) Prana ; Prana acts after (is guided by) the Perfect ; therefore they call Him the Prana of Prana (the Breath of breath).” (Another Sruti says) : “'The Prana enters into the Highest Deity.” (This is also seen from the following Smritis) : “All the gods (below Fire), when they are released from the effects of Karma enter into Fire and enjoy their blessings ; so does Fire entering into Indra, Indra into Vayu, and he too entering into the Supreme Lord enjoys the blessings separately (conferred on him) ; but the measure of bliss ordained for each of them is on no account to become the portion of any other ; consequently it is granted that the perfect bliss of the Lord cannot be (desired or obtained) by others ; for the Sruti says : “O Vishnu no one has approached Thy glory, etc.”
+
+“The entering of Prana into Light is described by the wise to take place only by the way, for, it is not possible to suppose his entering into any other than the Supreme Lord, the cause of all,” and so on.
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 ‘‘इन्द्रश्च वायुमाविश्य’’ इति पूर्वोक्तसुपर्णीसुपर्णवाणीद्वारेणेति द्रष्टव्यम् । सावकाशानवकाशयोरनवकाशस्य बलवत्त्वात् ।
@@ -108,3 +117,11 @@ title = "०३ अध्यक्षाधिकरणम्"
 कस्यापीति ॥ सर्वेषां प्राणद्वारा मोक्षनियमादिति भावः ॥ पूर्वोक्तमेवेति ॥ प्राणस्य भगव-दुत्पन्नत्वं विशेषप्रमाणादर्शनं चेत्यर्थः ॥ श्रुतिसद्भावादिति ॥ न प्राणः किञ्चिदाश्रित इत्यादि-श्रुतिसद्भावादित्यर्थः ॥ उक्तमिति ॥ अनन्येश्वरता प्राणे तदन्येश्वरवर्जनमितीश्वरेतरानधीनत्वं तच्छ्रुत्यर्थ इति चक्षुरादिवदित्यत्रोक्तमित्यर्थः ॥ महान्तमिति ॥ अस्य प्राणस्य महिमानं महान्तमाहुः कुतः यद्यस्मात्स्वयमन्यैरनद्यमानो ऽभक्ष्यमाण एवान्नमत्तीत्यर्थः ॥ ॐ सोऽध्यक्षे तदुपगमादिभ्य ॐ ॥ स प्राणोऽध्यक्षे परमात्मनि विलीयते कुतस् तदुपगमादिभ्यस् तस्य परमात्मन उपगमः प्राप्तिर् आदिपदेन तदनुप्राणनतत्प्रवेशादितत्प्रतिपादकश्रुतिसद्भावादित्यर्थः ॥ इति न्यायेनेति ॥ इत्युक्तन्यायेनेत्यर्थः । रुद्रादिसकलजीवप्राप्यत्ववत्तच्चेष्टकत्वादिना श्रुत्युक्तस्वातन्त्र्यो-पपत्तिरिति भावः । अन्यैर् ईशात् ॥ प्राणत्व इति ॥ वायुत्वावस्थायामित्यर्थः । तस्य चतुर्मुखत्वेन पुनर्जननाद् विलीनो हि प्रकृतौ संसारमेतीति श्रुतिरिति भावः ॥
 
 ॥ इति अध्यक्षाधिकरणम् ॥ ३ ॥
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+सः चतुर्मुखः अध्यक्षे अधिपतौ परमात्मनि लीयते । कुतः तदुपगमादिभ्यः परमात्मप्राप्त्यादिप्रतिपादकेभ्यः "सर्व’ इत्यादिश्रुत्यादिभ्यः इत्यर्थः ।
+
+॥ ४ ॥ भूताधिकरणम् ॥
+</details>
+

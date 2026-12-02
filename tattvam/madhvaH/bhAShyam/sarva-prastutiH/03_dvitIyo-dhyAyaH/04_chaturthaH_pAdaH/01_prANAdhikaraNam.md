@@ -21,6 +21,19 @@ title = "०१ प्राणाधिकरणम्"
 
 यथाऽऽकाशादयः परमात्मन उत्पद्यन्ते तथा प्राणा अपि ।
 
+<details><summary>Subba Rau (English)</summary>
+
+**Thus (for the same reasons) all the Breaths (i.e., the organs of sense) (are things originated).**
+
+In this Pada, the Sutrakara reconciles the contradiction presented by the Vedic texts which are strengthened by some (special) reasons against other texts.
+
+"Breaths (Pranas) only were in the beginning of the world; from them the elements came forth; out of the elements, the egg of the universe was produced; and within the egg these worlds were created. Therefore Breaths only are without a beginning; Breaths are without an end;" thus in the Kashayana Sruti, non-originatedness of Breaths is spoken of. And in the Bhavishyat Parvan it is said "As there is no material cause for Breaths, the organs of sense, they are said to be non-originated; for all creation is made out of the material cause as observed in the case of all that are effected."
+
+"From that Lord Prana, the Chief of Breaths, are produced the mind and all the organs of senses too (Ath. II. 1-3). This Sruti shows that Breaths have an origin. To remove this contradiction, the following sutra proceeds.
+
+Just as ether, etc., are produced from the Supreme Lord, so also are the Breaths (senses) for the reasons (given in the previous pada) born (of Him).
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 युक्तिसहिताभिः श्रुतिभिर्विरोधं श्रुतीनां निराकरोत्यनेन पादेन प्राणविचारात्मकेन प्रायः । तेषु युक्तेरुपजीव्यत्वेन तद्विरोधस्य परिहरणीयत्वात् । ननु यद्यपि श्रुतीनां केवलानां समबलानां मिथो विरोधो विचारणया परिहरणीय इति युज्यते, आसां मुख्यवृत्तिरासां गौणीति, आसामसौ विषय आसामयमिति वा । यत्र युक्तिसहिताभिः श्रुतिभिः श्रुतयो विरुध्यन्ते तत्र न विचारणावकाशः । बलवद्विरोधे गौणार्थत्वाश्रयणस्य प्राप्तत्वात् । अतस्सिद्धार्थत्वात्कृतमत्र मीमांसयेति ॥ नायं दोषः । सयुक्तिकाभिरेव निर्णयश्रुतिभिः परिहरिष्यमाणत्वाद्विरोधस्य । विषयविवेकस्य वा प्रदर्शयिष्य-माणत्वात्तत्र तत्र । अस्मिन्पादे प्रायः प्राणाः समस्ता व्यस्ता वा विषयः । अत्र तूत्पद्यन्ते वा नवेति संशयः । श्रुतिविप्रतिपत्तिः संशयबीजम् । नोत्पद्यन्त इति पूर्वः पक्षः । अनुत्पत्तिश्रुतेः सयुक्तिकत्वा-दुत्पत्तिश्रुतेर्गौणार्थत्वयोगात् । ‘प्राणा एवेदमग्र आसुस्तेभ्यो भूतानि जज्ञिरे’ इति भूतकारणत्वश्रुतेः, ‘तमुत्क्रामन्तं प्राणोऽनूत्क्रामति प्राणमनूत्क्रामन्तं सर्वे प्राणा अनूत्क्रामन्ति’ इत्यादिषु देहपाते देहिनां सहोत्क्रान्तिगत्यादिश्रुतेः प्रलये च सुषुप्त इव व्यापारस्यैवोपरमादिति । अत्र सूत्रमवतारयति । तथा प्राणाः । यथाऽऽकाशादयो जीवपर्यन्ताः परमात्मन उत्पद्यन्त उक्तन्यायेन तथा प्राणा अप्युत्पद्यन्ते परमात्मन एव । तत्रोक्तन्यायानुकर्षणार्थं तथेत्युक्तम् ।
@@ -79,6 +92,16 @@ title = "०१ प्राणाधिकरणम्"
 
 ॐ गौण्यसम्भवात् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+यथा आकाशादयः विष्णोरुपद्यन्ते । तथा प्राणाः इन्द्रियाण्यपि उत्पद्यन्त एव न त्वनुत्पत्तिमन्तीत्यर्थः ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : अत्र नये "एतस्माज्जायते प्राणः" इतींद्रियजन्मश्रुतेः "प्राणा एवानाद्य" इति तद्जन्मश्रुत्या "नोपादानं हींद्रियाणामि" ति युक्त्युपेतया अविरोध उच्यते । तथेति प्रागुक्तयुक्त्यनुकर्षणार्थम् । यथा त्रियादयो जाताः "तथा प्राणा" इंद्रियाणि ईशादेवोत्पत्तिमंति । "अश्रुतेरि" त्यायुक्तहेतुम्य इत्यर्थः । अत्र "प्राणा" इतींद्रियाणि तदभिमानिनश्च । जनिरपि पराधीनविशेषरूपैव । सा च यथायोगमुपचयादिरूपा ध्येया । एवमग्रेऽपि । ननु "प्राणा एवे" ति श्रुतेरश्रुतेरिति कथमत आह । तंत्र : अनादित्वश्रुतिर्गौणी अनादिसूक्ष्मेंद्रियपरा । असंभवात् मुख्यानादित्वासंभवात् । तथा "एतस्माज्जायत" इत्यादि श्रुत्यसंभवादित्यर्थः । निरुपादानत्वादिरयाधिकाशंका-निरासाय "गौणी" ति पुनर्योगः । प्रागुक्तगौणत्वादन्याद्देशगौणत्वोक्त्यर्थमयं योग इति केचित् ॥ इतश्चैवमगित्याह । तंत्र : "इदं सर्वमसृजते" ति प्रतिज्ञानुसाराच्च प्राणा उत्पत्तिमंत इत्यर्थः । "स प्राणमसृजत" "स प्राणान्" "एतस्माज्जायते प्राणः" इत्यादिविशेषश्रुतेः । "प्राणा एवानादय" इति सयुक्तिक विशेषश्रुतिः प्रावल्यार्थं त्रागुक्तसामान्यश्रुतिस्मारणायायं योगः ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ गौण्यसम्भवात् ॐ ॥ २ ॥
@@ -90,6 +113,13 @@ title = "०१ प्राणाधिकरणम्"
 तेषां भूतैरुपचयः सृष्टिकाले विधीयते ॥
 
 परेण साम्यसम्प्राप्तेः कस्य स्यान्मुख्यनित्यता’ ॥ इति हि भविष्यत्पर्वणि ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**On account of the impossibility (of the absolute non-originatedness) the Sruti, (stating the organs to be eternal), (is to be taken to declare) secondary origin.**
+
+The Śruti which declares the senses to be eternal, does so only in a secondary sense, as it is not possible to take it to mean that they are absolutely non-originated; for the Bhavishyat Parvan says, "All the senses are eternal in their subtle germinal form; and during the period of creation, they are developed by the addition of elements. And who or what could be eternal in the absolute sense, so as to be on an equality with the Lord?"
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -154,3 +184,49 @@ title = "०१ प्राणाधिकरणम्"
     
 
 [Load More](javaऽcriptःvoid(0))
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+प्राणा एवानादय इत्यनादित्वश्रुतिः गौणी अमुख्या सूक्ष्मरूपेणानुत्पत्तिविषया । कुतः असम्भवात् इन्द्रियाणां मुख्यानादित्वायोगात् । "एतस्मात्’ इति (मुं.२-१-३) श्रुत्ययोगाच्चेत्यर्थः ॥
+</details>
+
+## ॐ प्रतिज्ञानुपरोधाच्च ॐ
+
+## **सूत्रभाष्यम्**
+
+॥ ॐ प्रतिज्ञानुपरोधाच्च ॐ॥ ३॥
+
+‘इदं सर्वमसृजत' इति ॥3॥  
+‘द्विधा हैवेन्द्रियाणि नित्यानि चानित्यानि च । तत्र नित्यं मनोनादित्वान्न ह्यमनाः पुमांस्तिष्ठत्यनित्यान्यन्यानि' इति गौपवनश्रुतौ मनसोनुत्पत्तिः   
+सयुक्तिका श्रूयते । अत आह-
+
+<details><summary>Subba Rau (English)</summary>
+
+**In order that the declaration in the argument may not be contradicted, i.e., it may be consistently maintained:**
+
+Viz., the declaration, "He created all this" (Tait. II. 6.), (the breaths or organs of sense must be held to have originated).
+
+Indeed of two classes are the organs of sense; the permanent and the non-permanent. Of them the permanent is the Mind; for the soul cannot be without the mind; other (organs) are non-permanent. Thus in the Gaupavana Sruti, absence of origin in the case of the mind is stated with a reason. Hence the Sutrakara says:
+</details>
+
+<details><summary>त्रिविक्रमपण्डिताचार्यः (तत्त्वप्रदीपः)</summary>
+
+प्रतिज्ञानुपरोधाच्च ॥
+
+स इदं सर्वमसृजतेति ॥
+
+॥ इति प्राणाधिकरणम् ॥ १ ॥
+
+तथा प्राणाः ॥ यथाऽऽकाशादयो जीवपर्यन्ताः परमात्मन उत्पद्यन्त उक्तन्यायेन तथा प्राणा अप्युत्पद्यन्ते परमात्मन एव । तत्रोक्तन्यायानुकर्षणार्थं तथेत्युक्तम् ॥ ॥ छ ॥
+
+"नित्यान्येतानि सौक्ष्म्येण हीन्द्रियाणि तु सर्वशः । तेषां भूतैरुपचयः सृष्टिकाले विधीयत "इति वचनात्प्रलये सूक्ष्मरुपमात्रस्यैव स्थित्यवगमान्नित्यांशस्य तनीयस्त्वेनानादित्वश्रुतेर्गौणार्थत्वादितरस्य महीयस्त्वेनेतरश्रुतेर्मुख्यार्थत्वात्। तात्विकदेवोत्तमानां प्राकृतदेहाधिष्ठितेन्द्रियव्यापारपूर्वकत्वाद्भूतसृष्टेर्भूतकारणत्वव्यपदेशोपपत्तेः । गत्यादेश्च भाक्तत्वेन वक्ष्यमाणत्वात् ॥ ॥ छ ॥
+
+इदं सर्वमसृजतेति प्रतिज्ञानुपरोधस्य च पालनीयत्वात् । चकाराद्विभक्तशक्तित्वाच्चोत्पद्यन्त इति सिद्धान्तः । एवमुपरि च यथासम्भवं योजनीयाः संशयादयः। केवलश्रुतिरत्रत्यैव । उत्तराधिकरणयोर्विशेषश्रुतिकारणकः पृथगारम्भः ॥ ॥ छ ॥
+
+इति प्राणाधिकरणम् द्विधा हैवेन्द्रियाणि नित्यानि चानित्यानि च । तत्र नित्यं मनोऽनादित्वान्न ह्यमनाः पुमांस्तिष्ठत्यनित्यान्यन्यानीति गौपवनश्रुतौ मनसोऽनुत्पत्तिः सयुक्तिका श्रूयते । अत आह--
+</details>
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+"स इदं सर्वमसृजत’ (तै.२-६) इति प्रतिज्ञानुपरोधात् प्रतिज्ञानुसाराच्च प्राणा त्पाद्यन्त इत्यङ्गीकार्यमित्यर्थः ॥
+</details>

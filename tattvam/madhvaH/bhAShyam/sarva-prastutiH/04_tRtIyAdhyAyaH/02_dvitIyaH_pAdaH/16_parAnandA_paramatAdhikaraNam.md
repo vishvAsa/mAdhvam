@@ -17,6 +17,13 @@ title = "१६ परानन्दा (परमता)धिकरणम्"
 
 अतोऽलौकिकत्वात्परमेव ब्रह्मानन्दादिकम् ।
 
+<details><summary>Subba Rau (English)</summary>
+
+**(The qualities of Brahman are of a different nature), on account of His being declared as the bridge, as that which is beyond measure (absolutely perfect), as related (the original of the reflected qualities in the soul), and as being quite distinct from those of the world.**
+
+The bliss, etc., of Brahman should not be thought to be similar to those of the world, (though they are spoken of by the same words); but they are quite distinct in nature from those of the world. For in the following texts and the like: "This bliss is the bridge that supports (Ch. VIII. 4.1); " "This which is the bliss of the perfect." "This is the immortal glory of the Brâhmaṇa (i.e., the Lord)" (Bri. VI. 4.23), the Lord's bliss is designated the bridge or the support of all. In the text, "That from which speech recoils" (Tait. II. 4), immeasurableness is told of the Lord (and of His excellences). In the text, "All other beings live but by a drop of the bliss of this Lord" (Bri. VI. 3.32), the relation between the Lord and the world is shown. And the separateness is shown thus: "The knowledge of the souls is a different thing, the knowledge of the perfect Lord is a different thing. For the knowledge of the Supreme is declared to be perfect, wholly and eternally of blissful and immutable nature." Therefore on account of their being essentially different in nature from those of the world, Brahman's bliss, etc., are surely quite distinct.
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 अत्र ‘एतस्यैवाऽनन्दस्ये’त्यादिना एतदंशप्रतिबिम्बत्वेनैतदधीनत्वादुपजीव्योपजीवकसम्बन्ध उच्यते नियम्यनियामकलक्षणश्च ।
@@ -87,6 +94,11 @@ title = "१६ परानन्दा (परमता)धिकरणम्"
 
 ॐ दर्शनात् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+ब्रह्मगुणजातं परं लोकविलक्षणम् । कुतः सेतून्मानसम्बन्धभेदव्यपदेशेभ्यः "एष सुतुः’ (छां.८-४-१) इति सेतुत्वोक्तेः । "यतो वाचः’ (तै.२-४) इत्युन्मानशब्दितपूर्णत्वोक्तेः । "एतस्यैवानन्दस्य’ (बृ.६-३-२२) इति बिम्बप्रतिबिम्बभावसम्बन्धोक्तेः । अन्यज्ज्ञानंत्विति लौकिकानन्दाद्भेदोक्तेश्चेत्यर्थः ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ दर्शनात् ॐ ॥ ३३ ॥
@@ -108,6 +120,15 @@ title = "१६ परानन्दा (परमता)धिकरणम्"
 आनन्दो नेदृशानन्द इत्युक्ते लोकतः परम् ।
 
 प्रतिभाति न चाऽभाति यथावद्दर्शनं विना’ इति ब्रह्मतर्के ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**And because (the bliss, etc., of the soul) are perceptible.**
+
+For the very reason that the bliss, etc. of the souls are given in perception, (while those of the Lord are not), (the distinct nature of the latter is settled). The Kaundinya Sruti also says, "Unperceived, indescribable and inconceivable are the bliss, wisdom, power and strength of Brahman; hence they call Him Brahman, hence they call Him Brahman."
+
+Then how does that come to be designated 'bliss,' (etc.) which is not within the range of perception in the world? In reply to this question the Sutrakara says:
+</details>
 
 ### ***तत्त्वप्रकाशिका***
 
@@ -142,3 +163,61 @@ title = "१६ परानन्दा (परमता)धिकरणम्"
 अन्यानन्दादीनां मनोवाग्गोचरत्वात् तदगोचरब्रह्मानन्दस्य तद्वैलक्षण्यमित्यर्थः । वक्ष्यमाण-श्रुत्यनुसारेण दर्शनपदमन्यथोपलक्षणमिति भावेनाह ॥ मनोवागिति ॥
 
 [Load More](javaऽcriptःvoid(0))
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+अन्यानन्दादीनां प्रत्यक्षसिद्धत्वान्मनोवाग्विषयत्वाच्च ब्रह्मानन्दस्यातथात्वादेव लोकविलक्षणत्वमित्यर्थः ।
+</details>
+
+## ॐ बुद्ध्यर्थः पादवत् ॐ
+
+## **सूत्रभाष्यम्**
+
+॥ ॐ बुद्ध्यर्थः पादवत् ॐ॥ ३४॥
+
+जीवेश्वरसम्बन्धज्ञापनार्थमप्रसिद्धोपि पादो यथा पादशब्देन व्यपदिश्यते ‘पादोस्य विश्वा भूतानि' इति तथा ।   
+अलौकिकोपि ज्ञानादिस्तच्छब्दैरेव भण्यते । ज्ञापनार्थाय लोकस्य यथा राजेव देवराट् ।। इति च पाद्मे ।।34।।  
+।। इति परानन्दाधिकरणम् ।।16।।  
+परानन्दमात्रत्वे कथं ब्रह्माद्यानन्दादीनां विशेष इत्यत उच्यते
+
+<details><summary>Subba Rau (English)</summary>
+
+**The designation is to aid the understanding, as in the case of the word 'foot.'**
+
+For the purpose of inculcating into our mind the relation between the Lord and the soul, though he is distinct from the Lord's forms (Amsas) and quite unlike the limb (foot) which is so called in the world, still the whole world is designated a 'foot' of God (by the word 'foot'), as in the text, "All beings are His foot." (Rv. X. 90.3). So also are the Lord's qualities spoken of by words that have obtained usage in the world. The Padma puranahas the following to the same effect: "The wisdom, etc., of the Lord are none of the world; they are spoken of by the same terms to assist the understanding of the world; as in the familiar illustration, 'As the king of men is in this world, so is the king of the gods in heaven.'
+
+If the bliss, etc., of all the souls are only the reflection of the Lord's, then how to account for the difference of the same qualities in Brahma and other souls? To clear this doubt the following is stated.
+</details>
+
+<details><summary>त्रिविक्रमपण्डिताचार्यः (तत्त्वप्रदीपः)</summary>
+
+बुद्ध्यर्थः पादवत् ॥
+
+जीवेश्वरसम्बन्धज्ञापनार्थमप्रसिद्धोऽपि पादो यथा पादशब्देन व्यपदिश्यते पादोऽस्य विश्वा भूतनीति तथा ॥
+
+अलौकिकोऽपि ज्ञानादिस्तच्छब्दैरेव भण्यते ।
+ज्ञापनार्थाय लोकस्य यथा राजेव देवराडिति च पाद्मे ॥
+
+॥ इति परानन्दाधिकरणम् ॥ १६ ॥
+
+परमतस्सेतून्मानसम्बन्धभेदव्यपदेशेभ्यः ॥ अत्र ’’ एतस्यैवाऽनन्दस्ये ’’ त्यादिना एतदंशप्रतिबिम्बत्वेनैतदधीनत्वादुपजीव्योपजीवकसम्बन्ध उच्यते नियम्यनियमाकलक्षणश्च ॥
+
+’’ प्रतिबिम्बरूपविप्लुटकांस्तदानन्दस्य चाखिलः ।
+मुक्ता ब्रह्मादयोऽश्नन्ति तारतम्येन नित्यदे "ति महासंहितायम् ॥
+
+आधारत्वामितत्वोपजीव्यत्वानियामकत्वानां व्यपदेशात् ’’ नित्यानन्दाव्ययं पूर्णं परज्ञानं विधीयत ’’ इत्याधिक्येन वैलक्षण्यव्यपदेशाच्च सर्वस्मादुत्तममेव ब्रह्मानन्दादिकम् ॥ ॥ छ॥
+
+अदृष्टत्बं परस्मादन्यैः । सर्वात्मनाऽस्पष्टत्वेन चाव्यवहार्यम् । अहेयोपादेयम् ॥
+
+’’ ब्रह्माद्या यन्न जानन्ति कारणाद्यभिमानिनः ।
+जानन्त्यनुग्रहाच्चास्य प्रधानाग्निं यथार्चिषः ॥
+
+परानन्दमात्रात्वे कथं ब्रह्माद्यानन्दानां विशेष इत्यत्रोच्यते -
+</details>
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+यथा लोकपादविलक्षणेषु जीवाख्यभूतेषु "पादोऽस्य विश्वा भूतानि’ (ऋ.१०-९०-३) इति पादपदप्रयोगः । बुद्धयर्थः भूतानां ईशांशत्त्वज्ञापनार्थः । तथाऽलौकिकेऽपि ब्रह्मानन्दादावानन्दपदप्रयोगः । बुद्धयर्थः अनुकूलतया वेदनीयत्वादिधर्मज्ञापनार्थ इत्यथर्ः ।
+
+॥ १७ ॥ स्थानविशेषाधिकरणम् ॥
+</details>

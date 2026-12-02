@@ -29,6 +29,13 @@ title = "०५ आदित्यादिमत्यधिकरणम्"
 
 ॥ इति आदित्यादिमत्यधिकरणम् ॥ ५ ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**And the gods should contemplate the limbs (of the Lord as their abode); for it is reasonable.**
+
+The contemplation on the part of the gods of the members of the Lord as their source and abode is necessary to be made as declared in Scripture, e.g., "From the eye the sun was born (Ṛv. X. 90.13)." As the various members are the place of their origin and their support and during release they have to enter into those members, it is but reasonable that they should contemplate in that manner. The following is said in the Narayana Tantra: "Even in the case of a person whose mind is distracted owing to any grief or ill-health and who is consequently unable to contemplate the qualities of Brahman, the contemplation of Vishnu as Brahman (the perfect) should at least be always remembered (practised) and never to be given up; for in the attribute of perfectness all other qualities are admitted to be comprehended; and by the gods the several members of Vishnu, from which they sprang, should be contemplated. For the wise say that their release consists in their entering into those members and they are ever resting upon them. Hence such contemplation is especially necessary (for the gods)."
+</details>
+
 ### ***तत्त्वप्रकाशिका***
 
 अत्र भगवदपरोक्षसाधनस्याङ्गाश्रितत्वेन देवतोपासनस्यावश्यकत्वसमर्थनादस्ति शास्त्रसङ्गतिः । अन्यथा तन्न्यायेनात्मत्वस्याप्यावश्यकत्वाभावप्रसङ्गात्समर्थनीयमेतत् । भगवदङ्गाश्रितत्वेन देवतोपासनं देवानामुक्तम् । तत्र स्वस्य स्वोपत्त्यङ्गाश्रितत्वेनोपासनं विषयः । सदा सर्वथा कार्यं न वेति सन्देहः । द्विविधोपास्तिदर्शनं सन्देहबीजम् । न सदा सर्वथा तथोपासनं देवैः कार्यमिति पूर्वः पक्षः । सूर्यादीनां विविधस्थानेषु सञ्चरणेन सदा भगवच्चक्षुराद्याश्रितत्वाभावात् । सदा चक्षुराद्याश्रितत्वाभावेऽपि तथोपासनस्यानर्थफलत्वात् । गुणान्तरेषु सत्सु भगवदङ्गाश्रितत्वेन विशिष्य स्वचिन्तने कारणविशेषाभावाच्च । अतः सत्यप्याश्रयिभावसम्बन्धे तस्य सर्वथोपास्यत्वा-भावात्तद्वत्स्वस्वामिभावे सत्यपि नात्मत्वोपासनमावश्यकमिति । सिद्धान्तयत्सूत्रं पठित्वा व्याचष्टे ॥ आदित्यादीति ॥ ‘चक्षोः सूर्यो अजायत’ इत्यादिना यदुक्तं स्वाश्रयत्वेन भगवदङ्गोपासनं तदादित्यादिदेवैः सदा सर्वथा कार्यमेव । को विशेषहेतुः । मुक्तौ तत्र लयस्यापेक्षितत्वात् । उपासनस्य फलसाम्येन कार्यत्वात् । मुक्तौ तत्र लय एव कुतः । स्वोत्पत्तिस्थानत्वात् । यतो यस्योत्पत्तिस्तत्र तस्य लयनियमात् । न चान्यथोपासनप्रसङ्गादेतदयुक्तम् । नित्यं रूपान्तरेणाङ्गानां स्वाश्रयत्वादिति भावः । अतीताधिकरणसहितैतदधिकरणार्थे स्मृतिं चाह ॥ नारायणेति ॥ स्वोत्पत्त्यङ्गं स्वाश्रयत्वेन चिन्त्यम् । अत एतदुपासनस्यावश्यकत्वादुक्तमपि युक्तमिति सिद्धम् ॥

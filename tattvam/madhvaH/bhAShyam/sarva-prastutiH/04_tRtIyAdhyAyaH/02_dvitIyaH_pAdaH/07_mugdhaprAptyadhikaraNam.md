@@ -25,6 +25,15 @@ title = "०७ मुग्धप्राप्त्यधिकरणम्"
 
 स ईशः परमो ज्ञेयः परमानन्दलक्षण’ इति (हि) कौर्मे ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**There is half entering into Brahman in a swoon; on account of this remaining as the only possible alternative.**
+
+When falling into a swoon, the soul has a half entering into Brahman. The following is said in the Varâha Purâna, "When the soul is at a distance from the Lord in the heart, he will be in the state of wakefulness; when he is nearer to Him, he is in dreams. When he has entered into the Lord, he sleeps. These three states being of such description, the state of being in a swoon has this only explanation left, that is, it is half entering into the Lord; for in this state there is the sensation of pain only continued (as observed on recovery)." Like the other three states, this too is brought about by the Lord only and from this senseless state, the soul is restored to consciousness by the same Lord. And this is said in the Kurmapurana, "He is, (let it be understood), the Supreme Lord, only from whom the state of swooning and recovery from it proceed; for He is of that essence which consists of perfect bliss."
+
+We see that things like a jar, etc., occupying different positions are different from Brahman, and from each other, and that they are in the relation of being the support and the supported. (Similarly Visva, Taijasa, Pragna and other manifestations) of the Lord having different places may differ from each other (and be of different grades) and related to each other as the support and the supported. To prevent such a wrong view, the Sutrakara says:
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 ‘मुग्धं’ मोह इति व्याचख्यौ । भावे क्तप्रत्ययदर्शनात् । सोऽपि तत एवेत्युक्तहेतुभ्य एव सिद्धम् ।
@@ -100,3 +109,14 @@ title = "०७ मुग्धप्राप्त्यधिकरणम्"
 ननु हृदयकण्ठमध्ये प्रवेशावस्थानरूपमोहस्य पृथगवस्थात्वे दक्षिणाक्षिकण्ठमध्यप्रवेशा-वस्थानस्यापि पृथगवस्थात्वं प्रसज्जेत । अविशेषादित्यत आह ॥ नातिदूरसामीप्यमिति ॥ दक्षिणाक्षिकण्ठमध्यप्रदेशस्य हृदयस्थानाद्दक्षिणाक्षिवदतिदूरत्वं कण्ठवदतिसामीप्यं वा नास्तीति मार्गतया तत्प्रदेशगतजीवस्य यन्नातिदूरं सामीप्यं तज्जीवस्य मोहवच्चिरकालं नास्तीति हेतोस्तस्य पृथगवस्थानस्याप्रसङ्ग इति भावः । एतद्दुःखमात्रेत्यादि तदेवाह ॥ न मोह इति ॥ अन्यार्थेति ॥ आत्मकालदुःखातिरिक्तेत्यर्थः ॥ दक्षिणाक्षीति ॥ विश्वस्य दक्षिणनयनाग्रवृत्तित्वेन तैजसस्य कण्ठाधोभागस्थमनोवृत्तित्वेन तदुभयसामीप्यं दक्षिणाक्षिस्थस्याप्यस्तीति कथमक्षिस्थो दूरस्थ इत्यर्थः । अवस्थाशब्दस्य स्त्रीलिङ्गत्वात्कथं त्रय इति पुल्लिङ्गप्रयोग इत्यत आह ॥ त्रयस्तिस्र इति ॥ कारणान्तरादर्शने न विवादाभावान्न तच्चिन्त्यत इत्यत आह ॥ मोहकारणानामिति ॥ ताडनादीनामित्यर्थः ॥ कर्मानुस्मृतीति ॥ एष ह्येव साधु कर्म कारयतीति सर्वकर्मणां भगवदधीनत्वोक्त्या मोहस्यापि कर्मत्वेन भगवधीनत्वं सिद्धम् अनुस्मृतिश्च वक्ष्यमाणा आदिशब्देन शब्दविधिग्रहणम् ॥ अत एवेति ॥ स्मृतौ भगवतो मूर्च्छातत्प्रबोधप्रवर्तकतया ज्ञेयत्वोक्तेरेवेत्यर्थः । सार्थक्यमेवेत्यत आह ॥ अनिश्चितेति ॥ नन्ववस्थितिवैशेष्यादिति चेन्नाभ्युपगमाद्धृदि हीति सूत्रेण ‘हृदि ह्येष आत्मा’ इति श्रुत्या च जीवस्य हृदये एव सर्वदाऽवस्थानाभ्युपगमात्कथमक्ष्यादि-स्थत्वमुच्यत इति चेन्मैवम् उत्तमानामंशेनाक्ष्यादिस्थत्वे विरोधाभावादन्येषामक्ष्यादिष्वभि-मानातिशयेनाक्षिस्थ इत्युक्त्युपपत्तेः । उक्तं चैतरेयभाष्ये । न हि जीवस्याक्षिणी पृथक्शिरो-बाह्वादिकं विद्यते हृदिस्थमेव हि तस्य रूपं जागरितेऽप्यक्ष्यादिषु विशेषसन्निहितं भवति दीपप्रकाशवदिति । उक्तं च बृहद्भाष्ये । ‘हृदये संस्थितो जीवो विशेषेण हरिस्तथा । चक्षुरादिषु रूपाणि जाग्रत्काले तयोः सदा । बहूनि संस्थितान्ये यदैकीभावमाप्नुयुः । हृदयस्थेन रूपेण तदा जीवो न किञ्चन । जानाति’ इति विदुः प्राज्ञा इति । उक्तं चावस्थितिसूत्रे भाष्य एव । ‘असम्यक्सम्यगिति च ह्यवस्थाभेदतः सुराः । व्याप्त्यव्याप्तियुता’ इति सप्तमतात्पर्ये ।
 
 ॥ इति मुग्धप्राप्त्यधिकरणम् ॥ ७ ॥
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+मुग्धे मुर्छायाम् । जीवस्यार्धसम्पत्तिः परमात्मन्यर्धप्रवेशः । कुतः परिशेषात् प्रसक्तप्रतिषेधपूर्वकानुमानादित्यर्थः ।
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+कुतः । परिशेषात् । आत्मविदूरत्वसामीप्यप्रवेशार्धप्रवेशेष्वाचात्रिकस्य "हृदयस्थात्परा-ज्जीव" इति स्मृत्या जाग्रदाद्यवस्थांतरत्वेनार्धप्रवेशस्यैव परिशेषादित्यर्थः । नातिदूरसामीप्याचिरकालीनत्वान्न तस्य मोहत्वमिति भावः । स्वप्नादिवन्न मोहः स्वतंत्रावस्थेति द्योतनाय व्यवधानेनास्योक्तिः । जन्मादिसूत्रोक्तसृष्ट्यादिकर्तृत्वस्य प्रपंचनमैतेयेगैः कृतमित्यपौनरुक्त्यम् ।
+</details>
+

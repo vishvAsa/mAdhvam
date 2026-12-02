@@ -17,6 +17,17 @@ title = "०१ सर्ववेदा(न्तप्रत्यया)ध�
 
 अन्तो निर्णयः । ‘उभयोरपि दृष्टोऽन्तः’ (भ.गी.२-१६) इति वचनात् । सर्ववेद-विनिर्णयोत्पाद्यज्ञानं ब्रह्म । ‘आत्मेत्येवोपासीत’ (बृ.उ.३-४-७) इत्यादिविधीनां तदुक्त-युक्तीनां चाविशिष्टत्वात् ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**(Brahman) is the object of that knowledge which results from the conclusion of an enquiry into ALL scripture; for the injunctions, etc., are not special.**
+
+In this Pada, meditation is described.
+
+In the first (Adhikarana), it is established that an accurate knowledge of all that is conveyed by the whole body of scripture is necessary to be acquired by the eligible.
+
+The word 'Anta' used in this aphorism means 'conclusion,' as it is used in "The Anta (conclusion) as to both is perceived, etc.," (Gita. II. 16). Then Brahman is the object of that perception which is produced by the consistent conclusion arrived at by a careful study of all the Vedas. For, "Meditate on Him as the Atman only" (Bri. III. 4. 7),--this and similar injunctions and the reasoning comprehended by them are not of a special character (i.e., they apply equally to all grades of devotees).
+</details>
+
 ### ***श्रीत्रिविक्रमपण्डिताचार्यविरचिता तत्त्वप्रदीपिका***
 
 भक्तानामधिकारिणां भगवदुपासनाप्रकारोऽस्मिन्पाद उच्यते । सा चोपासना द्विविधा ।
@@ -101,11 +112,28 @@ title = "०१ सर्ववेदा(न्तप्रत्यया)ध�
 
 ॐ भेदान्नेति चेदेकस्यामपि ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+पूर्वसूत्रे पूर्वपदोदितं ब्रह्म सर्ववेदान्तप्रत्ययम् । बहुव्रीहिः । यथाशक्ति सर्ववेदविषयकश्रवणाद्युत्पन्ननिर्णयजन्यज्ञानविषयम् । कुतः चोदनाद्यविशेषात् "आत्मा’ इत्यादि (बृ.३-४-७) विधीनामादिपदोदितानां "अत्र ह्यते’ (बृ.३-४-७) इत्यादिवाक्योक्तयुक्तीनां चाविशेषात् । सर्वाधिकारिसाधारणत्वादित्यर्थः ।
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : अत्र नये ध्यानांगसर्वसच्छास्त्रश्रवणमननकर्तव्यता साध्यते । प्राक् पूर्व-पदप्रकृतं ब्रह्मान्येति । अंतो निर्णयः । "उभयोरपि दृष्टोऽत" इत्यादेः । सर्ववेदानामंतेन सर्ववेदविषयश्रवणमननसाध्यनिर्णयेनोत्पाद्यप्रत्ययो ज्ञानं यस्यतद् ब्रह्म । यथाशक्ति सर्ववेदान् श्रवणादिना निर्णीय ज्ञातव्यं ब्रह्मेति यावत् । न तु स्वस्वशाखामात्रोक्तरीत्येत्यर्थः । कुतः । चोदनाद्यविशेषात् । चोदना विधिः । सोऽत्र तद्वच्छाखापरः । चोदनासु तद्वत्कल्पवादि-शाखासु अविशेषात् काण्वेरेवं ज्ञेयं माध्यंदिनैरेवमिति अधिकारिविशेषाभावात् । स एवकथं ज्ञेय इयतोपि चोदनाऽविशेषात् । चोदनाना "आत्मेत्येवोपासीते" त्यादि विधीनामविशेषात् सर्वाधिकारिसाधारण्यादित्यर्थः । अन्यथा काण्वैरेवमित्यादिरूपेण विधिसमीपे श्रवणं स्यात् । तदभावात् ज्ञायत इति भावः । आदिपदाद्युक्तिः । अधिकारिविशेषकल्पकानां ज्ञानविध्यर्थं तत्रतत्रोक्तार्थवादादिरूपयुक्तीनामविशेषादित्यर्थः । अंतेत्युक्तिः ब्रह्मज्ञानस्य श्रवणमननसाध्यत्वं वक्तुम् ॥ उक्तमाक्षिप्याऽऽह । तंत्र : "विज्ञानमानंदं ब्रह्म" "सत्यं ज्ञानमनंतं ब्रह्म" इत्यादिना प्रतिशाखं वस्तुभेदात्तैकं ब्रह्म सर्ववेदांतप्रत्ययम् । किं तु स्वस्वशाखाप्रत्ययमेव । एकस्यैव वस्तुनोऽधिकारिणा ज्ञेयत्वादिति चेत् । नेति नञ आवृत्तिः । कुतः । एकस्यामपि । प्रकृतत्वाच्छाखायामित्यन्वेति । भेदादिन्यनुषंगः । "आत्मेत्येवोपासीत कं ब्रह्म खं ब्रह्मे" इत्येकशाखायामप्यर्थभेदोक्तेरेकशाखोक्तमपि न ज्ञेयं स्यादित्यर्थः । तत्र धर्म्यनुवादेना न्यायधर्मविधानाद्वस्वैक्यमित्यंगीकारे सर्वशाखास्वपि तथा स्यादिति भावः ॥ इतश्चैवमित्याह ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ भेदान्नेति चेदेकस्यामपि ॐ ॥ २ ॥
 
 ‘विज्ञानमानन्दं ब्रह्म’ (बृ.उ.५-९-२८) । ‘सत्यं ज्ञानमनन्तं ब्रह्म’ (तै.उ.२-१) इत्यादिप्रतिशाखमुक्तिभेदान्नैकाधिकारिविषयाः सर्वशाखा इति चेन्न । एकस्यामपि शाखायां ‘आत्मेत्येवोपासीत’ (बृ.उ.३-४-७) ‘कं ब्रह्म खं ब्रह्म’ (छां.उ.४-१०-५) इत्यादिभेद-दर्शनात् ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**Should it be said that the (injunctions) differing (in different Sâkhâs), there is no (ONE Brahman conveyed by all scripture), (we reply the reasoning) is not valid, on account of (the statements describing Brahman) being different even in the same Sakha.**
+
+As in these different texts, viz., "Brahman is pure wisdom and bliss" (Bri. V. 9. 28), "Brahman is truth, is knowledge, is perfect" (Tait. II. 1), and so on, in every branch the statements (i.e., description) being different, it may be stated that all the Sâkhâs are not meant to be studied by one and the same eligible individual. But this view is wrong; for in one and the same branch, we find varying statements as, "Meditate on Him as the Atman only" (Bri. III. 4. 7), "Brahman is happiness, Brahman is (perfect) bliss" (Ch. IV. 10. 5), and so on.
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -157,6 +185,11 @@ title = "०१ सर्ववेदा(न्तप्रत्यया)ध�
 
 ॐ स्वाध्यायस्य तथात्वेन हि समाचारेऽधिकाराच्च ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+चेदिति नेति भेदादिति अपीति चावर्तते । तर्हीति शाखायामिति च लभ्यते । तथा च चेद्यदि सर्वशाखोक्तार्थानां भेदात् पृथत्क्वात् । एकेकैन सर्वशाखोक्तं ज्ञेयं न । किन्तु स्वस्वाशाखोक्तमेवेत्युच्यते । तर्हि अपि स्वस्वशाखोक्तमपि । न ज्ञेयं स्यात् । कुतः एकस्यां शाखायामपि भेदात् अर्थभेददर्शनात् । अथ यदि तत्र धर्मभेदादेकस्मिन् धर्मिणि भिन्नधर्मविधानात् प्रसङ्गभेदाच्चेति परिहार उच्यते तस्य सर्वशाखोक्तपरिज्ञानेऽपि सम इत्यर्थः ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ स्वाध्यायस्य तथात्वेन हि समाचारेऽधिकाराच्च ॐ ॥ ३ ॥
@@ -172,6 +205,13 @@ title = "०१ सर्ववेदा(न्तप्रत्यया)ध�
 सर्वकर्मकृतौ यस्मादशक्ताः सर्वजन्तवः ।
 
 शाखाभेदं कर्मभेदं व्यासस्तस्मादचीक्लृपत्’ इति समाचारे सर्वेषामधिकाराच्च ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**And because the study of scripture is such (general i.e., extending over the whole), indeed on account of the injunction being such with regard to it, and because there is eligibility for observing all the permitted (enjoined) duties, and for understanding all scripture.**
+
+The injunction or rule, "The sacred study (of the Vedas) should be made" (T.A. II. 15), is general, i.e., applicable to all (i.e., every one entitled to study the Vedas may study all of them and it is not restricted to a particular branch). And from the Smriti indicated by the term 'indeed,' viz., "By the twice born the whole Veda is to be studied and understood with all its hidden meaning." And all those that study and understand the Vedas are also fit for properly observing the duties prescribed in them as conveyed by the following: "Every person ought (to the best of his powers) to do duties daily in the way defined by all the Vedas; for, from it (such observance) the highest good (bliss) results. The division of the Vedas into branches is due to the incapability (of the students generally); for all persons (the twice born) are not able to discharge all the duties (prescribed); and accordingly Vyasa has instituted the division of the Vedas and the division of duties."
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -223,6 +263,16 @@ title = "०१ सर्ववेदा(न्तप्रत्यया)ध�
 
 ॐ सलिलवच्च तन्नियमः ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+स्वाध्यायस्य "स्वाध्यायोऽध्येतव्यः’ इति (तै.आ.२-१५) विधेः । तथात्वेन सर्वसाधारण्येनाध्ययनविधायकत्वेन । समाचारे सर्ववैदिकमर्करणे । अधिकारात् सर्वेषामधिकारसद्भावाच्च । हीति सूचितायाः "वेदः कृत्स्नेधिकन्तव्यः’ इति स्मृतेश्च एकैकेनापि सर्वशाखाध्ययनेन ब्रह्म ज्ञातव्यमित्यर्थः ।
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : स्वाध्यायस्य तथात्वेनेत्यावर्तते । स्वाध्यायस्य लक्षणया "स्वाध्यायोऽध्येतव्य" इति स्वाध्यायाध्ययनविधेरित्यर्थः । तथात्वेन अविशेषेण सर्वाधिकारिसाधारण्येन सर्ववेदाध्ययनविधायकत्वेन हेतुनेत्यर्थः । स्वाध्यायस्य सर्वशाखासमूहस्य । तथात्वेन अविशेषेणैकेनैवाऽध्येतव्यत्वेनैव "वेदः कृत्स्नोऽधिगतव्य" इति हि शब्दसूचितस्मृतेश्च । सर्ववेदांतप्रत्ययं ब्रह्म । अध्ययनस्य ज्ञानार्थत्वादिति भावः । तथा समाचारेऽधिकाराच्च । अस्याप्यावृत्तिः । "सर्ववेदोक्तमार्गेण कर्म कुर्वीति" ति स्मृत्या समाचारे सर्ववेदोक्तकर्मणः सम्यगनुष्ठाने सर्वेषामधिकाराच्च । समाचारे चर गतौ । सर्ववेदोक्तब्रह्मज्ञाने सुतरामधिकारात् । सर्ववेदांतप्रत्ययं ब्रह्मेत्यनुवर्त्य योज्यम् । शाखाभेदस्य प्रसिद्धत्वादध्ययनविधिर्विशेषनिष्ठो वाच्य इति शंकामपनेतुं हीति स्मृतिसूचनम् । शाखाभेदोऽशक्तिहेतुक इति भावः । सुधायां तु समाचारे देवानां श्रवणाद्यनुष्ठानेऽधिकाराच्चेत्यर्थः । एकैकशाखाप्रत्ययत्वे ब्रह्मणस्तेषां महामतीनामपि तत्र स्याद् । समाचारादेव वाच्येऽधिकारादित्युक्तिर्देवतानयोक्तन्यायस्मारणायेत्युक्तम् ॥ एवं तर्हि मंदानां ध्यानाऽनधिकारः स्यादित्यत आह । तंत्र : च एव । स चासौ नियमश्च सर्ववेदांतप्रत्ययं ब्रह्मेत्येष नियमः । सलिलवत् सलिलानां समुद्रप्रापिनियम इत्यर्थः । "सर्वासामपां समुद्र एकायनमि" त्युक्तो नियमः । सत्यां शक्तौ एवमेव सर्वशाखाप्रत्ययं ब्रह्मेत्यपोपि तत्तत्पुंशक्तिमपेक्ष्यैवेति भावः । सलिलेत्युक्तिः "यथा नदीनां सलिलं शक्ये सागरमभि"ति स्मृतिसूचनार्था ॥ इतश्चैवमित्याह ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ सलिलवच्च तन्नियमः ॐ ॥ ४ ॥
@@ -232,6 +282,13 @@ title = "०१ सर्ववेदा(न्तप्रत्यया)ध�
 ‘यथा नदीनां सलिलं शक्ये सागरगं भवेत् ।
 
 एवं शक्यानि सर्वाणि पुंशक्त्या ब्रह्मवित्तये’ इति ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**And that injunction is but analogous to the case of water.**
+
+Just as the natural law is that all water goes to the sea, so also is the rule that all speech (words) is meant to lead to the knowledge of Brahman; and it is said in the Agneya Purana, "Just as the water of all rivers would, if possible, find its way to the sea, so all sentences (words) according to the ability of the person lead to the knowledge of Brahman."
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -262,3 +319,38 @@ title = "०१ सर्ववेदा(न्तप्रत्यया)ध�
 
 
 [Load More](javaऽcriptःvoid(0))
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+चोऽवधारणे । तन्नियम इत्यत्र पञ्चमीतत्पुषकमर्धारयौ । सलिलवत् सलिलमिव । तन्नियमः यथा सर्वेषां सलिलानां प्रतिबन्धाभावमपेक्ष्यैव समुद्रैकाश्रयत्वनियमः । तथाऽत्रापि तस्याः पुरुषशक्तिमपेक्ष्यैव तन्नियमः । सर्ववेदोक्तप्रकारेण ध्यानेन ब्रह्म ज्ञातव्यमिति नियम इत्यर्थः ।
+</details>
+
+## ॐ दर्शयति च ॐ
+
+## **सूत्रभाष्यम्**
+
+॥ ॐ दर्शयति च ॐ॥ ५॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**And (Śruti) directly shows (that).**
+
+In the Chaturveda Sikha it is said: "For the Lord cannot be realised by means of studying limited portions of scripture; so the Supreme Lord is to be enquired into by a study of all the Vedas; therefore he who seeks release shall desire (endeavour) to know the Lord by studying, and deciding as to the (true) meaning of, all the Vedas." It is also said in the Brahma Tarka, "Only on the proper study and understanding of all the Vedas (supplemented by a study of) Itihasas, Puranas and the doctrines of logical principles guiding their interpretation (Mīmāṁsās), Vishnu is possible to be known, not otherwise."
+
+An objection arises here. Brahman should be only known by a complete study of all the Vedas, but need not be contemplated (as consisting of all the attributes given in all the Vedas), as it would be impossible (for one individual). In reply the Sutrakara says:
+</details>
+
+<details><summary>त्रिविक्रमपण्डिताचार्यः (तत्त्वप्रदीपः)</summary>
+
+दर्शयति च ॥
+
+सर्वैश्च वेदैः परमो हि देवो जिज्ञास्योऽसौ नाल्पवेदैः प्रसिद्ध्येत् ।
+तस्मादेनं सर्ववेदानधीत्य विचार्य च ज्ञातुमिच्छेन्मुमुक्षुरिति चतुर्वेदशिखायाम् ॥
+
+सर्वान्वेदान्सेतिहासान्सपुराणान्सयुक्तिकान् ।
+सपञ्चरात्रान्विज्ञाय विष्णुर्ज्ञेयो नचान्यथेति च ब्रह्मतर्के ॥
+
+॥ इति सर्ववेदान्तप्रत्ययाधिकरणम् ॥ १ ॥
+
+सर्वैर्वेदैर्ज्ञेयो नोपास्योऽशक्यत्वादित्यत आह--
+</details>

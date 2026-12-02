@@ -35,6 +35,15 @@ title = "०२ उपसंहाराधिकरणम्"
 
 गुणैरपि न तूपास्यो ये पूर्णत्वविरोधिनः’ इति बृहत्तन्त्रे ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**All the qualities (of Brahman), positive or negative, are to be made the object of one comprehensive mental act (of a single concept, for the sake of meditation), as it is prescribed; like the acts enjoined upon (the person, e.g., Sandhyavandana) and that, too, only in the case of all excellences befitting (the supremacy of the Lord).**
+
+The Supreme Lord is to be contemplated necessarily with a comprehension of all the excellences and absence of defects declared by all the Vedas. The Bhallaveya Sruti says: "The glorious One who is Higher than the High is to be contemplated as declared by all the Vedas together with the Itihasas, Pancharatra, Puranas; and as possessing all the excellences revealed in the various parts (of them)." And this is said also in the Agneya-purana: "Just as all are bound to do, if possible, all the duties described and enjoined upon them by all the Vedas, so the glorious Lord is to be contemplated after having endeavoured to comprehend in Him at once all the excellences and the absence of all defects together; and this rule does not vary by time, place or person."
+
+And the comprehension or mentally grouping should be (only) of the attributes which are of the same kind (i.e., which become the supremacy of the Lord); but not of such as are conveyed by the text, "He wept, &c.," (Tait. S. I. 5. 1). The Brihat Tantra also says this: "He is to be contemplated only as possessing excellences, and never as having any defects; further He is not to be contemplated as possessing even those qualities which are contrary to the idea of His being perfect."
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 एवं तावत्सर्ववेदपरिज्ञानं मुख्यम् । तदशक्तौ यावच्छक्तिप्रयत्नलभ्यमित्युक्तं भवति । यद्यपि केषाञ्चिद्वितप्रज्ञानां सर्वपरिज्ञानं कथञ्चित्क्रमेण शक्यम् । तथाऽपि न सर्ववेदोदितगुणोप-संहारेणोपास्यः परः । अनन्तवेदपदोदितानन्तगुणानां युगपद्बुद्धावारोपणस्याशक्यात्वादित्यत आह– उपसंहार इत्यादिसूत्रम् ॥ गुणान् बलज्ञानादीन् दोषाभावानपहतपाप्मत्वादीन् । ‘सर्वैर्गुणैस्तत्र तत्र प्रतीतैः’इत्यनेन पूर्वोक्तं व्याचष्टे श्रुतिः । एक इति श्रुतिपदेनार्थाभेदादिति सूत्रावयवं व्याचष्टे । एको हि परमात्मा सर्ववेदेषूपास्योऽर्थः सर्वगुणात्मक इत्यर्थः । यजेतेत्यादिविधिविषयत्वेन विधिशेषाणि कर्माणि ज्योतिष्टोमादीनि । अथवा प्रधानविधिशेषभूतानि कर्माणि विधिशेषाणि प्रयाजादीनि सर्वैर्वेदैः सम्भूयोदितानि सर्वैः शाखिभिः कार्याणि । समानविषये चेत्यादेरयमर्थः । गुणानामेव चोपसंहारः कार्यो नतु ‘सोऽरोदीद्यदरोदीत्तद्रुद्रस्य रुद्रत्वं’ ‘रुद्रस्य त्वेवधनुरार्त्निः शिर उत्पिपेष’ इत्याद्यर्थानाम् । तत्र हि ‘तदधीनत्वादर्थवत्’ इत्युक्तन्यायसिद्धरोदनस्वातन्त्र्यादीनां गुणानामुप-संहारः । रोदनादीनां दोषाणामनुपसंहार एव । लोके सुखज्ञानादीनां गुणानां सप्रतियोगिकत्वदर्शनेन परमात्मन्यपि तद्व्याप्तिराशङ्कनीया स्यादिति तत्परिहाराय समानविषये चेत्युक्तम् । इयं चाशङ्का प्रथमत एव पर्यहारि ॥ दोषवर्जितमिति ॥ अत्र तूपास्तिप्रकरणे पुनर्विशोधनार्थं सूत्रितो दोषानुपसंहारो भाष्यते ॥ समानविषये चेति ॥ गुणविपरीतलक्षणदोषानुपसंहारसिद्धावपि निर्दुःखत्वादयः पृथक्पृथगुपसंहर्तव्या इत्येतदर्थं दोषाभावांश्चेति पृथग्भाष्यम् । यद्यपि दोषाभावेषु गुणव्यवहारोऽस्ति । तथाऽपि लोकवेदानुसारेण भेदोक्तिरूपदेशस्पष्टत्वाय तात्पर्यादिति । न च सुखं दुःखाभवः । सुखदुःखयोः सहोपलब्धेः सर्वसम्मतत्वात् । न च सति सुखे दुःखं नास्तीति नियमः । उक्तहेतोरेव । तस्माद्गुणोक्त्यनन्तरं दोषाभावोक्तिर्न पुनरुक्तिः स्यात् । पूर्णत्वविरोधिनोऽमित-भुक्त्वादयः ।
@@ -113,6 +122,16 @@ title = "०२ उपसंहाराधिकरणम्"
 
 ॐ अन्यथात्वं (च) शब्दादिति चेन्नाविशेषात् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+विधिशेषवत् विधिविहितस्येव । यथा विधिविहितत्वात् सन्ध्यावन्दनादिकमवश्यं कर्तव्यम् । तथा अर्थाभेदात् भेदो विभागः । सर्ववेदार्थभूतानामानन्दादिगुणानामपहतपाप्मत्वादिदोषाभावानां चाभेदात् अविभागात् । तानविभज्यति यावत् । उपसंहारः सर्वगुणानामप्येकबुध्यारोहणरूपोपसंहारः । "उपास्य एकः’ इति (भाल्लवेय) श्रुतौ विहितत्वात् कर्तव्यः । सोऽपि समाने च समानविषय एव । ये ब्रह्मणि योग्याः पूर्णत्वाविरोधिनो गुणाः । तद्विषय एव । नत्वयोग्यरोदनादौ । तथा सत्यनर्थप्राप्तेरित्यर्थः ।
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : "सर्वैश्च वेदैः परमो हि देवो जिज्ञास्य" इति श्रुतिर्दर्शयत्युक्तार्थम् । च शब्दात् "सर्वान् वेदान् सेतिहासानि"ति स्मृतिश्च । यतोऽतः सर्ववेदांतप्रत्ययं ब्रह्मेत्यर्थः । तंत्र : अत्र सार्वत्रिकगुणोपसंहारेणेशस्य ध्यानं साध्यते । सर्वत्र देति षष्ठ्यंततयाऽनुवर्तते । ब्रह्मेति च । उपसंहारो युगपद्वृद्धावारोपणम् तेन तत्पूर्वकं ध्यानं गृह्यते । सर्ववेदानां अर्थाभेदात् सर्ववेदोक्तार्थानामानंदादिगुणानां अपहतपाप्मत्वादिदोषाभावानां चाभेदादविभागेनोपसंहारः कार्यः । अविभागेन तानुपसंहृत्य ब्रह्म ध्येयमित्यर्थः । कुतः । विधिशेषवत् । शिष्यंत इति शेषाणि । विधिभिः शिष्टानि विधिशेषाणि कर्माणीत्यर्थः । यथा विहितत्वात्संध्यादिकर्म कार्यं एवं "उपास्य एकः परतः परो यो वैदैश्च सर्वैरि" ति श्रुतिविहितत्वादुत्क्रूपं ध्यानं कार्यम् । अन्यथा प्रत्यवायादिति भावः । उक्तस्यापवादः "समाने चे" ति । च एव । समान एव योग्यगुण एवोक्तोपसंहारो बोध्यः । नत्वयोग्यरोदनादिविषय इत्यर्थः । उक्तं च सांकर्षणसूत्रे "अचेतनाऽसत्याऽयोग्यान्यनुपान्यान्यफल-त्वविपर्ययाभ्यामि" ति । कर्मवदिति वाच्ये विधिशेषेत्युक्तिर्विहितत्वहेतुसूचनार्था "विधि शेषाणी" ति स्मृतिसूचनार्था च । तत्वप्रदीपे तु सर्ववेदोपास्यार्थस्य सर्वगुणात्मकस्य विष्णोरभेदादेकत्वादित्यर्थ उक्तः । विधिशेषवादिनस्य प्रधानविधिशेषभूतानि प्रयाजादीनि यथेति वार्थे इत्यर्थान्तरमप्युक्तम् ॥ उक्तमाक्षिप्यासङ्गह ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ अन्यथात्वं (च) शब्दादिति चेन्नाविशेषात् ॐ ॥ ७ ॥
@@ -120,6 +139,13 @@ title = "०२ उपसंहाराधिकरणम्"
 ‘आत्मेत्येवोपासीत’(बृ.उ.३-४-७)इतिशब्दादुपसंहारस्यान्यथात्वमिति चेन्न । एते गुणा नोपास्या इति विशेषवचनाभावात् ॥
 
 ‘सर्वैर्गुणैरेक एवेशिताऽसावुपासितव्यो न तु दोषैः कदाचित्’इति विशेषवचनाच्च । आत्मेत्यवधारणमनात्मत्वनिवृत्त्यर्थम् ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**If it be said that the contrary too (i.e., absence of necessity for a comprehensive concept of all the qualities) is seen from scripture, we reply it is not; for there is no special authority to support that view.**
+
+From the statement, "He should meditate on Him as the Atman only" (Bri. III. 4. 7), it may be supposed that the opposite (i.e., prohibition) of comprehension appears to be meant; hence there is no necessity for it. But this view is to be rejected; for there is no special statement that such and such qualities are to be contemplated and such not; on the other hand, there is the express: injunction, "With all the excellences, this Lord who is the one Ruler is to be contemplated, but never with defects." The emphasis in the text quoted in support of the objection is intended to exclude the idea of Anatman with regard to Atman.
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -165,11 +191,23 @@ title = "०२ उपसंहाराधिकरणम्"
 
 ॐ न वा प्रकरणभेदात्परोवरीयस्त्वादिवत् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+अन्यथात्वं सर्वगुणोपसंहारः कार्य इत्युक्तस्यान्यथाभावः । तस्याकर्तव्यत्वमेवावश्यमङ्गीकार्यम् । कुतः शब्दात् "आत्मेत्येवोपासीत’ इत्यनुपसंहार श्रुतेः (बृ.३-४-७) इति चेन्न । अविशेषात् एते गुणा नोपसंहायर इति विशेषप्रमाणाभावात् । सर्वैगुणैरित्यविशेषेणोपसंहारे तु विशेषप्रमाणसद्भावाच्चेत्यर्थः । आत्मेत्येवेत्येवकारस्त्वयोगव्यवच्छेदक इति भावः ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॐ न वा प्रकरणभेदात्परोवरीयस्त्वादिवत् ॐ ॥ ८ ॥
 
 प्रकरणभेदान्न वोपसंहारः कार्यः । परोवरीयस्त्वादिषु तावदेव ह्युक्तम् ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**The comprehension is to be secured or not, according to the difference of the subject, as in the case of attributes of 'Absolute supremacy, etc.'**
+
+According to the difference of the subject, the comprehension of all the attributes is to be or not to be secured, for, in the passages teaching the contemplation of Brahman with the attributes of 'Absolute supremacy, etc.,' only that much is declared.
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -212,3 +250,56 @@ title = "०२ उपसंहाराधिकरणम्"
 
 
 [Load More](javaऽcriptःvoid(0))
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+परोवरीयस्त्वादिवत् "यथा स एषः’ (छां.१-९-२) इत्युक्तानां निरवधिकसर्वोत्तमत्वरूपपरोवरीयस्त्वादिगुरानामेवोपासनार्थमुपसंहो न सर्वगुणानाम् । तद्वत्सर्वगुणोपसंहारो न कर्तव्यो वा । कुतः प्रकरणेभेदात् परोरीयो वैश्वानरादिप्रकरणभेदात् । अन्यथा तन्न स्यादित्यर्थः ।
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : शब्दात् "आत्मेत्येवोपासीते" इति शब्दात् अन्यथात्वं प्रागुक्तादन्यथात्वं उपसंहारकर्तव्यत्वम् । अवधारणेनात्मत्वादन्यगुणाऽध्यानप्रतीतेरिति चेन्न । अविशेषात् । एते गुणा नोपसंहार्या इति विशेषे मानाभावादित्यर्थः । अवधारणं त्वयोगव्यवच्छेदेनात्मत्वान्यावृत्तिपरमिति भावः । उपसंहारे तु "सर्वगुणैरेक एवे" इति श्रुतिरस्तीत्याकूतम् ॥ न सर्वगुणोपसंहारो युक्तः अशक्यत्वादित्यत आह । तंत्र : उपसंहार इत्यास्ति । षोडशिग्रहणाग्रहणवद्वाशब्दो व्यवस्थितविकल्पार्थः । न गोपसंहारः कार्यः । कुतः । प्रकरणभेदात् परोवरीयोवैश्वानरादिप्रकरणभेदात् । अन्यथा तन्न स्यादिति भावः । एकैकप्रकरणेऽपि सर्वगुणोक्तिसंभवात्तद्वेदेऽपि स्यात् सर्वगुणोपसंहार इत्यत उक्तं परोवरीयस्त्वादिवदिति । "स एष परोवरीयानुद्गीथः स एषोऽनन्त" इत्यादिप्रकरणेषु परोवरीयस्त्वादिकं यथा तावन्मात्रमुपास्यमुक्तम्  । तथा तत्तद्विद्योक्तमात्रमुपास्यं न तूपसंहृत्येत्यर्थः ॥ उक्तमाक्षिप्यासङ्गह । तंत्र : संज्ञेति भावप्रधानम् । सर्वविद्यानामिति प्रकृतत्वादन्वेति । "सोहं नामविदेवे" इति श्रुत्या सर्वविद्यानां संज्ञातः संज्ञात्वतः ईशनामत्वतः तद्गुणवाचित्वात्तस्य ध्यानार्थत्वादुपसंहारः कार्य इति चेत्तदुक्तम् तत् उपसंहारकर्तव्यत्वं उक्तं अस्माभिः प्रागित्यर्थः । इष्टमेवैतदस्माकमिति भावः । अस्ति तु तदपि । तुरेव । "नाम वा एता ब्रह्मणः सर्व-
+</details>
+
+## ॐ संज्ञातश्चेत्तदुक्तमस्ति तु तदपि ॐ
+
+## **सूत्रभाष्यम्**
+
+॥ ॐ संज्ञातश्चेत्तदुक्तमस्ति तु तदपि ॐ॥ ९॥
+
+सर्वविद्या ‘उक्त्वा सोहं नामविदेवास्मि नात्मवित्' इति वचनात् सर्वस्य ब्रह्मनामत्वात् तदुसंहारः कार्यः ।  
+नामत्वात् सर्वविद्यानां गुणानामुपसंहृतिः । कार्यैव ब्रह्मणि परे नात्र कार्या विचारणा ॥ इति च ब्रह्मतर्के ।  
+इति चेत् सत्यम् । उक्तो ह्युपसंहारः । तत्प्रमाणमप्यस्त्येव । ‘नाम वा एता ब्रह्मणः सर्वविद्यास्तस्मादेकः सर्वगुणैर्विचिन्त्यः' इति   
+कौण्डिन्यश्रुतौ ॥9॥  
+॥ इति उपसंहाराधिकरणम् ॥2॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**If it be said that, (all Scripture being a collection of) the Lord's names, (each name declaring the qualities of the Lord, the comprehension of the qualities is to be secured), we agree to it; so it has been said; (and) there is indeed that (authority) also.**
+
+In the Chandogya Upanishad, Narada having told Sanatkumara of his knowledge of all the Vidyas, says: "Such as I am, I know but the name, not Atman" (VII. 1. 3); from this statement, it is clear that all scripture consists of Brahman's names; therefore it is necessary to comprehend all the attributes connoted by the words of Scripture. This is also said in the Brahma Tarka: "As all the Vidyas consist of Brahman's names and names are meant to convey the attributes of Brahman, the comprehension of all the attributes is to be necessarily secured in contemplating Brahman the perfect, and this brooks no question." To this view, we (partially) accede; for this comprehension has already been stated (to be a requisite); and indeed there is also that i.e., authority (for it), in the Kaundinya Sruti: "All these Vidyas are indeed the name (names) of Brahman, therefore the one (Vishnu) is to be contemplated, with the comprehension (in Him) of all the qualities (declared) by the names, i.e., Vidyas)."
+</details>
+
+<details><summary>त्रिविक्रमपण्डिताचार्यः (तत्त्वप्रदीपः)</summary>
+
+संज्ञातश्चेत्तदुक्तमस्ति तु तदपि ॥
+
+सर्वविद्या उक्त्वा सोऽहं नामविदेवास्मि नाऽत्मविदिति वचनात्सर्वस्य ब्रह्मनामत्वात्तदुपसंहारः कार्यः । तथापि लोकवेदानुसारेण भेदोक्तिरुपदेशस्पष्टत्वाय तात्पर्यादिति । नच सुखं दुःखाभवः । सुखदुःखयोः सहोपलब्धेः सर्वसम्मतत्वात् । नच सति सुखे दुःखं नास्तीति नियमः । उक्तहेतोरेव। तस्माद्गुणोक्त्यनन्तरं दोषाभावोक्तिर्न पुनरुक्तिः स्यात् । पूर्णत्वविरोधिनो मितभुक्त्वादयः ॥ ॥ छ ॥
+
+अन्यथात्वमित्यादिसूत्रम् ॥ "आत्मेत्येवोपासीते " त्यवधारणादेतावदेवोपासीत नाधिकमित्यवगमादुपसंहारस्याकर्तव्यत्वमितिचेन्न । एते गुणा नोपास्या इति विशेषवचनाभावात् । अवधारणमेव तदिति चेन्न । अन्यार्थत्वात् आत्मेत्येवोपासीत भगवन्तं नत्वानात्मेत्ययोगव्यवच्छेदार्थत्वात् ॥ ॥ छ ॥
+
+नवेत्यादि सूत्रम् ॥ "स एष परोवरीयानुद्गीथः स एषोऽनन्तः परोवरीयो हास्य भवति परोवरियसो ह लोकाञ्जयति स एतमेवंविद्वान् परोवरियांसमुद्गीथमुपास्त " इत्यादिषु प्रकरणेषु कियताञ्चिदेवोपास्तिः फलवती ह्युक्ता ॥ ॥ छ ॥
+
+नामत्वात्सर्वविद्यानां गुणानामुपसंहृतिः ।
+कार्यैव ब्रह्मणि परे नात्र कार्या विचारणेति च ब्रह्मतर्क इति चेत्सत्यम् ।
+उक्तो ह्युपसंहारः ।
+तत्प्रमाणमप्यस्त्येव ।
+नाम वा एता ब्रह्मणः सर्वविद्यास्तस्मादेकः सर्वगुणैर्विचिन्त्य इति कौण्डिन्यश्रुतौ ॥
+
+॥ इत्युपसंहाराधिकरणम् ॥ २ ॥
+</details>
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+संज्ञातः सर्वविद्यानां भगवन्नामत्वेन तद्गुणोक्तिरूपत्वात् । सर्वविद्योक्तगुणोपसंहारः कार्य इति चेत् । तदुक्तं तत्र चोद्ये तदिष्यमेवेति सामाधानं तेनोपसंहारसूत्रेणोक्तमित्यर्थः । न केवलं युक्तिसिद्धमेतत् । किन्तु तदपि तस्मिन्नर्थे "नाम वा एता’ इति (कौण्डिन्यश्रुतेः) प्रमाणमप्यस्ति । तु अस्येवेत्यर्थः ।
+</details>

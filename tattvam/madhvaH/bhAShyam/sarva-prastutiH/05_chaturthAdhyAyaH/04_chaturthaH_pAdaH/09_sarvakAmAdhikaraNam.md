@@ -11,6 +11,15 @@ title = "०९ सर्वकामाधिकरणम्"
 
 ‘सर्वान्कामानाप्त्वाऽमृतः समभवत्’ इत्युच्यते । तत्र सृष्ट्यादिभ्योऽन्यान्व्यापारानाप्नोति ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**The released obtains all wishes except the power of (creating) the world, etc.**
+
+The text says: "He has become immortal and attained all his wishes" (A. A. II.5-4); still the text should be understood to mean that the release obtains all wishes other than those regarding the creation of the world, etc."
+
+Why (this exception)?
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 ननु हन्तैवं परमगतिं प्राप्तानां सत्यसङ्कल्पानां यथेष्टभोगभोगिनां किमपि नाशक्यमुपलभामहे । ‘सर्वान्कामानाप्त्वाऽमृतः समभवत्’ इति च श्रुतिः । अतः सृष्ट्यादीनपि प्राप्नोतीत्यत आह– जग-द्व्यापारवर्जम् ॥ ‘सर्वान्कामानाप्त्वा’ इति हि श्रुतावुच्यते । तत्र सृष्ट्यादिभ्योऽन्या-न्कामानाप्नोतीत्यर्थः ।
@@ -63,6 +72,16 @@ title = "०९ सर्वकामाधिकरणम्"
 
 ॐ प्रकरणादसन्निहितत्वाच्च ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+मुक्तः जगत्सृष्ययादिव्यापारवर्जं यथा भवति तथा सर्वान्कामानाप्नोतीत्यर्थः ।
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+पुण्येन" इत्यपितृत्वपुण्यपापाद्यसंगत्वलिंगश्रवणात् । स्वर्गिणः श्राद्धादिभोक्तुस्तदयोगादिति भावः । अन्यतरेयस्य द्वयोर्मध्य एकार्थत्वे वक्तुनि त्रिकल्पापातात् स्वाध्यमपेक्षं संपत्त्यपेक्षमिति वा ब्रूयात् । स्वाध्ययसंपत्त्यपेक्षमिति वाच्ये एवमुक्तिः स्वाध्ये मोक्षे या संपत्तिः सुमिस्तदपेक्षमित्यर्थ इति मंदस्य शंका माभूदिति संबंधमात्रस्यच्चा स्वाध्ययसंपत्त्योरपेक्षमित्युक्त्या पूर्तावाच्यर्थद्वयस्य साम्येन मुख्यत्वाद्यथारुच्येकार्थो ग्राह्य इति द्योतनाय स्वाध्ययसंपत्त्योमेध्येऽन्यतरेत्युक्तिः । एतेन स्वाध्ययसंपत्तुभयापेक्षमिति वाच्यमिति निरस्तम् । तथात्वे द्वयोर्मुख्यत्वासूचनात् । एतच्च तत्त्वप्रदीपबृहद्ब्राह्मकर्मनिर्णयटीकासु व्यक्तम् । तंत्रः अत्र मुक्तस्य भोगेयत्ता साध्यते । सृष्ट्यादि जगद्व्यापारवर्जं कामं मुक्तः आप्नोति । न तु "सर्वान् कामानाप्त्वा अमृतः" इति श्रुत्या सृष्ट्यादिकामानपीत्यर्थः ॥ कुत इत्यत आह । तंत्रः "शरीरभेदाद्ध्वमुक्तम्भ्ये"ति जीवप्रकरणात् जीवानां जगज्जननादिसामर्थ्ये असन्निहितत्वात् तद्विदूरत्वात् । तद्धीनत्वादिति यावत् । "सर्वान्कामानि" ति श्रुतेः संकोचो युक्त इत्यर्थः ॥ उक्तमाक्षिप्याऽऽह ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 कुतः?–
@@ -78,6 +97,13 @@ title = "०९ सर्वकामाधिकरणम्"
 तद्योग्यता नैव तेषां कदाचित्क्वापि विद्यते ।
 
 न चायोग्यं विमुक्तोऽपि प्राप्नुयान्न च कामयेत्’ इति ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**And because Giva (the soul) is the topic of the passage and is far away from (such power).**
+
+For the passage deals with the individual soul and such powers are very far from his reach. This is said in the Vârâha: "There arises no wish in the released for obtaining bliss more than what is allotted to each of them or for creation and other activities; all other wishes they realise; for they never possess such high capability with regard to anything. Even though he may be a released soul, he does not obtain anything beyond his fitness, nor would he desire such a thing."
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -118,6 +144,11 @@ title = "०९ सर्वकामाधिकरणम्"
 ------------------------------------------------------------------------
 
 ॐ प्रत्यक्षोपदेशादिति चेन्नाऽऽधिकारिकमण्डलस्थोक्तेः ॐ
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+चशब्दः साध्यसमुच्चये । "सर्वान् कामान्’ इति (ऐ.आ.२-५-४) श्रुतौ जीव उच्यते । कुतः प्रकरणात् अस्य वाक्यस्य जीवप्रकरणत्वात् । तथा च न तत्रासङ्कोचेन जीवस्य सर्वकामभोग उपयुज्यते । किन्तु सङ्कोचेनैव । कुतः असन्निहितत्वात् जीवानां जगद्वयापारसामर्थ्यविदूरत्वादित्यर्थः ।
+</details>
 
 ## **सूत्रभाष्यम्**
 
@@ -166,6 +197,15 @@ title = "०९ सर्वकामाधिकरणम्"
 चिद्रूपान्प्राकृतांश्चापि विना भोगांस्तु कांश्चन ।
 
 भुञ्जते मुक्तिरेवं ते विस्पष्टं समुदाहृता’ इति ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**If it be said that from direct declaration (express statement) the souls possess also the power of creation, etc, it is to be denied; for (in that text) only Brahma who stands as ruler among the officiating gods, is spoken of.**
+
+"He who knows them (the four forms of Narayana) knows Brahman, (and) to this (Brahma who knows them) all the gods (in heaven) pay their tribute (bear their offerings") (Tait. VI). Thus the rulership of the world being expressly declared of the released, it may be supposed that every released soul attains to absolute power; but this supposition cannot be maintained; for in that text it is Brahma, the four-faced, the ruler of all the officiating gods that is spoken of.
+
+The following is in the Garuda: "Some meditate on the imperishable Lord Hari, the glorious and perfect Lord of all, as the Atman (Lord) only and attain release here; and these have no passage (through the Brahmanadi) and stay only here; some in the Antarikshaloka, some in Svarga, some in the Maharloka, some in the Janaloka, some in the Tapoloka, and some in the Satyaloka; some others of great wisdom go to the sea of milk; and they in the order of their rank and increasing measure of knowledge take their places nearer to Brahman; some dwell in the same sphere; (some) obtain similar forms; some stay always by the side of the Lord; some are always in the embrace of the Lord. In all places beginning with the Earth to the Sea of Milk where the glorious Person named Narayana seated upon Ananta (the serpent) is present, there are human souls of the four different classes (Varnas, as well as of the four Asramas); there are the Rulers of the earth, musicians attending upon men, the gods, the fathers called the Chiras and Ajanajas, Karınajas, (those that have attained to the state of being gods by virtue of their holy acts); the gods that preside over the twenty-five principles (Tattvas), the Lord of Sachi, Rudra, Brahma—all these are in their regular ascending order, one over another; in eternal bliss, in enjoyments, in wisdom and in other excellences, all of them differ from each other, the one above having bliss, etc., hundred times what the one below enjoys. Those that are higher in the scale are worshipped by those below; and by all of them the four-faced is worshipped and they have each a control over those below as they had (in the gross universe, before. Those that are fit for Sayujya (entering into the Lord's Person and enjoying the blessings by means of the Lord's members), enter into the Supreme Lord and at will issue forth, assume either intelligent forms or material bodies and enjoy all blessings except a few. Thus the state of the released in heaven is clearly explained to thee."
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -328,3 +368,48 @@ title = "०९ सर्वकामाधिकरणम्"
 इति बृहद्भाष्योक्तदिशा ज्ञेयम् । महाज्ञाना गच्छन्ति क्षीरसागरमित्युक्त्या तदतिरिक्तानां क्षीरसागरस्थश्वेतद्वीपगमनं नास्तीति प्राप्तम् । तत्र विरोधमाशङ्क्य परिहरति ॥ न चेति ॥ ‘बहुनात्र किमुक्तेन यावच्छ्वेतं न गच्छति । योगी तावन्न मुक्तः स्यात्’ इत्यनेनेत्यर्थः । ननु योग्यत्वं चात्र विवक्षितमिति गीताभाष्ये श्वेतद्वीपगमने योग्यताविशेषस्य प्रयोजकत्वोक्त्या सर्वेषां श्वेतद्वीपगमननिषेधात् कथं सर्वेषां सकृच्छ्वेतद्वीपगमनाङ्गीकार इत्यत आह ॥ योग्यत्वं चात्रेति ॥ नात्र श्वेतद्वीपगमने योग्यताविशेषापेक्षोच्यते किन्तु तद्वास एव । अत्रैव च स्थितिस्तेषामित्यव-स्थानस्यैव प्रकृतत्वादिति भावः ॥ सालोक्यादीति ॥ भगवता समानलोकस्थितत्वं सालोक्यम् । चतुर्भुजादिसमानरूपवत्वं सारूप्यम् । समीपस्थत्वं सामीप्यं भगवद्देहेन भोगः सायुज्यमेतदनन्त-र्भावादित्यर्थः ॥ उक्तक्रमेणेति ॥ अत्रैव च स्थितिस्तेषामन्तरिक्षे च केचनेत्युक्तक्रमेणेत्यर्थः । ईश्वरस्य सर्वत्रावस्थितेरिति । तथा च तल्लोकस्थरूपविशेषेण सालोक्यादिकमक्षतमिति भावः ।
 
 [Load More](javaऽcriptःvoid(0))
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+मुक्तानां जागदैश्वर्यमस्तीत्यङ्गीकार्यम् । कुतः प्रत्यक्षोपदेशात् "ता योवेद’ (तै.उ.१-५) इति श्रुत्या स्फुटं मुक्तस्याखिलदेवतापूज्यत्वस्य प्रतिपादनादिति चेन्न । कुतः आधिकारिकमण्डलस्थोक्तेः अत्र वाक्ये मुक्तहिरण्यगर्भस्यैव मुक्तस्वस्वाधिकारनियुक्तदेवतासमूहपूज्यत्वाभिधानादित्यर्थः ।
+</details>
+
+## ॐ विकारावर्ति च तथा हि दर्शयति ॐ
+
+## **सूत्रभाष्यम्**
+
+॥ ॐ विकारावर्ति च तथा हि दर्शयति ॐ॥ २०॥
+
+विकारवर्तिव्यापारो मुक्तानां न विद्यते । ‘इमं मानवमावर्तं नावर्तन्ते' इति हि श्रुतिः । वाराहे च-  
+स्वाधिकारेण वर्तन्ते देवा मुक्तावपि स्फुटम् । बलिं हरन्ति मुक्ताय विरिञ्चाय तु पूर्ववत् ।।  
+सब्रह्मकास्तु ते देवा विष्णवे च विशेषतः । न विकाराधिकारस्तु मुक्तानामन्य एव तु ।।  
+विकाराधिकृता ज्ञेया ये नियुक्तास्तु विष्णुना ।। इति ।।20।।  
+।। इति सर्वकामाधिकरणम् ।।9।।
+
+<details><summary>Subba Rau (English)</summary>
+
+**And (they have) no control over the effected world; for thus (scripture) declares.**
+
+The released have not the duty of ruling the effected world; for the text says: "They are not concerned with the conduct of the world where the cycle of mortal beings is at work" (Ch. IV. 15. 6). This is said also in the Vârâha: "Even in heaven the gods continue to possess their authority (to be in their respective rank); and to the four-faced who is released, they all as before carry their offerings; and along with him all the gods carry the offerings with intense devotion to the Supreme Lord; and the released have no control over the effected world, where there are others in their stead appointed by the same Lord to do their duty."
+</details>
+
+<details><summary>त्रिविक्रमपण्डिताचार्यः (तत्त्वप्रदीपः)</summary>
+
+विकारावर्ति च तथाहि दर्शयति ॥
+
+विकारावर्ती व्यापारो मुक्तानां न विद्यते ।
+इमं मानवमावर्तं नाऽवर्तन्त इति हि श्रुतिः ॥
+
+वाराहे च-- स्वाधिकारेण वर्तन्ते देवा मुक्तावपि स्फुटम् । बलिं हरन्ति मुक्ताय विरिञ्चाय च पूर्ववत् ॥
+
+सब्रह्मकास्तु ते देवा विष्णवे च विशेषतः ।
+न विकाराधिकारस्तु मुक्तानामन्य एव तु ।
+विकाराधिकृतो ज्ञेया ये नियुक्तास्तु विष्णुनेति ॥
+
+॥ इति सर्वकामाधिकरणम् ॥ ७ ॥
+</details>
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+चो नञोऽनुकर्षणार्थः । मुक्तानां विकारावर्ति । विकारं संसारमावर्तयतीति विकारावतिर् । संसारविषयकव्यापारो न । कुतः "इमम्’ इति (छां.४-१५-६) श्रुति; तथा दर्शयति प्रतिपादयति तस्मादित्यर्थः ।
+</details>

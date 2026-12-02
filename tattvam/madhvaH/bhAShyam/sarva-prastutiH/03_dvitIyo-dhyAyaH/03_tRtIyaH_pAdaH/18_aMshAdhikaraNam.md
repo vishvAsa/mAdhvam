@@ -43,6 +43,15 @@ title = "१८ अंशाधिकरणम्"
 
 अतश्चांशत्वमुद्दिष्टं भेदाभेदौ न मुख्यत’ ॥ इति ।
 
+<details><summary>Subba Rau (English)</summary>
+
+**The soul is a part of the Lord, on account of his being declared to be variously related to him ; also declared other-wise (as unrelated) ; and because some Sakhins differently record that Brahman is of the nature of slaves, fishers and so on.**
+
+"May the omnipresent Lord ever protect me ; I am the son of the Supreme Lord." "For the reason that the soul (far) inferior to the Lord knows the Supreme Lord to be its father or the father of the universe, the Lord is said to be produced (made known to the world) by the inferior soul." (Rv. I. 164. 18). "He (the soul) who knows that (Brahman) became the father of the father (of the world)" (Mn. I. 14). "He who knows them (the manifestations of the Lord), became the father of the father (of the world)." (Rv. I. 164, 16)." "Two birds which are inseparable friends, etc." (Ath. III. 1. 1). These and like texts declaring the soul to be variously related to Brahman (as the son, father, friend, etc.) the soul is said to be the part of the Lord. The Parasaryayana Sruti runs to the same effect : "Part indeed is he of the perfect Lord, this individual who passes through birth and death ; for differently indeed is he designated as father, son, brother, friend, etc. (of the Supreme). The Kashayana Sruti presents the other view, "Different is the Lord and different is the soul ; for He is none of this and this is none of Him. (The Lord has nothing to expect of the soul but He has to do everything for the soul ; and the soul has nothing to do for the Lord but has everything for him to be done by the Lord).
+
+Some Sakhins read of Him as if He were identical with the soul thus: "the fishers are Brahman, the gamblers are Brahman, these pilots are Brahman indeed." The Agnivesya Sruti conveys the same (thus), "Part indeed is he of the Lord; for some Sakhins have declared him as separate, and some as not separate." This is also said in the Varaha Purana, "As Hari is spoken of as son, brother, friend, master and in ever so many ways, by Scripture, the soul is for this reason considered part of Him; and for the reason that the Lord is sung as separate as well as not-separate from the soul, the latter is said to be the part of the Lord. The separateness and non-separateness therefore ought not to be understood literally (in the primary sense)."
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 ‘नानाव्यपदेशः’ पितृपुत्रत्वादिनानाप्रकारसम्बन्धव्यपदेशः । ‘अवः परेण’ इत्यस्यायमर्थः । अवो ऽवरः जीव इति यावत् । योऽवरो ऽस्य स्वस्य जगतो वा पितरं यथावद्वेद, परेण न तु स्वतः, स तु परो भवति । अनेनावरभूतेन दर्शनक्रममपेक्ष्य । स्वरूपदृष्ट्यनन्तरं हि भगवन्तं पश्यति ।
@@ -110,11 +119,28 @@ title = "१८ अंशाधिकरणम्"
 
 ॐ मन्त्रवर्णात् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+जीवः परमात्मनोंऽश एव । पितापुत्रत्वादिसम्बन्धेन केवलं तदुपजीवकस्वरूपांशत्वेन च न तु न कदाचित् ईश्वरात् उपजीव्यः । कुतः । नानाव्यपदेशात् " मां रक्षतु’ इत्यादौ पितृत्वभ्रातृत्वादिनानाप्रकारेण जीवस्येशसम्बन्धित्वोक्तेः । किञ्च यतः एके शाखिनः "अन्यः परोऽन्यो जीवः’ (काषायण श्रु) इत्यादिना एनं जीवं परात् । अन्यथा भिन्नत्वेन अधीयते पठन्ति । यतः अन्ये च शाखिनः "ब्रह्म दाशाः’ इत्यादिना ब्रह्मणो दाशकितवादित्वं दाशकितवशब्दितजातिविशेषयुक्तजीवप्रभृतिभावम् । तदभेदमिति यावत् । दाशकितवादेव चाब्रह्मत्वमधीयते । अतोंऽशत्वरूपांशत्ववानित्यर्थः ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : अत्र ह्यस्येशांशत्वानंशत्वश्रुत्याविरोध उच्यते । ह्य इत्यस्ति । परस्येत्यनुषंगः । अन्यथाचेति पूर्वोत्तरत्र चान्वेति । अपिरादित्वमपीत्यन्वेति । ह्यो जीवः परस्यांशः तद्धर्मवासित्वेन तदंतर्भूतवादंश इत्यांशः । पितापुत्रादिसंबंधैः केवलं तदुपजीवकत्वेन तच्छेषभूत इत्यर्थः । यद्वा ततो न्यूनत्वे सति किंचित्तत्सदृशरूपांश इत्यर्थः । कुतः । नानाव्यपदेशादन्यथा च व्यपदेशादित्यन्वयः । "नाना हेनं व्यपदिशेति पितेति पुत्रेति भ्रातेति चे" ति श्रुतैः पिता पुत्रत्वादिनानाप्रकारेण संबंधव्यपदेशात् । "नासाव्स्य कुतश्चेन" ति "नैवांशो न संबंध" इति चान्यथा च संबंधाभावेन च व्यपदेशादित्यर्थः । तदुभयबलाज्जीवः केवलं परेणोपकार्य एव न कदापि तस्योपकर्तेति । तदुपजावकरूपांश इति ज्ञायते । उपकार्यत्वेन संबंधव्यपदेशस्योपकर्तृत्वाभावेन संबंधाभावव्यपदेशस्य चोपपत्तेरिति भावः । अयं च हेतुराबेदर्थे । अंत्ये त्वन्यथा च दाशकितवादित्वमधीयत इति एके शाखिनः । ह्यस्य जीवस्य । "ब्रह्म दाशा ब्रह्म कितवा ब्रह्मैवेमे दाशा" इति ब्रह्माभेदमधीयते । अन्यथा च "अन्यः परोऽन्यो जीव" इति भेदं चाधीयत एके यतोऽत इति योज्यम् । ईशजीवयोर्भेदाभेदोक्त्यन्यथानुपपत्या भेदमुपेत्याऽभेदस्थाने तन्न्यूनत्वे सति किंचित्तत्सदृशांशरूपत्वं निवेश्यते । अभेदस्य बाधादिति भावः । टीकायामन्येति पदमुत्तरेण योजितम् । तत्वप्रदीपे तु पूर्वेण । पक्षद्वयेपि भाष्ये स्वारस्यदर्शनात् चंद्रिकायामुभयत्र योजितम् । यद्वा टीकारीत्या नाना व्यपदेशादित्येवाऽऽऽभेदार्थे हेतुः ॥ इतश्चैवमित्याह ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ मन्त्रवर्णात् ॐ ॥ ४४ ॥
 
 ‘पादोऽस्य विश्वा भूतानि’ (ऋ.सं. १०-९०-३) इति ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**And on account of the Sruti.**
+
+"All the beings are (but) a foot of Him" (Rv. X. 90. 3).
+</details>
 
 ### ***तत्त्वप्रकाशिका***
 
@@ -144,11 +170,25 @@ title = "१८ अंशाधिकरणम्"
 
 ॐ अपि स्मर्यते ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+"पादोऽस्येति’ (ऋ.१०-९०-३) श्रुतेश्च जीवः परमात्मांश इत्यर्थः ॥
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ अपि स्मर्यते ॐ ॥ ४५ ॥
 
 ‘ममैवांशो जीवलोके जीवभूतः सनातन’ (भ.गी.१५-७) इति ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**Moreover (he is so stated) in Smriti.**
+
+"It is my part which is present in the living body as the eternal principle of life (the soul). (Gita XV. 7).
+
+Now the Sutrakara gives the explanation of the Sruti which says that the soul is not a part (of the Lord).
+</details>
 
 ### ***तत्त्वप्रकाशिका***
 
@@ -178,6 +218,16 @@ title = "१८ अंशाधिकरणम्"
 
 ॐ प्रकाशादिवन्नैवं परः ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+जीवस्यांशत्वं कृष्णादिभिः "ममैवांशः’ इति (भ.गी.१५-७) स्मृत्या कथ्यते चेत्यर्थः ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : अपेराकर्षः । "पादोऽस्य विश्वा भूतानी" ति श्रुतेश्च ह्यः परस्यांश इत्यर्थः । पादोंऽश इत्येकार्थत्वात् ॥ इतश्चैवमित्याह । तंत्र : "ममैवांशो जीवलोके जीवभूत" इति ह्यः परस्यांश इति स्मर्यते । अतोप्यंश इत्यर्थः । जीवलोके जीवदेहे जीवभूतो जीवाख्यश्चेतन इत्यर्थः ॥ ह्यस्य परस्यांशत्वे मत्स्यादेर्हस्य च साम्यं स्यादनंशत्वश्रुतीविरोधश्चेत्याह । तंत्र : परो मत्स्यादिरूपी परमात्मा एवं जीववत् भिन्नांशो नेत्यर्थः । कथं प्रकाशादिवत् । प्रकाशाद्यभिमानिवत् । यथा प्रकाशः कालाग्न्याद्यभिमानी खद्योताभिमानिवत् । अमृताब्ध्यभिमानी वा सूत्राद्यभिमानिवत् । मेरौभिमानी वा विष्ठाभिमानिवत् । कालाग्न्याद्यभिमानिनस्तेजोजलपृथिव्यभिमानिनश्चन्द्रादेरभिन्नांशत्वात् खद्योताभिमानिनां तु भिन्नांशत्वात् । तथा मत्स्यादेः परमात्मस्वरूपत्वात् जीवस्य तु भिन्नांशत्वान्न तयोः साम्यमिति । एतेनानंशत्वश्रुतिः स्वरूपांशत्वनिषेधपरेत्युक्तं भवति ॥ मत्स्यादेर्जीवस्य चाभिन्नांशत्वं किं न स्यात् दृष्टांतमात्रस्यासाधकत्वात् अत आह ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 अनंशत्वश्रुतेर्गतिं चाह–
@@ -185,6 +235,13 @@ title = "१८ अंशाधिकरणम्"
 ॥ ॐ प्रकाशादिवन्नैवं परः ॐ ॥ ४६ ॥
 
 अंशत्वेऽपि न मत्स्यादिरूपी पर एवंविधः । यथा तेजोऽंशस्यैव कालाग्नेः खद्योतस्य च नैकप्रकारता । यथा जलांशस्यामृतसमुद्रस्य मूत्रादेश्च । यथा च पृथिव्यंशस्य मेरोर्विष्टादेश्च । अभिमानिदेवतापेक्षयैतत् ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**(The Supreme Being with regard to His manifestations) does not thus (consist of separate parts); just as (the superior deities presiding over) superior light, etc., are not.**
+
+Though souls and the manifestations of the Lord are both spoken of as parts, still the Supreme Lord in His manifestations as Matsya (fish), etc., is not of this description, i.e., is not like the soul, (i.e., they are essentially not-different from Himself); just as the idea of part cannot be the same with regard to both the great fire at the end of the world (which is but a part of fire) and the fire-fly which is also considered a part of fire; just as it cannot be the same with regard to the ocean of pure water as well as urine, etc., both being considered divisions of water; or with regard to Meru and the refuse both considered parts of earth. All this is said with reference to the presiding deities.
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -276,6 +333,11 @@ title = "१८ अंशाधिकरणम्"
 
 ॐ स्मरन्ति च ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+जीवः प्रकाशादिवत् स्वद्योताद्यभिमानितेजोंऽशवत् । परमात्मनो भिन्नांशः । परः मत्स्यादिरूपी विष्णुस्तु । नैवं जीववद्भिन्नांशो न । किन्तु प्रकाशादिवत् कालाग्न्याद्यभिमानि तेजोंऽशवत् ईशाभिन्नांश एवेत्यर्थः ॥
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ स्मरन्ति च ॐ ॥ ४७ ॥
@@ -295,6 +357,15 @@ title = "१८ अंशाधिकरणम्"
 विभिन्नांशोऽल्पशक्तिः स्यात्किञ्चित्सादृश्यमात्रयुक्’ ॥ इति वाराहे ।
 
 ‘न त्वत्समोऽस्त्यभ्यधिकः कुतोऽन्यः’ (भ.गी.११-४३) इत्यादि ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**And the (authors of) Smritis state (that).**
+
+"These are the essential (non-different) parts of the Supreme Being which are identical with the glorious Lord of perfect bliss, (and appear) in every age (to) protect and bless the world afflicted by the foes of Indra." "The spiritual existence (other than the Lord) which is of a subtle character, not manifested, and has not extricated itself from the bondage of qualities, on account of not having heard of, known and meditated on, the absolute Lord, is the soul that has to undergo transmigration (Bhagavata).
+
+The following is in the Varaha Purana, "The part (or Amsa) is of two kinds, viz., the essential part (which does not differ from the whole), and the (distinct) part (which is quite distinct from the whole). In the first case, whatever is the nature, power, or the condition (supremacy, etc.), of the whole, is also the nature, etc., of the part and there is not an iota of difference between the whole and its part. That which is called the distinct part (the part separate) is of limited power and possessed of similarity (similitude) in a very small degree." "There is no one that is equal to Thee, whence could there be any one far superior to Thee.'" (Gita XI. 43).
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -356,6 +427,11 @@ title = "१८ अंशाधिकरणम्"
 
 ॐ अनुज्ञापरिहारौ देहसम्बन्धाज्ज्योतिरादिवत् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+स्मर्तारः जीवेशयोः भिन्नांशत्वाभिन्नांशत्वे "एते स्वांशकलाः’ (भागवते.१-३-२८) इत्यादिस्मृत्या कथयन्ति चेत्यथर्ः ॥
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ अनुज्ञापरिहारौ देहसम्बन्धाज्ज्योतिरादिवत् ॐ ॥ ४८ ॥
@@ -383,6 +459,17 @@ title = "१८ अंशाधिकरणम्"
 यथाऽमृतसमुद्रस्य श्लेष्मादेश्च द्विरूपता ।
 
 अनुग्राह्यत्वमन्यस्य तेनैवावृतिरोधनम्’ ॥ इति ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**In the case of the soul, activity and release result from the command (Will) of the Lord; for he is connected with the body, as in the case of light etc.; (whereas it is not so in the case of the manifestations of the Lord).**
+
+It is seen that the soul is able to act when permitted to do so by the Lord; and from the Lord, he obtains release; for though he may be spoken of as a part of the Lord like His own manifestations, he is different, because of his connection with the gross body. And this is seen from such texts as, "He who dwelling within guides the soul" (M.S.) "He who knows Him thus (becomes immortal)" (T.A.. III. 12). But to reveal Himself the Lord does not require the permission or favour (of any); (nor are His manifestations limited by bodily existence). The following is in the Chaturveda Sikha. "I am Vasudeva, Sankarshana, Pradyumna, Anirudha; I am Matsya, Kurma, Varâha, Nârasimha, Vâmana, (Parasu) Rama, Rama Krishna, Buddha, Kalkin; I am (in a) hundred forms; I am in a thousand forms; I am (of) innumerable (forms); I am (of) infinite forms; these indeed are never born, never cease to be, they need no permission, they have no bondage, no release; and all these without exception are perfect, they all are the Lord, they are never old, are (all) absolutely immortal, they are (all) distinct (from the imperfect world), they (all) consist of perfect bliss."
+
+And this is justifiable on this analogy: just as the deity sun dwelling in the orbit of the sun is not different from the deity (sun, his part) presiding over his own light, so also there is no difference between the Lord and His manifestations Matsya, etc., called His parts.
+
+"The white, black, the pupil of the eye, etc.," (A-A. II. 1-5);" as described in this text, the eye though said to be the part of the same sun, is not possessed of the same power, owing to its connection with the body. On the other hand, it is under the care and guidance of the sun, and by the very sun, the cover of gloom is to be removed from it. Likewise the ocean of pure water outside the universe and the sea of pure water within, are one; but of phlegm which is also considered a part (product) of water, there is (only) the dependence on water, and in the same water is found the remedy for the change due to it in pulsation. In the Mokshadharma also (this is said): "Whatever thing of this world is in the embodied state, O Lord of men, is all composed of the five elements which have been produced by the will of the Lord; and on the other hand the most glorious Lord Narayana, the Ruler of rulers, is the supreme thing and cause of all; He is not subject to the contamination of the elements; He is the inner guide of all beings; He bestows upon the soul the boon of heavenly bliss; He is possessed of all the lordly qualities; but he is free from the contamination of the three (material) qualities; such is the Lord whom, O best of kings, the soul seeks to know—the soul who is subject to dissolution in respect of body and consists of subtle essence." And the Varaha Purana says, "Though they are called parts, still the souls being fit for bodily existence are subject to the states of bondage and release and are consequently in need of the Lord's grace (and help). Not so Hari the Lord in His manifestations of 'Matsya,' etc.; for these are not subject to bodily limitation, unlike the light of the sun and the eye; neither are they (manifestations of the Lord) of different nature as the sea of pure water and phlegm are, though parts of the same element, water; for the other, i.e., the part separate is in need of help from the whole and has its obstacle removed only through the favour of the whole.
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -462,11 +549,28 @@ title = "१८ अंशाधिकरणम्"
 
 ॐ असन्ततेश्चाव्यतिकरः ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+यतो ज्योतिरादिवत् चक्षुर्गोलकादिस्थितापभ्रष्यदेवतादेः तत्तद्देहसम्बन्धात् सूर्यवरुणाद्यनुज्ञया तत्प्रवृत्त्यादेरिव जीवस्यापि तत्तद्देहसम्बन्धाद्धेतोः । अनुज्ञापरिहारौ परमात्मानुज्ञाधीनप्रवृत्तिसम्बन्धपरिहारौ न तथा मत्स्यादेः । किन्तु ज्योतिरादिवत् सूर्यप्रभाद्यभिमानिनः यथा तदधीनप्रवृत्त्यादिमत्त्वं तथेशाधीनप्रवृत्तिरेव अतोऽपि जीवः परमात्मनो भिन्नांशः । मत्स्यादिस्तु अभिन्नांश इति व्यावस्था सिद्धेत्यर्थः ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : जीवस्य भिन्नांशत्वं मत्स्यादेरभिन्नांशत्वं स्मृतिकर्तार इत्यर्थः । "एते त्वांशकलाः पुंसः कृष्णस्तु भगवान् स्वयमि"ति स्मृतौ पूर्वं वराहादेर्जीवस्य च "जगृहे पौरुषं रूपमि" त्यादिना "ऋषयो मनवो देवा" इत्यादिना च विष्णवंशत्वमुक्त्वा एते पुंसः पुरुषस्य स्वरूपांशविभागाः कृष्णस्तु कृष्ण एव मूलरूपमिति वराहादेरभिन्नांशत्वं जीवानां तु "अतः परं यद्व्यक्तमि"ति स्मृतौ भिन्नांशत्वं तथा "स्वांशश्चाथो विभिन्नांश" इति स्मृतौ स्वरूपाश्वरूपांशलक्षणयोरुक्ते तयोश्च "न त्वत्समोऽस्ती"ति स्मृत्या ईशे अनुभवेन च जीवे सिद्धतया तयोर्भिन्नाभिन्नांशत्वं स्मरंतीति भावः । बहुस्मृतिद्योतनाय बहुवचनम् । न केवलं दृष्टांत इति चार्थ इत्येके । "अन्यथा चापि दाशकितवे" त्युक्त हेतुनां स्मृतीनां च समुच्चयार्थश्च इत्यन्ये । "स्मर्यते" इति झ्येशांशत्वे स्मृतिरुक्ता । अत्र तु भिन्नांशत्व इति भेदः ॥ इतश्च नैवं पर इत्याह । तंत्र : झ्येत्यस्ति । परादित्यन्वेति । अनुज्ञेति तत्पूर्वकप्रवृत्तिरुच्यते । परिहारेति बंधनिवृत्तिः । झस्य जीवस्य देहसंबंधादुतोः परादनुज्ञापरिहारौ ईशानुज्ञाधीनप्रवृत्तिमोक्षौ स्तः । ज्योतिरादिव । ज्योतिषो ह्यभिमानिनोऽप्रभस्य श्लेष्माभिमानिनश्च तत्तदेहसंबंधात्सूर्यवरुणानुज्ञया तत्तत्प्रवृत्यादिस्तथेत्यर्थः । उपलक्षणमेतत् । परस्य च मत्स्यादेर्देहसंबंधाद्धेतोस्तौ न स्त इति "नैवं पर" इत्यपि ध्येयम् । कथं । ज्योतिरादिवत् ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ असन्ततेश्चाव्यतिकरः ॐ ॥ ४९ ॥
 
 अपूर्णशक्तित्वाच्च जीवस्य न मत्स्यादिसाम्यम् । तथा च चतुर्वेदशिखायाम्– ‘तस्य ह वा एतस्य परमस्य त्रीणि रूपाणि कृष्णो रामः कपिल इति । तस्य ह वा एतस्य परमस्य पञ्चरूपाणि दशरूपाणि शतरूपाणि सहस्ररूपाण्यमितरूपाणि । तानि ह वा एतानि सर्वाणि पूर्णानि सर्वाण्यनन्तानि सर्वाण्यसम्मितानि । अथावराः सर्व एवापूर्णाः सर्व एव बध्यन्तेऽथ मुच्यन्ते च केचन’ इति ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**And on account of the soul not being possessed of (extensive perfect) power, there is nothing contrary (to the statement of his being separate from the Lord).**
+
+Besides, the soul is of imperfect power and therefore cannot be likened to Matsya and other manifestations of the Lord. So says the Chaturveda Sikha: "Of that supreme Lord (just now described) (these) are indeed three forms, Krishna, Rama, Kapila; of the same supreme Lord there are five forms, ten forms, a thousand forms and innumerable forms. Those and these forms are all perfect, are all unlimited, are all incomparable, are all immeasurable. Now the lower beings (souls); they are all imperfect, are all bound down, and then some are released."
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -505,3 +609,57 @@ title = "१८ अंशाधिकरणम्"
     
 
 [Load More](javaऽcriptःvoid(0))
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+असन्ततेः जीवस्य सम्यक् शक्त्यभावात् मत्स्यादीनां तु तद्भावात् । अव्यतिकरः जीवेशयोर्भिन्नाभिन्नांशत्वमित्युक्तार्थस्य व्यत्यासाभाव इत्यर्थः ॥
+</details>
+
+## ॐ आभास एव च ॐ
+
+## **सूत्रभाष्यम्**
+
+॥ ॐ आभास एव च ॐ॥ ५०॥
+
+‘रूपं रूपं प्रतिरूपो बभूव' इति प्रतिबिम्बत्वाच्च न साम्यम् । वाराहे च-  
+‘द्विरूपावंशकौ तस्य परमस्य हरेर्विभोः । प्रतिबिम्बांशकश्चाथ स्वरूपांशक एव च ।।  
+प्रतिबिम्बांशका जीवाः प्रादुर्भावाः परे स्मृताः । प्रतिबिम्बेष्वल्पसाम्यं स्वरूपाणीतराणि तु ।।' इति ।।  
+‘सोपाधिरनुपाधिश्च प्रतिबिम्बो द्विधेयते । जीव ईशस्यानुपाधिरिन्द्रचापो यथा रवेः ।।' इति पैङ्गिश्रुतिः ।।  
+‘यथैषा पुरुषे च्छाया एतस्मिन्नेतदाततम्' इति च श्रुतिः ।।50।।  
+।। इति अंशाधिकरणम् ।।  
+प्रतिबिम्बानां मिथो वैचित्र्ये कारणमाह-
+
+<details><summary>Subba Rau (English)</summary>
+
+**Also for the reason that the soul is but a reflection (of the Lord), (he cannot be likened to Matsya, etc.).**
+
+Equality with the Lord or His manifestations cannot be predicated of the soul, because he is but a reflection of the Lord, as described in the text, "The souls stand as so many reflections with regard to the different forms of the Lord." (Rv. VI. 47. 18). It is said also in the Varaha Purana, "There are parts of two different descriptions, of the supreme Lord of all power, viz., the part which is a reflection and the part which is essential, (i.e., not different from His essence). The parts by reflection are called the souls, while the other parts are known to be the manifestations of the Lord. In the parts by reflection, there is a reduced similitude, but the other parts are essentially the Lord Himself." "And the reflection is known to be of two kinds, that which is conditioned and that which is not conditioned. So the soul is an unconditioned reflection of the Supreme Being, just as the rainbow is of the sun." (The Paingins' Sruti). And another Sruti says, "Just as the shadow depends upon the body, so all this world rests dependent upon Him (Pr. III-3).
+
+Here the Sutrakara gives the cause of dissimilarity between the various units of reflection (of the same Lord), (i.e., the souls).
+</details>
+
+<details><summary>त्रिविक्रमपण्डिताचार्यः (तत्त्वप्रदीपः)</summary>
+
+आभास एव च ॥
+
+रुपं रुपं प्रतिरुपो बभूवेति प्रतिबिम्बत्वाच्च न साम्यम् । वाराहे च-- द्विरुपावंशकौ तस्य परमस्य हरेर्विभोः । प्रतिबिम्बांशकश्चाथ स्वरुपांशक एव च ॥
+
+प्रतिबिम्बांशका जीवाः प्रादुर्भावाः परे स्मृताः ।
+प्रतिबिम्बेष्वल्पसाम्यं स्वरुपाणीतराणि त्विति ॥
+
+सोपाधिरनुपाधिश्च प्रतिबिम्बो द्विधेयते ।
+जीवः परस्यानुपाधिरिन्द्रचापो यथा रवेरिति पैङ्गिश्रुतिः ॥
+
+यथैषा पुरुषे च्छाया एतस्मिन्नेतदाततमिति श्रुतिः ॥
+
+॥ इत्यंशाधिकरणम् ॥ १८ ॥
+
+प्रतिबिम्बनां मिथो वैचित्र्ये कारणमाह--
+</details>
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+चः समुच्चये । यतो जीवः परस्य आभास एव प्रतिबिम्ब एव । मत्स्यादिस्तु न तथा । अतोऽप्युक्तस्य न व्यत्यास इत्यर्थः ॥
+
+॥ अदृष्याधिकरणम् ॥
+</details>

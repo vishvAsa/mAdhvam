@@ -19,6 +19,15 @@ title = "१० ज्योतिरधिकरणम्"
 
 यज्ज्योतिराद्यधिष्ठानं ब्रह्म तदेवैतैः करणैः प्रवर्तयति । ‘यः प्राणे तिष्ठन्’ (बृ.उ.५-७-१६) इत्यादि तदामननात् ।
 
+<details><summary>Subba Rau (English)</summary>
+
+**(Brahman) that dwells in light and other (elements as the inner guide), is the ruler of (the eye, etc.), organs (which are things effected) out of the same elements; for Scripture says that.**
+
+That which dwells in Light (Agni) etc., viz., Brahman, causes (the various functions) to be discharged by these organs, and this is distinctly stated in such texts as, "He who dwells in Prana and so on" (Bri. V. 7. 16).
+
+Next the Sutrakara answers the question how the organs have in Sruti come to be called the instruments of the soul.
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 एवं तावत्प्राणस्वरूपमुत्पत्तिसङ्ख्यापरिमाणवृत्तिभेदैः प्रपञ्चितम् । अकरणत्वं मुख्यस्योक्तम् । इतरेषां प्राणानां करणत्वमुक्तम् । कः पुनरत्र कर्ता यस्यैतानि करणानि भवन्त्यत आलोच्यते । यद्वशगानि तस्येति युक्तम् । जीववशगानि दृश्यन्ते श्रूयन्ते च । ब्रह्मवशगानि श्रूयन्ते । तत्र सूत्रम्– ज्योतिराद्यधिष्ठानं तु तदामननात् । ‘योऽग्नौ तिष्ठन्यस्तेजसि तिष्ठन्’ इत्यादि श्रुतेर्यज्ज्योतिराद्यधिष्ठानं तन्नियामकं ब्रह्म तदेव तस्मिन्नेव प्रकरणे चक्षुरादि नियामकं श्रूयते ‘यः प्राणे तिष्ठन्’ ‘यश्चक्षुषि तिष्ठन्’ इत्यादि । तेजःशब्दवाच्यायाः प्रकृतेः सूर्याग्न्यादेः प्राणस्य च नियन्तुः परस्य चक्षुरादिनियमनं किं कथनीयमित्यभिप्रायः । प्राणवता शब्दात् । जीवेन कर्त्रा करणैः कारयति ब्रह्म । जीवापेक्षां योजयित्वा योजयित्वेत्यर्थः । इतश्च युज्यते जीवकरणत्वश्रुतिः । अप्रयोजककर्तृत्वेऽपि जीवस्य तस्य च नित्यत्वात् । अनादिनित्यत्वात्तस्य जीवस्य करणानां तत्सम्बन्धस्य च ।
@@ -61,6 +70,18 @@ title = "१० ज्योतिरधिकरणम्"
 
 ॐ प्राणवता शब्दात् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+ज्योतिराद्यधिष्ठानमित्यावर्तते । तत्त्वित्यन्वयः । तथा च ज्येतिराद्यधिष्ठानं अग्न्यादिभूतप्रेरकं तत् ब्रह्मैव । ज्योतिराद्यधिष्ठानं च चक्षुरादिप्रेरकं न जीवः । कुतः तदामननात् "यश्चक्षुषि तिष्ठन्’ (बृ.५-७-१६) इत्यादिना तथा
+
+प्रतिपादनादित्यर्थः ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : अत्र चक्षुरादेर्जीवेशकरणत्व श्रुत्यविरोध उच्यते । तुरेव । तदिति व्यस्तं समस्तं च । ज्योतिरादीत्याद्यात्तिः । ज्योतिरादिरधिष्ठानं यस्य तत्तथा । तन्यामकमिति यावत् । "योऽग्नौ तिष्ठन् यस्तेजसि तिष्ठनि" त्यादि श्रुतेरग्न्यादिरूपज्योतिराद्यधिष्ठानं यद् ब्रह्म तत्तु तदेव ज्योतिराद्यधिष्ठानम् । ज्योतीरूपचक्षुरादिनियामकं तत्करणकमिति यावत् । कुतः । तदामननात् । तस्य चक्षुराद्यधिष्ठातृत्वस्य "यश्चक्षुषितिष्ठनि" त्यादिना आमननादित्यर्थः । ब्रह्मैत्येव वाच्ये यदग्न्यादिरूपज्योतिराद्यधिष्ठानमिति ब्रह्मत्रिशेषणोक्तिरङ्गगोऽस्न्यादिरूपभूतप्रेरकत्वात्तदंशभूतचक्षुरादेरपि तस्यैव प्रेरकत्वमिति युक्तिं सूचयितुम् । अत एव ज्योतिरादिभूतकार्यत्वाज्ज्योतिरादि शब्देन चक्षुरादेर्ग्रहणम् । आकाशाधिष्ठानमिति वाच्ये ज्योतिरादीत्युक्तिरपि चक्षुरादीति प्रकृतत्वात् । नन्वेवं "जीवस्य करणान्याहुरि" ति श्रुतिः कथमित्यत आह । तंत्र : प्राणा इंद्रियाण्यस्य संतीति प्राणवान् जीवस्तेन । तदिय्यस्ति । तद्ब्रह्म प्राणवता जीवेन कर्त्री स्वकरणैर्दर्शनादि कारयति । "एष ह्येनेनात्मना चक्षुषा दर्शयती" त्यादि शब्दादिति योज्यम् । करणानामीशप्रयोज्येऽपि जीवस्य तदायत्तकर्तुः कर्मसु साधनत्वाच्तरधरा श्रुतिरिति भावः । श्रुत्यनुरोधादात्मनेति जीवेनेति वा वाच्ये "प्राणवते" त्युक्ति रुत्तरयोगे प्राणतत्संबंधयोरन्वयार्था ॥ श्रुतेरर्थांतरमाह ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 कथं जीवकरणत्वश्रुतिरित्यतो वक्ति–
@@ -76,6 +97,13 @@ title = "१० ज्योतिरधिकरणम्"
 न जीवापेक्षया मुख्यं कारयेत्परमेश्वरः ।
 
 केवलात्मेच्छया तस्मान्मुख्यत्वं तस्य निश्चितम्’ ॥ इति च वाराहे ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**(As Brahman causes things to be seen, etc.) by the soul (with the organs) which are His own instruments, (there is no conflict between the text, as may be seen) from the Word.**
+
+The Supreme Lord causes everything to be done by the soul furnished with what are His own instruments (i.e., organs); hence no conflict arises between the different statements of Scripture. For the Bhallaveya Sruti says: "Because the Lord causes things to be seen by this self (the soul), [the soul whom the Lord endows with some power over the organs], with the eye, to be heard with the ear, to be understood by the mind, to be judged by Budhi (the faculty of judgment); therefore these two are called the moving and non-moving." The Varaha Purana has the following: "Brahman the supreme ruler causes everything to be done by the organs (such as the ear, etc.), for the sake of the soul, and that in consequence of His own will; and on this account the organs are spoken of, the wise say, as belonging to the soul. Further, the Supreme Lord of lords does not make the Chief Prana act in obedience to the will of the soul, but only makes him work according to His own Supreme will; therefore the pre-eminence of Prana the Chief is settled.”
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -118,3 +146,53 @@ title = "१० ज्योतिरधिकरणम्"
 ब्रह्म प्राणवता इन्द्रियवता जीवेन कर्त्रा स्वकरणैरिन्द्रियैर्दर्शनादि कारयति कुतः शब्दाद् एष हीति श्रुतेर् अतस्तानि जीवकरणानीत्युच्यन्त इत्यर्थः । एतद् ब्रह्मकरणत्वम् ॥ तदुपपत्तिरिति ॥ मुख्यप्राणस्य जीवकरणत्वाभावेनाकरणत्वहेतुनोक्तत्वेन मुख्यत्वोपपत्तिरित्यर्थः ॥ जीवापेक्षया ब्रह्मकरणत्वमिति ॥ तत्र अकरणत्वाच्चेति सूत्रे इन्द्रियाणां मुख्यत्वे यत्तु हेतुत्वेनोक्तं करणत्वं तज्जीवेनैव करणैः कारयति परमात्मेत्युक्तरीत्या जीवापेक्षया ब्रह्मकरणत्वं विवक्षितं मुख्यप्राणस्य च जीवापेक्षया ब्रह्मकरणत्वाभावान्मुख्यत्वोपपत्तिरिति भावः ।
 
 [Load More](javaऽcriptःvoid(0))
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+पामेत्मे स्यप्रयोब्यैरेव चक्षरादिभिः करणैः प्राणवता जीवेन कर्त्रा दर्शनादि कारयति न जीवप्रयोज्यैः । कुतः शब्दात् "एष ह्यनेन’ (भाल्लवेय) इति श्रुतेरित्यर्थः ॥
+</details>
+
+## ॐ तस्य च नितयत्वात् ॐ
+
+## **सूत्रभाष्यम्**
+
+॥ ॐ तस्य च नितयत्वात् ॐ॥ १७॥
+
+अनादिनित्यत्वाज्जीवकरणसम्बन्धस्य युज्येत तत्करणत्वश्रुतिः । ‘अथावियोगीनि । करणैर्वाव न वियुज्यते देहेनैव वियुज्यत इत्येतद्वाव   
+करणानां करणत्वं यद्वाव न वियुज्यते' इति गौपवनश्रुतिः । चशब्दः करणसम्बन्धग्राही ।।17।।  
+‘अथेन्द्रियाणि प्राणा वा इन्द्रियाणि प्राणा हीदं द्रवन्ति' इति सयुक्तिकपौत्रायणश्रुतिः सामान्येन प्राणानामिन्द्रियत्वं वक्ति ।   
+‘द्वादशैवेन्द्रियाण्याहुर्मनोबुद्धी तु द्वादश' इति च काषायणश्रुतिः । अतः कस्येन्द्रियत्वं निवार्यत इत्यतो वक्ति-
+
+<details><summary>Subba Rau (English)</summary>
+
+**And because the relation between him (the soul) and the organs has existed from eternity.**
+
+The connection between the soul and the organs has been eternal without a beginning; so the Sruti rightly speaks of the organs as the organs of the soul. Accordingly the Gaupavana Sruti says, “Now those that do not become separated: the soul is indeed never separated from the organs, but is separated only from the body. This is the virtue of the organs, viz., that they are not separated (from the intelligent being).” The particle ‘Cha’ (and) shows that two phrases, “of the organs,” “of their relation” have to be supplied.
+
+“Now the organs of sense. Pranas indeed are the organs; for Pranas go to it (the object);” thus the Pautrayana Sruti with a reason states in general that “all the Pranas are organs”; but the Kashayana Sruti says, “Only twelve are the organs, the wise say; Manas and Budhi (mind and thought) are the (eleventh and) twelfth.” (According to the former text there would be thirteen organs as the term Pranas may include the Chief also; and the latter Sruti states the number of organs to be only twelve, hence the question is which of them should be excluded from the universe of organs. To clear this doubt, the Sutrakara says:
+</details>
+
+<details><summary>त्रिविक्रमपण्डिताचार्यः (तत्त्वप्रदीपः)</summary>
+
+तस्य च नित्यत्वात् ॥
+
+अनादिनित्यत्वाच्च जीवकरणसम्बन्धस्य युज्यदे तत्करणत्वश्रुतिः । अथावियोगीनि । करणैर्वाव न वियुज्यते देहैनैव वियुज्यत इत्येतद्वाव करणानां करणत्वं यद्वाव न वियुज्यत इति गौपवनश्रुतिः । चशब्दः करणसम्बन्धग्राही ॥
+
+॥ इति ज्योतिराद्यधिकरणम् ॥ १० ॥
+
+प्राणवता शब्दात् ॥ जीवेन कर्त्रा करणैः कारयति ब्रह्म । जीवापेक्षां योजयित्वा योजयित्वेत्यर्थः ॥ ॥ छ ॥
+
+इतश्च युज्यते जीवकरणत्वश्रुतिः । अप्रयोजककर्तृत्वेऽपि जीवस्य तस्य च नित्यत्वात् ।
+अनादिनित्यत्वात्तस्य जीवस्य करणानां तत्सम्बन्धस्य च ॥ ॥ छ ॥
+
+इति ज्योतिरधिकरणम् अथेन्द्रियाणि प्राणा वा इन्द्रियाणि प्राणा हीदं द्रवन्तीति सयुक्तिका पौत्रायणश्रुतिः सामन्येन प्राणानामिन्द्रियत्वं वक्ति । द्वादशैवेन्द्रिण्याहुर्मनोबुद्धी तु द्वादशे इति च काषायणश्रुतिः । अतः कस्येन्द्रियत्वं निवार्यत इत्यतो वक्ति--
+</details>
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+चक्षुरादीनां ब्रह्मकरणत्वेऽपि तस्य जीवस्य करणस्य च तयोः सम्बन्धस्य च नित्यत्वात् । तद्विवक्षया
+
+जीवकरणत्वश्रुतिरप्युपपद्यत इत्यर्थः ॥
+
+॥ त इन्द्रियाधिकरणम् ॥
+</details>

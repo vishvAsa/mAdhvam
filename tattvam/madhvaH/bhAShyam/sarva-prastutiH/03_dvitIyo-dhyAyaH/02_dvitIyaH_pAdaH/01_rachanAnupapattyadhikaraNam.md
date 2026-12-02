@@ -93,6 +93,13 @@ title = "०१ रचनानुपपत्त्यधिकरणम्"
 
 चेतनस्य स्वतःप्रवृत्तिदर्शनाच्च ।
 
+<details><summary>Subba Rau (English)</summary>
+
+**And on account of activity (being seen only in the intelligent being).**
+
+For, on the other hand, it is the intelligent being that is capable of self-directed activity. (As all activity connected with matter is necessarily due to the guidance of an intelligence which can adapt means to an end, matter alone cannot be the cause of the world).
+</details>
+
 ### **सत्तर्कदीपावली**
 
 न च कर्तृविशेषाप्रारितात्प््राधानाज् जगद्रचनानुमातुं शक्यते । दृष्टान्ताभावात् । गृहरचनावत् कर्तृविशेषाज्जगद्रचनानुमातुं शक्यते ।
@@ -143,6 +150,18 @@ title = "०१ रचनानुपपत्त्यधिकरणम्"
 
 ॐ पयोऽम्बुवच्चेत्तत्रापि ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+अहं करोमीति चेतनस्यैव प्रवृत्तेर्दर्शनाच्च न प्रधानं जगत्कर्तृ इत्यर्थः ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : अत्र नये निरीश्वरसांख्यमतं निरस्यते । प्रस्तावात्कर्त्रीति लभ्यते । अनुमीयत इत्यनुमानम् । "कृत्यल्युटो बहुलम्" ति कर्मणि ल्युट् । महदादिकार्यं सकारण कार्यत्वादिति सांख्यानुमानकल्पितं प्रधानं न कर्तृ । कुतः । रचनानुपपत्तेर्जडस्य रचयितृत्वानुपपत्तेः । च शब्देन साधकमानाभावाचेति समुचीयते । नु प्रधानस्य कर्तृत्वे अनुमानं मानमित्यतोऽप्याह । रचनेति । मानमिति शेषः । करणे ल्युट् । अनुमानं न मानं । कुतः । अनुमानरचनाया अनुपपत्तेर्दुष्ट्वादित्यर्थः । महदादिकं सकारणकं सोपादानकारणकं स्वतंत्रकारणकं वेति रचनायां सिद्धसाधनादिति भावः । एतदर्थमेव रचनेत्यनुमानमिति चोक्तिः अन्यथा अनुपपत्तेश्च न प्रधानमित्यवक्ष्यत् । कर्तृत्वमिह स्वतः प्रवृत्तित्वं बोध्यम् ॥ इतश्च जडं न कार्त्यिआह । तंत्र : चेतनस्येति पूर्वत्रार्थात्प्रकृतमन्वेति । नानुमानमित्यस्ति । दर्शनादिति शेषः । पटादिसृष्टौ चेतनस्य प्रवृत्तेर्दर्शनाच्च नानुमानं प्रधानं कर्तृत्यर्थः । पटसृष्टिदृष्टान्तेन महदादिसृष्ट्यावपि चेतनाधीनत्वानुमानं सुकरमिति भावः । तत्वप्रदीपे तु चेतनस्यापि निर्विकारस्य न प्रवृत्तिरित्यत आह । प्रवृत्तेश्च । योहमनुभविता स एष कार्यमारभत इति चेतनस्य प्रवृत्त्यनुभवादियुक्तम् ॥ जडत्वान्न कर्तृ प्रधानमियुक्तमाक्षिप्यास्स्ह ॥
+
+तंत्र : अपीत्यनेन चेतनप्रवृत्तेर्दर्शनादियाकृष्यते । अनुमानं न कर्तृत्यस्ति । यथा-पयः क्षीरं स्रतो दध्यात्मना परिणमते । यथा वा जलं स्रतो गच्छति तथानुमानं कर्तृति चेन्न । तत्रापि पयोम्बादावपीशाख्येचेतनप्रवृत्तेर्दर्शना "देतेन ह वाव पयो मंड भवति", "एतस्य वाऽक्षरस्य प्रशासने गार्गि प्राच्योऽन्या नद्यः स्यंदत" इत्यादावित्यर्थः । ततश्च जडत्वं न व्यभिचारीति भावः । स्वतः परिणामे पयः, अंबु तु प्रवृत्तिमात्रे दृष्टांत इति द्वयोक्तिः ॥ अस्तु श्रुतिबलात्पयोम्बादावेव । अयस्कांतादिरन्यस्तु दृष्टांतः स्यादित्यत आह । तंत्र : प्रकृतेशोऽन्वेति । "न ऋते त्वक्रियत" इति श्रुत्येशव्यतिरेकेण कस्यापि कर्मणोऽनवस्थानाच्च न कोपि दृष्टांत इत्यनपेक्षत्वात्सिद्धिनादरणीयत्वादनुमानकर्तृत्वस्येत्यर्थः । यद्वाऽयस्कांतादेरपि पूर्वेणैव निरासंसंभवात् कैमुत्येनोक्तार्थं साधयति । व्यतिरेकेति । चेतनप्रवृत्तेरित्यस्ति । ईशव्यतिरेकेण चेतनप्रवृत्तेरप्यनवस्थानान्नानुमानं स्वतः प्रवृत्तिमदिति किमुवाच्यमित्यर्थः । अप्रमाणकं प्रमाणविरुद्धं च तन्मतं नोपादेयमिति भावः । तंत्र : अत्र "न ऋत" इति श्रुतेर्गुणभूतेशपरत्वसंभवान्न मे प्रागुक्तदोष इति पूर्वि-
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ पयोऽम्बुवच्चेत्तत्रापि ॐ ॥ ३ ॥
@@ -152,6 +171,13 @@ title = "०१ रचनानुपपत्त्यधिकरणम्"
 ‘एतस्य वा अक्षरस्यप्रशासने गार्गि प्राच्योऽन्या नद्यः स्यन्दन्ते,
 
 याश्च श्वेतेभ्यः पर्वतेभ्यःप्रतीच्योऽन्या यां यां च दिशमनु’ (बृ.उ.५-८-९) ‘एतेन ह वाव पयो मण्डं भवति’ इत्यादिना तत्रापीश्वरनिमित्तप्रवृत्तिश्रुतेः ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**(If it be said that the Pradhana can be the Cause) as seen in the case of milk or water; ("no" we reply); for even there (there is the intelligent being guiding it).**
+
+It is not right to hold that even the non-intelligent Pradhana may be active as in the case of milk curdling or water flowing, etc. For the Sruti says, that even there the activity is caused by the Lord, as conveyed by the text, "All the different rivers abide by the command of this Imperishable (Lord), O Gargi, the rivers which take their rise in the mountains of Sveta, etc., and flow in different directions, some to the east, some to the west," (Bri. V.viii.9) "By this (Lord) indeed milk becomes curd, etc."
+</details>
 
 ### **सत्तर्कदीपावली**
 
@@ -187,3 +213,78 @@ title = "०१ रचनानुपपत्त्यधिकरणम्"
 यथा पयः क्षीरं स्वतो दध्यात्मना परिणमते यथाचाम्बु जलं स्वतो गच्छति तथाप्रधान-प्रवृत्तिरिति चेन्न । तत्रापि पयःप्रभृतिष्वपि ईशप्रवृत्तेः श्रुतिसिद्धत्वादित्यर्थः । स्यन्दते स्रवति स्यन्दूप्रस्रवण इति धातोः ।
 
 [Load More](javaऽcriptःvoid(0))
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+अपिशब्दश्चेतनप्रवृत्त्याकर्षणार्थः । पयोऽम्बुवत् यथाऽचेतनयोः पयोऽम्बुनोः प्रवृत्तिर्दृष्या तथा प्रधानस्याप्यस्त्विति चेन्न । कुतः यतस्तत्रापि पयोऽम्ब्वादावपि अन्ततः ईश्वरादेव प्रवृत्तिः । न स्वतः प्रवृत्तिरित्यर्थः ॥
+</details>
+
+## ॐ रचनानुपपत्तेश्च नानुमानम् ॐ
+
+## **सूत्रभाष्यम्**
+
+॥ ॐ रचनानुपपत्तेश्च नानुमानम् ॐ॥ १॥
+
+अचेतनस्य स्वतः प्रवृत्त्यनुपपत्तेर्नानुमानपरिकल्पितं प्रधानं जगत्कर्तृ । चशब्देन प्रमाणाभावं दर्शयति ॥1॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**That which is inferred (by the Sankhyas, namely, the Pradhana) cannot be (the cause of the world), also on account of the impossibility of its being the agent of the orderly arrangement (of the world).**
+
+In the aphorism "And on account of the non-perception of other (possible) results, etc.," (II—1—2), a general refutation of (other) systems was made. (Now) in this Pâda, the Sutrakara refutes the same systems in detail. First he refutes the theory which holds that lifeless matter proceeds (to create the world).
+
+The Pradhana which is inferred to be the cause of the world cannot be such; for it is lifeless matter, and consequently incapable of independent activity. By the word 'also,' the Sutrakara indicates that there is no authority whatever (to support the hypothesis of the Sankhya).
+</details>
+
+<details><summary>त्रिविक्रमपण्डिताचार्यः (तत्त्वप्रदीपः)</summary>
+
+रचानुपपत्तेश्च नाऽनुमानम् ॥
+
+अचेतनस्य स्वतःप्रवृत्त्यनुपपत्तेर्नानुमानपरिकल्पितं प्रधानं जगत्कर्तृ ॥
+
+चशब्देन प्रमाणाभावं दर्शयति ॥
+</details>
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+अनुमीयत इत्यनुमानम् । सांख्यानुमानकल्पितं प्रधानं न जगत्कर्तृ । कुतः रचनानुपपत्तेः प्रधानस्य जडत्वेन स्वतः प्रवृत्त्यनुपपत्ते; । अचेतनस्य स्वतः प्रवृत्तौ प्रमाणाभावाच्चेत्यर्थः ॥
+</details>
+
+## ॐ व्यतिरेकानवस्थितेश्चानपेक्षत्वात् ॐ
+
+## **सूत्रभाष्यम्**
+
+॥ ॐ व्यतिरेकानवस्थितेश्चानपेक्षत्वात् ॐ॥ ४॥
+
+‘न ऋते त्वत्क्रियते किञ्चनारे' इति तद्-व्यतिरेकेण कस्यापि कर्मणोनवस्थितेरनपेक्षितमेवाचेतनवादिमतम् ॥4॥  
+॥ इति रचनानुपपत्त्यधिकरणम् ॥1॥  
+सेश्वरसाङ्क्यमतं निराकरोति । यथा पृथिव्या एव पर्जन्यानुगृहीतं तृणादिकमुत्पद्यते एवं प्रधानादीश्वरानुगृहीतं जगदित्यतो ब्रवीति-
+
+<details><summary>Subba Rau (English)</summary>
+
+**If there were no Lord, there would result the absence of all activity. Hence (the materialistic theory) is not worthy of regard.**
+
+From the text, "O Lord except by Thee whether near or far off nothing is done by anybody (R. V. X. 112. 9), without the Lord (to guide), no activity could exist (is possible). Therefore, the system that supposes non-intelligent matter to be the absolute cause of the world is not worthy of regard (among the wise).
+
+In this Adhikarana, that sub-division of the Sankhya system is refuted, which admits also a Lord. For there it is held that just as out of earth itself grass and other things are produced, favoured by Parjanya (the god of rains), so with the favour of a Lord, the world is produced out of the Pradhana. To refute this view, the Sutrakara says:
+</details>
+
+<details><summary>त्रिविक्रमपण्डिताचार्यः (तत्त्वप्रदीपः)</summary>
+
+व्यतिरेकानवस्थितेश्चानपेक्षत्वात् ॥
+
+न ऋते त्वत्क्रियते किञ्चनाऽर इति तद्व्यतिरेकेण कस्यापि कर्मणोऽनवस्थितेरनपेक्षितमेवाचेतनवादिमतम् ॥
+
+॥ इति रचनानुपपत्त्यधिकरणम् ॥ १ ॥
+
+सेश्वरसाङ्ख्यमतं निराकरोति ॥
+
+यथा पृथिव्या एव पर्जन्यानुगृहीतं तृणादिकमुत्पद्यते , एवं प्रधानादीशवरानुगृहीतं जगदित्यतो ब्रवीति--
+</details>
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+व्यतिरेकानवस्थितेः "न ऋते’ (ऋ.१०-११३-९) इति श्रुत्या ईश्वरव्यतिरेकेण कस्यापि कर्मणः असत्त्वावगमात् । तत एवाचेतनस्यैव स्वतः प्रवृत्तिरिति निरीश्वरसांख्यमतस्याप्रामाणिकत्वात् । अत एव अनपेक्षत्वात् सद्भिरनादरणीयत्वान्नतद्विरोधो विष्णुकर्तृत्वस्येत्यर्थः ॥
+
+॥ अन्यत्राभावाधिकरणम् ॥
+</details>

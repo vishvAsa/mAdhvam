@@ -21,6 +21,13 @@ title = "०६ कर्मानुस्मृत्यधिकरणम्"
 
 ‘आत्मानमेव लोकमुपासीत’ (बृ.उ.३-४-१५) इति च विधिः ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**And the same Lord is the cause of all states, on account of His being the master of all the works (or activity) and from the Smriti conforming to Sruti, from Sruti and the commandment.**
+
+Further it should not be supposed that the Lord is the cause of dream, vision, etc., only in the case of some (beings), and not of all. For He is emphatically declared to be the ruler of every detail in the soul's activity, as in "This Lord indeed causes the soul to do what is good, etc." (Kau. III. 8). And the Smriti conformably says, "And He is the one cause of dreams, etc., in all beings; He indeed shows them to all; He is the Supreme Lord Vishnu perfect in excellences; and so there is no other than He who is the cause of all these states." Sruti also says, "Since He (the Lord) brings the soul into the dreaming state or wakes the sleeping, He alone is the most high, perfect in bliss." And the commandment is, "Meditate on the Lord only as the abode and light" (Bri. III. 4. 15). (For if there should be another who is the cause of all these states, this injunction to meditate on Him would be futile.) .
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 न च मन्तव्यमुक्तप्रमाणानुग्रहाय केषाञ्चित्स्वप्नादिकर्ता भवतु न सर्वेषां, सर्वेषां बन्धमोक्षप्रदत्वाभावाच्चेति । ‘एष ह्येव साधुकर्म कारयति एष उ एवासाधुकर्म कारयति’ इति सर्वस्मिन्कर्मणि तस्यैव हेतुत्वावधारणात् । यतः स्वप्नादेर्जनिः । स्वप्नादेर्जनकः प्रदर्शकश्चैक एव । उक्तानुसारिस्मृतेश्च । ‘आत्मानमेव लोकमुपासीत’ इति सर्वाश्रयात्मोपास्तिविधेश्च । यस्य प्रसादादेव सर्वानिष्टहानिः सर्वकामावाप्तिश्च विपर्यये च विपर्ययः । तत्र ह्युपास्तिविधिस्सुयुक्तः । हेतौ वा चशब्दः । तस्मात्स एव परमात्मा सर्वकर्ता नान्यः । न च किञ्चित्स्वभावत एव । स्वभावस्यापि तदधीनत्वादित्यभिप्रायः ।
@@ -84,3 +91,9 @@ title = "०६ कर्मानुस्मृत्यधिकरणम्"
 खण्डेशत्वेति ॥ किञ्चिद्देशकालीनेशत्वेत्यर्थः ॥ अतिप्रसङ्गादिति ॥ लोकविलक्षणा-निष्टधर्मस्याङ्गीकारप्रसङ्गादित्यर्थः । लोकविलक्षणयुगपदणुत्वमहत्वादिवत्किं न स्यादित्यत आह ॥ न चात्रेति ॥ अणोरणीयान्महतो महीयान’ इत्यादिश्रुतिः प्रमाणमिति भावः ॥ ॐ स एव च कर्मानुस्मृतिशब्दविधिभ्यः ॐ ॥ सर्वावस्थाप्रवर्तकः स एव परमात्मैव नान्यः । कुतः ? कर्मानु-स्मृतिशब्दविधिभ्यः । एष ह्येवैनं साधुकर्म कारयतीति सर्वकर्मणामीशाधीनत्वोक्तेः । प्रदर्शक-स्त्वित्यनुकूलस्मृतेर् एष स्वप्नान्दर्शयतीति शब्दात् । आत्मानमेवेत्युपासनाविधेश्चेत्यर्थः । नन्वीशान्तरसत्वेऽप्येषः स्वप्नान्दर्शयतीति श्रुतेः सावकाशत्वात्कथं विवक्षितार्थसाधकत्वमित्यत आह ॥ अवधारणस्य चेति ॥ एष एव परमानन्द इति श्रुतस्यावधारणस्य एष स्वप्नान्दर्शयत्येष प्रबोधयतीत्यत्राप्यन्वयेन विवक्षितार्थस्य भगवत एव सर्वावस्थाप्रेरकत्वस्य सिद्धेरित्यर्थः । ननु परमात्मन एवोपास्यत्वविधानेऽप्यवस्थानां भगवदधीनत्वं कुत इत्यत आह ॥ अन्यस्यापीति ॥ अन्यस्याप्यवस्थाप्रेरकत्वे तस्याप्युत्तमत्वेनोपास्यत्वप्राप्त्या आत्मानमेवेत्यवधारणं नोपपद्यत इति भावः । ननु सौत्रश्चशब्दः किमर्थः समुच्चयार्थस्यावधारणविरुद्धत्वादित्यत आह ॥ चशब्द इति ॥ ईशान्तरकल्पनारूपपक्षान्तरेत्यर्थः । किमिदं स्मृतेरनुसारित्वमित्यत आह ॥ स्फुटमिति ॥
 
 ॥ इति कर्मानुस्मृत्यधिकरणम् ॥ ६ ॥
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+चशब्दोऽप्यर्थे । स एव ईश्वर एव । सर्वेषामपि सर्वदा सर्वावस्थाप्रेरकः । न देशाकालान्तरेऽन्यः । कुतः कर्मानुस्मृतिशब्दविधिभ्यः "एष ह्येव’ इति (कौ.३-८) कर्मणामीशाधीनत्वश्रुतेः । प्रदर्शक इत्यनुकूलस्मृतेश्च । "एष’ इति शब्दाच्चात्मानमिति (बृ.उ.३-४-१५) विधेश्चेत्यर्थः ।
+</details>
+

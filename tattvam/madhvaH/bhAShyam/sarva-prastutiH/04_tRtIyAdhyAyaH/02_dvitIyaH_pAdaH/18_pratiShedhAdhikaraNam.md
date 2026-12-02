@@ -27,6 +27,15 @@ title = "१८ प्रतिषेधाधिकरणम्"
 
 उपासना त्वापरोक्ष्यं गमयेत्तत्प्रसादतः’ इति ब्रह्मतर्के ॥ ३७ ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**Equally Brahman is different (from what is cognised during meditation) ; for it is prohibited (to look upon that as such).**
+
+Just as Brahman (Brahman's bliss, etc.) is distinct from the bliss, etc., of the soul, so He is different from that which is produced in the mind (by imagination) during meditation. For the Sruti prohibits its identification with Brahman thus : " That which is not thought of by the mind but by which, they say, the mind is known, that only, know thou to be Brahman, but not this which is perceived in meditation." (Tal. B, I. 6). The following is from the Brahma Tarka. "They look upon what is reflected in the mind during meditation as the supreme Brahman; for in that reflection Brahman is actually present bestowing fruits on them. So the contemplation of the (mental) image is like the contemplation of Brahman in symbols. The highest Lord is to be seen only by the light of wisdom. Meditation would secure His grace which leads to the direct perception of the Supreme Being."
+
+In a different region and at a different time, creation, etc., may actually proceed from some body other than Brahman. To prevent such a doubt, the Sutrakara says:
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 श्रवणमननध्यानाभ्यासात्प्रसन्नं ब्रह्म प्रकाशत इत्युक्तम् । तदयुक्तम् । ध्यानकाल एव ब्रह्मरूपस्य दृश्यमानत्वात् । अतः कथमव्यक्तत्वमित्यत आह– तथाऽन्यत्प्रतिषेधात् ॥ उपास्तिस्फुरिता-दप्याकारादन्यद् ब्रह्म । अन्तःकरणप्रविष्टपदार्थाकारस्फुरणं हि स्मृतिः । न च तत्र पदार्थो दृश्यते । तस्य विनाशेऽपि स्मृतिसम्भवात् । तस्यैवान्तःप्रवेशे बहुत्वप्रसङ्गाच्च । तदाकारस्फुरणमेव तत्स्मृति-रित्युच्यते । यथा प्रतिमायामित्थम्भूतो भगवानित्युपासनं तदुपासनं भवति । एवं प्रतिबिम्बेऽपि । अल्पा अपि पिशाचादयः स्वाकारस्मृतौ किञ्चित्फलं दद्युः किमुत सर्वज्ञं सर्वशक्तिकं ब्रह्मेति ।
@@ -78,3 +87,11 @@ title = "१८ प्रतिषेधाधिकरणम्"
 अन्यथेति ॥ चित्तप्रतिबिम्बितस्य ब्रह्मप्रतिबिम्बत्वाभाव इत्यर्थः । यत्किञ्चिद्ध्याने अन्यध्याने ॥ ॐ तथान्यत्प्रतिषेधात् ॐ ॥ यथा ब्रह्मण आनन्दादिकं लोकानन्दादेर्विलक्षणं तथा ब्रह्माप्यन्यच् चित्तप्रतीताद्विलक्षणमेव कुतः ? यन्मनसेति चित्तप्रतीतस्य ब्रह्मत्वप्रतिषेधादित्यर्थः । यदित्युक्तस्य ब्रह्मणः कर्तृत्वे येन ब्रह्मणा मनो मतमित्यनेन व्याहतिरित्यत आह ॥ पुरुष इति ॥ तदुपासनं किं भवतीत्यत आह ॥ प्रतिबिम्बोपासनमिति ॥ दृश्यत इतीति ॥ परं पदं ब्रह्मस्वरूपम् । ध्यानजन्यज्ञानेनैवापरोक्षेण दृश्यते न तु ध्यानकालीनापरोक्ष्येण । अतश्चित्त-प्रतिबिम्बितं न ब्रह्मेत्यर्थः ।
 
 ॥ इति प्रतिषेधाधिकरणम् (तथान्यत्वाधिकरणम्. पा) ॥ १८ ॥
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+यथा जीवाननदादि ब्रह्मनन्दादेर्विलक्षणम् । तथा ध्यानकाले प्रतीतं वासनात्मकं वस्तु । ब्रह्मणोऽन्यत् तद्भिन्नम् । कुतः "यन्मनसा’ (केन.१-६) इति श्रुतावन्यस्य ब्रह्मत्वप्रतिषेधादित्यर्थः ।
+
+॥ १९ ॥ सर्वगतत्वाधिकरणम् ॥
+</details>
+

@@ -11,6 +11,13 @@ title = "४१ अङ्गाधिकरणम्"
 
 अङ्गदेवतानां यथा यथा परमेश्वराङ्गाश्रयत्वं ‘चक्षोः सूर्यो अजायत’ (क्र.सं.१०-९०-१३) इत्यादि तथा भावना कर्तव्या ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**The meditation of the gods should be with reference to the limbs on which they depend.**
+
+As for the gods, their meditation should have reference to the particular members of the Lord's Person which form their abode (from which they have also sprung) as (stated in the texts), "From the eye the sun sprang, etc." (Rv. X-90·13).
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 अङ्गदेवतानामुभयविधमुपासनं, परिवारत्वेनाङ्गस्थत्वेन चेति । तत्र प्रथमं तावदुत्तरोत्तरं सन्निकर्षाधिक्येनेति न्याय्यं दर्शितं च गुरुभिरेवान्यत्र । अङ्गस्थत्वेनोपासने कुत्र कस्य भावनेत्या-काङ्क्षायामाह– ओषु यथाऽऽश्रयभावः । यस्य यस्य यथा यथा परमेश्वराङ्गाश्रयत्वमुच्यते ‘चन्द्रमा मनसो जातश्चक्षोः सूर्यो अजायत’ इत्यादि तस्य तस्य देवस्य तथा तथा भावना कर्तव्या ।
@@ -67,11 +74,23 @@ title = "४१ अङ्गाधिकरणम्"
 
 ॐ शिष्टेश्च ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+अंगेषु भगवदंगेषु । यथाऽऽश्रयभावः । "चक्षोः सूर्योऽजायत’ इत्यादौ (ऋ.१०-९०-१३) यथा यथाऽऽश्रयत्वमुक्तं तथा तैरुपासनं कर्तव्यमित्यर्थः ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ शिष्टेश्च ॐ ॥ ६४ ॥
 
 ‘यस्मिन्यस्मिन्यो हि चाङ्गे निविष्टः परस्य चिन्त्यः स तथा तथैव’ इति पौत्रायणश्रुतेः ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**And because of the injunction to that effect;**
+
+As it is in the Pautrayana Sruti, "Whatever limb each god has for his abode must be contemplated as such and such."
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -101,6 +120,11 @@ title = "४१ अङ्गाधिकरणम्"
 
 ॐ समाहारात् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+यस्मिन्निति (पौत्रायण) श्रुतिविहितत्वाच्च तथोपासनं कर्तव्यमित्यर्थः ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ समाहारात् ॐ ॥ ६५ ॥
@@ -110,6 +134,13 @@ title = "४१ अङ्गाधिकरणम्"
 तांश्चापि तत्रैव विचिन्त्य देवान्स्थानं मुमुक्षुः परमं व्रजेत’
 
 इति काषायणश्रुतौ समाहारवचनाच्च ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**And because of the cumulation (comprehension) spoken of in the Sruti (which declares it).**
+
+This rule of meditation for the gods is further confirmed by the statement as to the cumulation (of attributes) in the Kashayana Sruti, thus: "Whoever is desirous of release should comprehend in the Supreme Being, the attributes of the several gods that have been produced from the different limbs of the Lord; and by contemplating those gods as resting on those limbs, he shall attain to the highest place (heaven)."
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -159,3 +190,46 @@ title = "४१ अङ्गाधिकरणम्"
 
 
 [Load More](javaऽcriptःvoid(0))
+
+## ॐ गुणसाधारण्यश्रुतेश्च ॐ
+
+## **सूत्रभाष्यम्**
+
+॥ ॐ गुणसाधारण्यश्रुतेश्च ॐ॥ ६६॥
+
+‘साधारण्यात् सर्वगुणाः परस्य समाहार्यास्तत्त्वदृशो मुमुक्षोः' इति माण्डव्यश्रुतेश्च ।।66।।  
+।। इति यथाश्रयभावाधिकरणम् ।।41।।
+
+<details><summary>Subba Rau (English)</summary>
+
+**And on account of Sruti declaring in general terms all the qualities of the Lord to be (equally) contemplated (without any specification).**
+
+(So) the Mandavya Sruti says: "By the person desirous of release who has known the truth, all the qualities of the Supreme Being are to be comprehended equally (in so far as they are qualities fit to be contemplated)."
+</details>
+
+<details><summary>त्रिविक्रमपण्डिताचार्यः (तत्त्वप्रदीपः)</summary>
+
+गुणसाधारण्यश्रुतेश्च ॥
+
+साधारण्यात्सर्वगुणाः परस्य समाहार्यास्तत्त्वदृशो मुमुक्षोरिति माण्डव्यश्रुतेश्च ॥
+
+॥ इति यथाश्रयभावाधिकरणम् ॥ ४१ ॥
+
+काम्यास्त्वित्यादि सूत्रम् । यस्य यस्य यो धनैश्वर्यादौ कामो भवति तस्य तस्य हि तदर्थमुपासनम् । स चोपासकस्तादृशान्गुणानुपसंहरेत् , न मुक्त्यर्थानेव । नवा मुमुक्षूणां काम्योपासनम् । अकामत्वात्तेषां येन मुक्त्यर्थमुपासनं विच्छिद्यते । अतोऽत्यन्तायामापद्येव तदिति गम्यते । तदाऽपि १ नान्यकामनयैतदुपासनम् । तदापि ह्याह--"तुष्ट्यर्थमीश्वरस्यैव नचोपासा विदुष्यती " ति । "सकामेभ्योऽमितगुणा याऽकामैस्तु कृता क्रिये "ति चान्यत्राऽह ॥ छ ॥
+
+इति काम्याधिकरणम् अङ्गदेवतानामुभयविधमुपासनम् , परिवारत्वेनाङ्गस्थत्वेन चेति । तत्र प्रथमं तावदुत्तरोत्तरं सन्निकर्षाधिक्येनेति न्याय्यं दर्शितं च गुरुभिरेवान्यत्र ।
+</details>
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+गुणानां भगवद्गुणानां । साधारण्यस्य सर्वोपास्यत्वस्य । श्रुतेः "साधारण्यात्’ इति (माण्डव्य) श्रुत्युक्तत्वाच्च । देवैस्तथोपासनं कार्यमित्यथर्ः ।
+
+॥ ४२ ॥ नवाधिकरणम् ॥
+६७) ॐ न वाऽतत्सहभावश्रुतेः ॐ ॥
+अंगदेवतोपासनं देवान्यैः न कार्यम् । किन्तु देवैरेवेति वा व्यवस्थितविकल्पः स्यात् । कुतः अतत्सहभावश्रुतेः तत्सहश्रुतेरभावात् । सर्वखागतगुणोपासनेन सहांगदेवतोपासनस्य श्रवणादित्यर्थः ।
+६८) ॐ दर्शनाच्च ॐ ॥
+"सत्यो ज्ञान’ इति (कमठ) श्रुतौ अस्यार्थस्य दर्शनात् उक्तत्वाच्च देवैरेवांगदेवतोपास्तिः कार्या नान्यैरित्यर्थः ।
+इति श्रीजगन्नाथयतिकृतायां सूत्रदीपिकायां तृतीयाध्यायस्य तृतीय; पादः ॥ ३ ॥
+
+॥ १ ॥ पुरुषार्थाधिकरणम् ॥
+</details>

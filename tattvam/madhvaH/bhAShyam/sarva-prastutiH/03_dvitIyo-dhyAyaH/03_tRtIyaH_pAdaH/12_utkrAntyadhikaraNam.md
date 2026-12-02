@@ -13,6 +13,15 @@ title = "१२ उत्क्रान्त्यधिकरणम्"
 
 हेतूनां सकाशादणुरेव । ‘सोऽस्माच्छरीरादुत्क्रम्यामुं लोकमभिगच्छत्यमुष्मादिमं लोकमागच्छति स गर्भीभवति स प्रसूयते स कर्म कुरुत’ इति पौष्यायणश्रुतेः ॥२०॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**(The soul is of atomic size), from the characteristics of departing (from the body), going and returning, (declared in Scripture).**
+
+From these characteristics the soul is but of atomic size, as is seen from the Paushyayana Sruti, "He passes out from this body and goes to the yonder world, and from the yonder world he comes (back) to this world, he is in the womb (of the mother), he is born, he does works."
+
+From the above Sruti, the soul seems to be independent as to his passing out, etc. ; also from the texts such as the following, "The one (absolute) being only is born, the one only is annihilated, the one only enjoys the good work, the one only the bad work." To remove this doubt as to the dependence of the soul, the Sutrakara says :
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 शरीरादुत्क्रान्तेः परलोकगमनादिमं लोकं प्रत्यागमनाच्चाणुरेव जीवः ।
@@ -74,6 +83,16 @@ title = "१२ उत्क्रान्त्यधिकरणम्"
 
 ॐ स्वात्मना चोत्तरयोः ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+सोऽस्मादित्यादिवाक्योक्तदेहोत्क्रमणं लोकान्तरगमनैतल्लोकगमनरूपहेतूनां सकाशात् अणुरेव जीवः न विभुरित्यर्थः ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : अत्र "व्याप्ता ह्यात्मान:" "अणुरेष आत्मे" ति जीवपरिमाण श्रुत्य-विरोध उच्यते । इ इत्यस्ति । अणुरिति वक्ष्यमाणं हेतुबलादन्वेति । जीवोऽणुरुत्क्रांति-गत्यागतीनां हेतूनां सकाशादिति शेषः । उत्क्रान्त्यादिमत्त्वादिति यावत् । "सोऽस्माच्छरीरादुत्क्रम्यामुं लोकमभिगच्छत्यमुष्मादिमं लोकमागच्छती" ति श्रुतौ ताम्रां श्रुतत्वात् । व्याप्तस्य तदयोगान्मध्यमपरिमाणत्वेऽनित्यत्वापत्तेरुक्तत्वादनुरेव । व्याप्त्यापी-शस्य "भूम" "ज्योति" नयोरुत्क्रांत्याद्युक्ति "रक्षर" नयन्पायेनाणुत्वस्यापि सत्त्वादिति भावः ॥ प्रसंगादुत्क्रांत्यादेः परायत्ततामाह । तंत्र : सकाशादित्यस्ति । च एव । परमात्मनैव इत्योक्तांत्यादयो न स्वत इति विपरिणामेनानुवृत्तिः । उत्तरयोरुत्तरवाक्ययोः सकाशादित्यर्थः । "सोऽस्माच्छरीरादि" ति वाक्ये उत्क्रांत्यादौ स्वातंत्र्यप्रतीतावपि "स्वात्मना परेणेमं गर्भमनु प्रविशती" ति "एष ह्येनं जीवमभिजीवयती" ति चोत्तरवाक्यद्वये परायत्तत्वोक्तिरिति भावः । स्वेनेति वा आत्मनेति वा वाच्ये स्वात्मनेत्युक्तिः श्रुत्यनुसारात् । तेन "शुभमदत्त" इत्यर्थकेन स्वात्मशब्देनेशस्योक्तांत्यादिना जीवत्वं दुःखमिति दर्शितम् ॥ प्रागुक्तमाक्षिप्याऽऽह । तंत्र : झोऽणुर्न । अतच्छ्रुतेः । "व्याप्ता ह्यात्मान" इत्यनुत्वश्रुतेः । उत्क्रान्त्या-दिकं तु मनोगतमात्मन्युपचर्यत इति चेन्न । श्रुतेर्ब्रह्मपरत्वादिति योज्यम् । कुत एवमित्यत इतराधिकारात् । इतरस्य प्रकृतजीवभिन्नस्य ब्रह्मणोऽधिकारात् । "स आत्मेदं सृजती" ति १. क. शुतिरपि ईश इव विश्वदावपि २. क. ज. उत्क्रांतिमत्त्वात् इति यावत् ग. उत्क्रांति गत्यदिमत्त्वादिति यावत्
+</details>
+
 ## **सूत्रभाष्यम्**
 
 तत्र स्वातन्त्र्यप्रतीतेः –
@@ -87,6 +106,13 @@ title = "१२ उत्क्रान्त्यधिकरणम्"
 ॥ ॐ स्वात्मना चोत्तरयोः ॐ ॥ २१ ॥
 
 ‘स एतेनैव स्वात्मना परेणेमं गर्भमनुप्रविशति परेण जायते परेण कर्म कुरुते परेण नीयते परेणोन्नीयते । तं वा एतमभिवदन्ति स्वात्मा’ इति । ‘एष ह्यानन्दमादत्ते एष ह्येनं जीवमभि-जीवयत्येष उद्गमयत्येष गमयत्येष आगमयति’ इत्युत्तरयोर्वाक्ययोः परमात्मनैवोत्क्रान्त्यादयः ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**The passing out, etc., of the soul (take place) only along with (those of) the absolute Lord (who guides him) (as stated) in the two subsequent sentences (of the same passage.).**
+
+"With the Supreme Lord seated in himself as guide, he (the soul) enters the womb with Him, he is born with Him, guided by Him he does Karma (work) ; by the Supreme Lord he is taken (to other worlds) and is lifted up towards heaven ; and Him indeed they call the Lord of Self." "For He indeed enjoys (accepts) the blissful essence (of the good works of the soul), and He indeed makes the soul live, go up and come down." In these two subsequent sentences of the Paushyayana Sruti, the passing out, etc., of the soul are said to take place under the guidance of, and along with, the Supreme Lord.
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -141,6 +167,11 @@ title = "१२ उत्क्रान्त्यधिकरणम्"
 
 ॐ नाणुरतच्छ्रुतेरिति चेन्नेतराधिकारात् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+चशब्द एवार्थः । जीवः स्वात्मना स्वतन्त्रपरमात्मनैव तत्प्रेरणयैवात्क्रान्त्यादिमान् न स्वतः । कुतः उत्तरयोः सकाशात् "स एतेनैव स्वात्मना एष ह्येनं जीवम्’ इति (पौष्यायण) उत्तरवाक्यबलादित्यर्थः ॥
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ नाणुरतच्छ्रुतेरिति चेन्नेतराधिकारात् ॐ ॥ २२ ॥
@@ -152,6 +183,13 @@ title = "१२ उत्क्रान्त्यधिकरणम्"
 एक एवोच्यते वेदैस्तावता नास्य भिन्नता’ इति च भविष्यत्पुराणे ।
 
 ‘तदयं प्राणोऽधितिष्ठति । तदुक्तमृषिणा – आ तेन यातम्’ (ऐ.आ. २-३-८) इत्यादि च ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**If it be said that the soul is not of atomic size on account of Scripture declaring to the contrary, we deny that, on account of the other one (the highest Lord) being the subject of such Scriptural passages.**
+
+From the text quoted above, declaring pervasion, viz., "All-pervading indeed are Atmans (the souls) who are intelligent beings and destitute of qualities," it may be supposed that the soul is not atomic; but that cannot be done. For the above text treats of the Highest Lord, as may be seen from the following: "That Supreme Lord creates this (world) and supports it on both sides, in and out. He enters into this world in many forms and guides everything (according to His Will) (and makes it go in His own way). He is Atman (the Lord) and He is Atmans, (i.e., the Supreme Lord in many forms), He is the ruler, He is Vishnu, He is distinct from all, He is the Most High." "The one Lord Kesava is spoken of in the Vedas by words in the singular number, by words in the dual and by words in the plural number. But by this circumstance there arises no difference in the Lord" (Bhavishyat Purana). "The breath (Prana) dwells in this (body which is described as his car); and it is said by the sage: "O Asvins (Vishnu and Vayu) come (riding) in that chariot which travels swifter than thought, which all the gods have prepared for you; and by dedicating which (to the Lord), (from the consequent grace of) the omnipresent Lord, are produced the daughter of heaven (true knowledge of God) and the two bright days (the two states of being enlightened with wisdom and of attaining to the abode of heaven)." (AA. II. iii. 8).
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -299,6 +337,11 @@ title = "१२ उत्क्रान्त्यधिकरणम्"
 
 ॐ स्वशब्दोन्मानाभ्यां च ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+ननु न जीवोऽणुः । कुतः अतच्छतेः "व्याप्ताह्यात्मानः’ इत्यणुत्वविरुद्धव्याप्तत्वश्रुतेः श्रवणादिति चेन्न । कुतः इतराधिकारात् परमात्मप्रकरणात् । तथा च व्याप्तत्वश्रुतेः परमात्मविषयत्वात् नाणुत्वबाधकत्वमित्यर्थः ॥
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ स्वशब्दोन्मानाभ्यां च ॐ ॥ २३ ॥
@@ -310,6 +353,13 @@ title = "१२ उत्क्रान्त्यधिकरणम्"
 ‘‘आत्माऽमेयः परं ब्रह्म परानन्दादिकाभिधाः ।
 
 वदन्ति विष्णुमेवैकं नान्यत्रासां गतिः क्वचित्’’ इति च कौर्मे ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**And (the text declaring pervasion refers to Brahman, not to the soul) on account of the term belonging to Himself (directly expressing Vishnu) and (of His characteristic) of being immeasurable.**
+
+Indeed this Atman (Hari) being perfect in excellences, inconceivable, revealed only by the whole body of Scripture, the Lord of all, the omniscient, the maker of all, is far beyond the human power of measuring (understanding); however, He of His own accord reveals Himself to the understanding (of the world) through Scripture." From the term Atman and the characteristic of being immeasurable found in the subsequent sentence of the scriptural passage, the pervasion spoken of in the previous text is only predicated of the Lord with reference to one and all of his forms. The Kurma Purana also says) "The Lord is immeasurable (unknowable), and the terms 'the perfect Brahman,' 'the perfectly blissful,' etc., denote Vishnu only and to no other they can possibly be applied."
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -343,6 +393,11 @@ title = "१२ उत्क्रान्त्यधिकरणम्"
 
 ॐ अविरोधश्चन्दनवत् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+चः समुच्चये । न केवलं प्रकरणबलाद्वयाप्तत्वश्रुतिर्विष्णुपरा । किन्तर्हि "एषोऽह्यात्माऽध्युद्गतो मानशक्तेः’ इति (काषायण) वाक्यस्थस्वशब्दगृहीतब्रह्मवाचकात्मशब्दादुन्मानशिब्दतापरिमितत्वलिङ्गाचच व्याप्तत्वश्रुतिर्विष्णपरैव न जीवपरेत्यर्थः ॥
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ अविरोधश्चन्दनवत् ॐ ॥ २४ ॥
@@ -352,6 +407,13 @@ title = "१२ उत्क्रान्त्यधिकरणम्"
 ‘अणुमात्रोऽप्ययं जीवः स्वदेहं व्याप्य तिष्ठति ।
 
 यथा व्याप्य शरीराणि हरिचन्दनविप्लुष’ इति च ब्रह्माण्डपुराणे ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**There is no contradiction, as in the case of sandal ointment.**
+
+Though the soul is atomic, still it is possible that he pervades the body, just as a drop of Harichandana (sandal ointment of the best description) although in actual contact with one particular spot of the body only, pervades (i.e., causes refreshing sensation all over) the body. So it is said in the Brahmândapurâna. "The soul though only of atomic size, stands pervading the whole body he occupies, just as the drops of Harichandana (coming in contact with particular parts of the body), extend all over the body (by producing a refreshing sensation)."
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -385,11 +447,23 @@ title = "१२ उत्क्रान्त्यधिकरणम्"
 
 ॐ अवस्थितिवैशेष्यादिति चेन्नाभ्युपगमाद्धृदि हि ॐ
 
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+प्रकरणात् । "आत्मान" इति बहुवचनबाधनेन ब्रह्मपरत्वमित्यर्थः ॥ अधिकारमात्रेण न बहुवचनश्रुतिबाधो युक्त इत्यत आह । तंत्र : स्वेति शब्द इति वा स्वस्य ब्रह्मणः शब्द इति वा स्वशब्द आत्मशब्दः । स्वशब्दादित्यनेन समेतत् । उन्मानमपरिमितम् । भावप्रधानम् । आत्मश्रुत्यपरिमित-त्वलिंगाभ्यां चेशपरत्वं श्रुतेर्न केवलमधिकारादिति चार्थः । "एषो ह्यात्माऽध्युद्गतो मान-शक्तेरि" ति वाक्यशेषे तयोः श्रवणादिति भावः ॥ अणोर्देहव्याप्त्ययोगेन तत्र तत्र परिज्ञानायोग इत्यत आह । तंत्र : इंस्याणुत्वेपीत्यन्वेति । अविरोधो देहव्याप्त्यविरोधः । चंदनवत् चंदन-बिंदुवत् । एकदेशपतितहरिचंदनबिंदोः स्त्रांशैः शरीरव्याप्तिस्तद्वद् इस्यापि स्त्रांशैर्देह-व्याप्त्यर्युज्यत इति भावः । चंदनेत्युक्त्या "अणुमात्रोप्यं जीव" इति स्मृतिः सूचिता ॥ उक्तमाक्षिप्याऽऽह । तंत्र : चंदनस्येत्यस्ति । चंदनबिंदोर्देहे क्वचित्सम्यगन्यत्रासम्यगित्यवस्थानवैशेष्यात् व्याप्तियोगेपि इस्य तदभावान्न युक्ता देहव्याप्तिरिति चेन्न । अभ्युपगमात् । इस्याप्य-वस्थितिवैशेष्यस्येत्यन्वेति । हृदि हीति श्रुतिप्रतीकोक्तिः । हृदि हेष आत्मे"ति श्रुत्येर्थः । इस्यापि हृदि सम्यगन्यत्रासम्यगवस्थित्यभ्युपगमान्न वैषम्यमिति भावः ॥ सुराणामंश-स्तत्तथावेष्यन्येषां तदभावात्प्रकारांतरेण देहव्याप्तिमाह ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ अवस्थितिवैशेष्यादिति चेन्नाभ्युपगमाद्धृदि हि ॐ ॥ २५ ॥
 
 सम्यगसम्यगवस्थानविशेषाद्युज्यते चन्दनस्येति चेन्न । ‘हृदि ह्येष आत्मा’ (प्र.उ.३-६) इति जीवस्यापि तथाऽभ्युपगमात् ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**If it be said that the extension all over the body is admissible in the case of the sandal ointment, as it is in actual contact with some part of the body, but not in the case of the soul whose relation to the body is not settled; we deny that, on account of a special place for the soul, viz., within the heart, being acknowledged by Scripture beginning with, "Within the heart."**
+
+The extending (of the sensation) of (produced by) the sandal ointment is possible, since it is present in one spot as a whole and in other parts of the body in a not very intense form. But no such definite abode or locality is assigned to the soul in the body. This objection, we reply, is not valid. Scripture acknowledges a special place for the soul, as is seen in the text "Within the heart indeed is this Atman (soul) (P. U. III—6).
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -416,3 +490,53 @@ title = "१२ उत्क्रान्त्यधिकरणम्"
 चन्दनबिन्दोर्देहे क्वचित्सम्यगन्यत्रासम्यगित्यवस्थानवैशेष्याद्व्याप्तिसम्भवेऽपि जीवस्य तदभावान्न युक्ता देहव्याप्तिरिति चेन्न । जीवस्याप्यवस्थितिवैशेष्याभ्युपगमात् कुतः हृदि ह्येष आत्मा’ इति श्रुत्या हृद्येव जीवस्य सम्यगवस्थित्युक्तेरित्यर्थः ।
 
 [Load More](javaऽcriptःvoid(0))
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+ननु युक्तं चन्दनबिन्दोः शरीरे व्याप्तत्वम् । कुतः अवस्थितिवैशेष्यात् देहे क्वचित्प्रदेशे सम्यगवस्थानवस्थानसत्त्वात् न तथा जीवस्य तदभावादिति चेन्न । कुतः यतः हृदिहि "हृदि ह्येषः’ (प्र.३-६) श्रुतिः जीवस्यापि हृदि सम्यगवस्थानमवयवान्तरेत्वसम्यगवस्थानाङ्गीकारादित्यर्थः ॥
+
+॥ व्यतिरेकाधिकरणम् ॥
+</details>
+
+## ॐ गुणाद्वाऽऽलोकवत् ॐ
+
+## **सूत्रभाष्यम्**
+
+॥ ॐ गुणाद्वाऽऽलोकवत् ॐ॥ २६॥
+
+यथालोकस्य प्रकाशगुणेन व्याप्तिर्ज्योतीरूपेणाव्याप्तिः एवं चिद्गुणेन व्याप्तिर्जीवरूपेणाव्याप्तिरिति वा । स्कान्दे च -  
+असम्यक् सम्यगिति च व्यवस्थाभेदतः सुराः । व्याप्त्यव्याप्तियुतास्त्वन्ये चिद्गुणेनैव नान्यथा ।।  
+चिद्गुणस्य स्वरूपत्वात् तद्-व्याप्तिश्चेति युज्यते । शक्तियोगात् सुराणां तु विविधा च व्यवस्थितिः ।। इति ।।26।।  
+।। इति उत्क्रान्त्यधिकरणम् ।।12।।  
+‘स नित्यो निरवयवः पुण्ययुक् पापयुक् च स इमं लोकममुं चावर्तते स विमुच्यते स एकधा न सप्तधा न शतधा' इति गौपवनश्रुतावेकस्याबहुत्वं   
+प्रतीयते । ‘स पञ्चधा स सप्तधा स दशधा भवति स शतधा च सहस्रधा स गच्छति स मुच्यते' इति पाराशर्यायणश्रुतौ बहुरूपत्वं प्रतीयते ।   
+अतो विरोधं परिहरति-
+
+<details><summary>Subba Rau (English)</summary>
+
+**Or (the pervasion of the soul in the body may be explained) from his quality of being radiant (with intelligence), as in the case of a light.**
+
+Or just as a flame pervades by the property of light, but as a flame it is limited to a particular spot, so also by means of the quality (property) of intelligence the soul has pervasion, and as soul it is limited in space. This is said in the Skandapurana. "The gods are said to be pervading or not pervading according to the settled principle of their special presence or general presence; but in the case of other souls, the pervasion happens to be only by means of the property of intelligence and not in any other way; and the property of intelligence being the very essence of the souls, it is fit to speak of them as pervading (the body). But in the case of the gods who are endowed with peculiar powers by the gracious Lord, the rule comprehends a great variety (of cases).
+
+"He (the soul) is eternal, is without parts, is joined to merit and demerit, he goes to and fro between this world and the other; he is released; he is but an undivided one; he does not become sevenfold, nor tenfold, nor hundredfold." Thus in the Gaupavana text, absence of manifoldness (parts) seems predicated of the one soul. "He is fivefold, he is sevenfold, he is tenfold, he is hundredfold, he becomes thousandfold, he goes (to other worlds), he is released." Thus in the Parasaryayana Sruti, 'manifoldness of form seems to be said of him.' The contradiction arising hence, the Sutrakara reconciles (thus):
+</details>
+
+<details><summary>त्रिविक्रमपण्डिताचार्यः (तत्त्वप्रदीपः)</summary>
+
+गुणाद्वाऽऽलोकवत् ॥
+
+यथाऽऽलोकस्य प्रकाशगुणेन व्याप्तिर्ज्योतीरुपेणाव्याप्तिरेवं चिद्गुणेन व्याप्तिर्जीवरुपेणाव्याप्तिरिति वा । स्कान्दे च -- असम्यक्सम्यगिति च ह्यवस्थाभेदतः सुराः । व्याप्त्यव्याप्तियुतास्त्वन्ये चिद्गुणेनैव नान्यथा ॥
+
+अवस्थितिवैशेष्यादित्यादि सूत्रम् । सम्यगवस्थानं चन्दनबिन्दोरेकत्रासम्यगवस्थानं सूक्ष्मैरंशैरशेषाङ्गेष्वस्ति । नैवं जीवस्य , निरंशत्वात् । अन्यथाऽनित्यत्वापातात् । अतो नाणुत्वे तस्य सर्वशरीरव्याप्तिः स्यादिति चेन्न । हृदि ह्येष आत्मेति श्रुतेः जीवस्यापि हृदि सम्यगवस्थानाभ्युपगमादन्यत्रासम्यगवस्थानाभ्युपगमात् । नच सांशत्वेऽनित्यत्वमिति वाच्यम् । भिन्नांशारब्धस्य हि पटादेः सांशत्वमनित्यत्वव्याप्तम् । नच सांशत्वमात्रादनित्यत्वम् । परमाणूनां च निरंशत्वे सर्वदिक्सम्बन्धासिद्धिः । मिथः संयोगे च संयुक्तप्रदेशात्प्रदेशान्तरासिद्धेः प्रथिमानुपपत्तिः। काल्पनिकाप्रदेशान्तराश्रयणे तत्संयोगजानां कार्यणां काल्पनिकत्वप्रसङ्गः । आत्माकाशयोश्च निरंशत्वे पराभिमतस्यौपाधिकभेदस्य बहुवस्तुसंयोगस्य चासम्भवः । संयुक्तप्रदेशातिरिक्तप्रदेशाभावादेव ॥ ॥ छ ॥
+
+गुणाद्वाऽऽलोकवत् ॥ विधान्तरेण देहव्याप्तिमाह । यथा ह्यालोकस्य दीपादेः प्रकाशगुणेनापवरकादिव्याप्तिः , ज्योतिरात्मना स्वरुपेण दीपिकादावेव स्थितिः, एवं ज्ञानगुणेन व्याप्तिः जीवरुपेणाव्याप्तिरिति । एवञ्च दूरदर्शनादिकमपि प्रकाशव्याप्त्या युज्यते । तथाच श्रुतिः--" तद्यथा हाणुनश्चक्षसः प्रकाशो व्यातत एवमेवास्य पुरुषस्य प्रकाशो व्याततोऽणुर्ह्येवैष पुरुषो भवती " ति । उक्तव्याप्त्योराश्रयभेदं विविनक्ति स्कान्दवचनेन स्कान्दे चेति । चशब्दादन्यत्र च विस्तृतमेतत् । स्वरुपस्यासम्यगवस्थानेन व्याप्तिमन्तस्सम्यगवस्थानेनाव्याप्तिमन्तो देवास्तेभ्योऽन्येऽवराश्चिद्गुणेनैव व्याप्तिमन्तो न देववत्सान्द्रव्याप्तिभाजः । चिद्गुणस्य स्वरुपत्वात्तद्व्याप्तिश्चेति युज्यते । शक्तियोगत्सुराणां तु विविधा च व्यवस्थितिरिति ॥
+
+॥ इत्युत्क्रान्त्यधिकरणम् ॥ १२ ॥
+
+स नित्यो निरवयवः पुण्ययुक्पापयुक्च स इमं लोकममुं चाऽवर्तते स विमुच्यते स एकधा न सप्तधा न दशधेति गौपवनश्रुतावेकस्याबहुत्वं प्रतीयते । स पञ्चधा सप्तधा दशधा भवति शतधा च सहस्त्रधा स गच्छति स मुच्यत इति पाराशर्यायणश्रुतौ बहुरुपत्वं प्रतीयते । अतो विरोधं परिहरति--
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : अणोरपि इस्य गुणात् चिद्गुणादेहव्याप्तिरालोकवत् । आलोकस्य दीपादेः स्वरूपेण दीपिकादावेकत्रावस्थानेपि प्रकाशगुणेनावरकादिव्याप्तिस्तथा इस्य-स्वरूपेण हृदि स्थितस्यापि चिद्गुणेन देहे व्याप्तिरिति । गुणादिवत्युक्त्या "चिद्गुणस्य स्वरूपत्वात्तद्व्याप्तिश्चे"ति स्मृतिः सूचिता । अणुजीवाभिन्नस्य चिद्गुणस्य कथं व्याप्तिरित्यत आलोकवदित्युक्तम् । १. क. तथा श्रवणादिति भावः २. क. तत्र परिज्ञानायोगः ३. क. ग. श्रुतेरित्यर्थः ४. क. ग. अपवरकादिव्याप्तिः उच्यते । विज्ञानमनसी विज्ञानमनस्तत्वे अंतरा विना क्रमेण प्रागुत्क्रमेणान्येषां तत्त्वानां लय इति शेषः । कुतः । तल्लिंगात् । तत्रोक्तेऽर्थे "मनसश्च विज्ञानं" "यच्छे-द्वाङ्मनसी प्राज्ञस्तच्छेद्विज्ञान" इति श्रुत्युक्तात्क्रमादुत्पन्नयोः क्रमाल्लयाल्लिंगादिति चेन्न । अविशेषात् । विज्ञानमनसोर्यथोत्पत्ति लय इति ताद्दिशेषप्रमाणाभावादित्यर्थः । व्युत्क्रमाच्चैवेत्यविशेषप्रमाणादित्यर्थः । विज्ञानमनसोः क्रमेणेति वाच्येऽतरेयेवंरूपोक्तिस्तद्द्वयादन्येषां व्युत्क्रमेण लय इत्यर्थानुमतिसूचनाय ॥ उक्तं लिंगमेव तत्र मानमित्यत आह ।
+</details>

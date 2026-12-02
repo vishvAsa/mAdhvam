@@ -13,6 +13,13 @@ title = "१८ छन्दाधिकरणम्"
 
 स्वेच्छया कुर्वन्ति न वा । बन्धप्रत्यवाययोरभावात् ।
 
+<details><summary>Subba Rau (English)</summary>
+
+**On account of the absence of either (cause), they perform holy acts at their choice.**
+
+At their choice they do or do not (perform holy acts), for they are neither bound to do, nor liable to any evil consequences by omitting to do.
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 उपासनं स्वेच्छया कुर्वन्त्येवेत्युक्तम् । कर्मापि कुर्वन्ति न वेत्यधुना निरूप्यते । कर्मापि कुर्वन्त्येव पूर्वोक्तन्यायेनेत्याकाङ्क्षायां कुर्वन्ति न वेत्याह ॥ छन्दत उभयाविरोधात् ॥ स्वेच्छया कुर्वन्ति न वा कुर्वन्ति । करणे बन्धाभावात् । अकरणे प्रत्यवायाभावात् ।
@@ -73,6 +80,13 @@ title = "१८ छन्दाधिकरणम्"
 
 प्रत्यवायस्य बन्धस्याप्यभावात्स्वेच्छया भवेत्’इति हि ब्रह्माण्डे ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**Only when it is optional or only when there is neither compulsion to do nor fear of violation, the attainment of heaven is an accomplishment; otherwise it would be contradictory to (inconsistent with) (the notion or state of release and blessedness).**
+
+Only when the compulsion to do and liability to punishment for omission are absent, the state of being released, i.e., heavenly existence would be an end worth seeking and accomplishing; otherwise it would be no release at all. And the Brahmandapurana has the following to the same effect: "Those that have crossed over all (misery) that is to be got over and have attained to the blessed existence by the grace of the Lord, sometimes perform acts; sometimes they do not at all; but their very essence consisting of eternal wisdom and knowledge, they always meditate on the Lord of Lords; for they are neither in bondage nor in fear of omission and they do everything only of their own accord."
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 गतेरित्यादिसूत्रम् ॥ करणेन चाकरणेन च स्थितौ सम्भवत्यां हि परमात्मगतिरूपस्य मोक्षस्यार्थवत्त्वम् । तत्सम्भवश्च बन्धप्रत्यवायाभावे । तर्हि किमित्युपासनं सदा कुर्वन्तीत्यत आह– ‘नित्यज्ञानस्वरूपत्वान्नित्यं ध्यायन्ति केशवम्’इति । नित्यभगवद्दृष्टिरूपत्वान्मुक्ता नित्यमुपासते । सभक्तिका भगवद्दृष्टिरूपास्तिर्भवति । पूर्वं चिरतरनिरन्तरोपास्त्या हि भगवन्तमैक्षन्त । पश्चादानन्द-रूपिणी सा स्वत एवानुवर्तते ।
@@ -114,3 +128,52 @@ title = "१८ छन्दाधिकरणम्"
 न मोक्षे विधिबन्धप्रत्यवायौ कुतः हि यस्माद्गतेर्मोक्षस्यार्थवत्वं पुरुषार्थत्वमुभयथा विधिबन्ध-प्रत्यवायाभावत्वेनैवास्ति तस्माद् अन्यथा तत्रापि विधिबन्धप्रत्यवायसत्वे मोक्षत्वविरोध इत्यर्थः ॥ मोक्षत्वविरोधादिति ॥ संसाररूपप्रतियोगितन्निवृत्तिरूपमोक्षयोर्वैलक्षण्यस्यावश्यकत्वादिति भावः ।
 
 [Load More](javaऽcriptःvoid(0))
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+हिर्हेतौ । उभयथा हि बन्धप्रत्यवाययोरभावादेव । गतेः मुक्तेः । पुरुषार्थत्वम् । अन्यथा मुक्तौ बन्धप्रत्यवाययोर्भावे । विरोधः मुक्ते; संसारसमत्वेनापुरुषार्थत्वरूपविरोधः स्यादित्यर्थः ।
+</details>
+
+## ॐ उपपन्नस्तल्लक्षणार्थोपलब्धेः लोकवत् ॐ
+
+## **सूत्रभाष्यम्**
+
+॥ ॐ उपपन्नस्तल्लक्षणार्थोपलब्धेः लोकवत् ॐ॥ ३१॥
+
+उपपन्नश्चैवम्भावः । प्राप्तत्वात् तल्लक्षणस्य फलस्य । यथा लोके विध्यर्थत्वेन विष्णुक्रमणादिकं कृत्वा समाप्तकर्मेच्छया करोति न करोति   
+च ।।31।।  
+।। इति छन्दाधिकरणम् ।।18।।
+
+<details><summary>Subba Rau (English)</summary>
+
+**And on account of their (the released) having obtained the fruit, of which it (action) is the cause (means), this state (i.e., performing acts at their pleasure) is but reasonable, as in the instances of the world.**
+
+This state, i.e., the optional performance or omission of acts by the released souls is also reasonable; for they have fully achieved the fruit to which duties can lead them; and this is also a matter of observation in the world, viz., that, after having performed such duties as Vishnu-Kramana forming part of a main act enjoined upon him and accomplished (the latter), the sacrificer may or may not at his will observe it (Vishnu-Kramana).
+</details>
+
+<details><summary>त्रिविक्रमपण्डिताचार्यः (तत्त्वप्रदीपः)</summary>
+
+उपपन्नस्तल्लक्षणार्थोपलब्धेर्लोकवत् ॥
+
+उपपन्नश्चैवम्भावः । प्राप्तत्वात्तल्लक्षणस्य फलस्य । यथा लोके विध्यर्थत्वेन विष्णुक्रमणादिकं कृत्वा समाप्तकर्मेच्छया करोति न करोति च ॥
+
+॥ इति च्छन्दाधिकरणम् ॥ १८ ॥
+
+उपासनं स्वेच्छया कुर्वन्त्येवेत्युक्तम् ॥ कर्मापि कुर्वन्ति नवेत्यधुना निरुप्यते । कर्मापि कुर्वन्त्येव पूर्वोक्तन्यायेनेत्याकांक्षयां कुर्वन्ति नवेत्याह । छन्दत उभयाविरोधात् ॥ स्वेच्छया कुर्वन्ति नवा कुर्वन्ति । करणे बन्धाभावात् । अकरणे प्रत्यवायाभावात् ॥ ॥ छ ॥
+
+गतेरित्यादिसूत्रम् ॥ करणेन चाकरणेन च स्थितौ सम्भवत्यां हि परमात्मगतिरुपस्य मौक्षस्यार्थवत्त्वम् । तत्सम्भवश्च बन्धप्रत्यवायाभावे । तर्हि किमित्युपासनं सदा कुर्वन्तीत्यत आह-- "नित्यज्ञानस्वरुपत्वान्नित्यं ध्यायन्ति केशवमि "ति । नित्यभागवद्दृष्टिरुपत्वान्मुक्ता नित्यमुपासते । सभक्तिका भगवद्दृष्टिरुपास्तिर्भवति । पूर्वं चिरतरनिरन्तरोपास्त्या हि भगवन्तमैक्षन्त । पश्चादानन्दरुपिणी सा स्वत एवानुवर्तते ॥ ॥ छ ॥
+
+इति च्छन्दाधिकरणम्
+</details>
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+यथा लोके यागाङ्गविष्णुक्रमणस्य क्रियानुष्ठाननियमः न यागसम्पूत्यर्नन्तरमपि अस्ति । किन्तु कदाचिदेव । तथा मुक्तानां कदाचित्कर्म कुर्वन्ति न वेत्येवं तावदुपपन्नः युक्तः । कुत एतत् । तल्लक्षणार्थोपलब्धेः तल्लक्षणस्य परम्परया कर्मसाध्यस्याथर्स्य मोक्षस्य । उपलब्धेः प्राप्तत्वादित्यर्थः ।
+
+॥ १९ ॥ अनियमाधिकरणम् ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : एवं भाव इति शेषः । कर्म कुर्वंति न कुर्वंतीत्येवंभाव उपपन्नो युक्तः । कुतः । तल्लक्षणस्य तन्निमित्तकस्य कर्मसाध्यस्यार्थस्य मोक्षाख्यफलस्य उपलब्धेः प्राप्तेः । लोकवत् यथालोके यागविधिपूर्तिफलसाधनविष्णुक्रमणादिनियमो न पूर्ण्यनंतरमपि तथेत्यर्थः । तदर्थेत्येव पूर्तिवेमुक्तिर्मुक्तौ कर्मणः परंपरया हेतुत्वमिति द्योतनाय । तद्धेतुकेत्यनुक्त्वा लक्षणेत्युक्तिरपि फलस्य स्वप्राप्त्यनंतरं पुनः साधनाऽनुष्ठाननियमनिवारकत्वं लक्षणमिति सूचयितुम् । प्राप्तफलत्वेऽपि नियमेनोपासनाकरणं तु मुक्तानां नित्यज्ञानस्वरूपसंस्कारपाटवाख्यविशेषहेतुसत्त्वादत्र तद्भावादिति भावः । विष्णुक्रमणं नाम विष्णुमुद्दिश्यक्रियमाणं कर्मेत्याहुः ।  क. कुर्वंतीत्येवं तावदुपपन्नो तंत्र : अत्र ब्रह्मदर्शिनां मोक्षनैयत्यं साध्यते । गतेरित्यास्ति । सर्वेषां ब्रह्मदर्शिनां
+</details>

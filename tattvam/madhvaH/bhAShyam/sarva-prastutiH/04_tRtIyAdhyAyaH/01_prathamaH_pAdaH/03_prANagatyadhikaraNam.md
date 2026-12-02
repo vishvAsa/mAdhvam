@@ -11,6 +11,13 @@ title = "०३ प्राणगत्यधिकरणम्"
 
 ‘यत्र वाव भूतानि तत्र करणानि नित्यानि ह वा एतानि भूतानि करणानि च । नैतानि कदाचिद्वियुज्यन्ते न च विलीयन्त’ इति भाल्लवेयश्रुतेः प्राणगतेर्भूतान्यपि सह गच्छन्तीति’ सिद्धम् ।
 
+<details><summary>Subba Rau (English)</summary>
+
+**And on account of the going of the Pranas (organs of sense), (with the departing soul).**
+
+From the Bhallaveya Sruti, "Indeed where the elements are, there the organs are; truly indestructible are these elements and organs; they are never separated, never dissolved"; it is settled that when the organs go with the soul, the elements too go (with the departing soul).
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 ‘प्राणा अनूत्क्रामन्ति’ इत्यादिश्रुतेर्लोकतश्च प्राणगतिः प्रसिद्धा ।
@@ -62,3 +69,9 @@ title = "०३ प्राणगत्यधिकरणम्"
 ननु पूर्वनयेऽपां सहगमने तासां त्र्यात्मकत्वेन भूतानामपि सहगमनसिद्धिरित्युक्तत्वात् कथमनुक्तिरित्यत आह ॥ आर्थिककल्पनाया इति ॥ ॐ प्राणगतेश्च ॐ ॥ प्राणानामिन्द्रियाणां जीवेन सहगतिश्रुतेस्तदविनाभूतभूतानामपि तेन सह गतिसिद्धिरित्यर्थः । भृत्य इत्यनन्तरं राज्ञा सह गच्छतीति शेषः ।
 
 ॥ इति प्राणगत्यधिकरणम् ॥ ३ ॥
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+भूतव्याप्तप्राणशब्दितेन्द्रियाणां जीवेन सह गमनश्रवणाच्च । जीवो भूतसम्परिष्वक्त एव गच्छतीत्यर्थः ।
+</details>
+

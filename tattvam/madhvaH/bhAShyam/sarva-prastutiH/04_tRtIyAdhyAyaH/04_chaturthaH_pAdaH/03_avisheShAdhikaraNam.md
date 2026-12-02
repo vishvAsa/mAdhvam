@@ -17,6 +17,15 @@ title = "०३ अविशेषाधिकरणम्"
 
 ॥ इति अधिकारविशेषाधिकरणम् (अविशेषाधिकरणम्) ॥ ३ ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**(The eligibility for knowledge) is not without difference (gradation) (even among the eligible gods, etc.,) who are all equally fit to acquire knowledge).**
+
+The gods and others are not (all) of equal eligibility. The Kaundinya Sruti says: “Now the means for the purposes sought by the souls;—Wealth, Duty and Knowledge one above another; the eligible for them are men, Rishis, the gods in the ascending order of superiority.”
+
+From the text: “Then he becomes the contemplator; (then he attains the direct perception of Brahman); having thus obtained the knowledge by contemplation and by direct perception, he becomes Brāhmana (Givanmukta), Such a Brâhmana may act as he likes; even then he is only such, (i.e., one worthy of attaining the fruit of knowledge, viz., release) " (Bri. V. 5. 1); it seems that he who has known Brahman is permitted to do whatever he chooses, right or wrong. To remove this inconsistency, the Sutrakara says :
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 अधिकारितारतम्यस्पष्टीकारि सूत्रमवतारयति– नाविशेषात् ॥ न सामान्येनाधिकारो देवाना-मृषिगन्धर्वाणां मनुष्याणां च, न च देवानामपि सामान्येनाधिकारः, नाप्यृष्यादीनां नापि मनुष्याणाम् । अर्थो धर्मो ज्ञानमित्युत्तरोत्तरत पुमर्थानां कामस्वर्गापवर्गाणां साधनानि । साधनं चोत्तरोत्तरमविकमित्यर्थः । तेषु त्रिष्वप्यधिकारिणो मनुष्यऋष्यादिदेवा उत्तरोत्तरं प्रत्येकं प्रत्येकं चेत्यर्थः ।
@@ -58,3 +67,9 @@ title = "०३ अविशेषाधिकरणम्"
 उच्चेति ॥ उत्तमम् । अवचेति ॥ नीचेत्यर्थः ॥ ॐ नाविशेषात् ॐ ॥ अविशेषा-द्विशेषतारतम्यं विना ज्ञानाधिकारिता न कुतो ऽविशेषान् मानस्याप्यविशेषप्रसङ्गादित्यर्थः ।
 
 ॥ इति अविशेषाधिकरणम् ॥ ३ ॥
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+देवादीनां ज्ञानाधिकारिता । अविशेषात् साम्यात् । न । किन्तु तारतम्यादिनेत्यर्थः ।
+</details>
+

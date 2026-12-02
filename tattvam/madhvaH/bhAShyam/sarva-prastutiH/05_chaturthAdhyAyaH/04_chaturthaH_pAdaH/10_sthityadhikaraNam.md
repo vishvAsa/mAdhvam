@@ -25,6 +25,13 @@ title = "१० स्थित्यधिकरणम्"
 
 न तु साधनभूता सा सिद्धिरेवात्र सा यत’ इति ॥ २१ ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**(Scripture) declares the permanency uniform experience through eternity (of the blessedness) of the released, thus do the Perception of the wise and Inference show.**
+
+Scripture says that the released is meditating on the Lord thus: "He remains singing this psalm," (Tait. III. 10), and there is neither increase nor diminution of bliss, etc., enjoyed by the released; on the other hand their state of blessedness is the same unchanging one through eternity. This is said in the Jâbâla Sruti: "And this released soul who has attained to Brahman in this world of heaven has no birth, no death, no decrease, no increase, but he is always in the same unshaken state of blessedness, always seeing Brahman as the highest, and contemplating Him as his Lord ; and of him who thus sees and contemplates Brahman for ever, their is neither increase nor decrease ; " also in the Mokshadharma : " That is heaven having attained to which the soul has no death, no birth, does not decrease or increase." Moreover there is the authority of Direct Perception of the wise and of Inference by others as to the absence of causes that could change the released. Accordingly the Brahma-Vaivarta says : " The released never undergo either increase or decrease ; for that is known to be true from the perception of the wise and the inference drawn from the absence of the causes of change ; and the contemplation of the Supreme in that world is but eternal bliss ; it is not the means to an end ; for there it does not proceed from fear of evil ; therefore it is but the end."
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 अथैवं परमगतिं गतानां परमेश्वरप्रसादोत्कर्षभाजनभूतानां सत्यसङ्कल्पानामुत्तरोत्तरमानन्दादि-गुणवृद्धिः स्यात् । न हि कश्चित्स्वानन्दं वर्धयितुं नेच्छतीत्यत आह– स्थितिमाह दर्शयतश्चैवं प्रत्यक्षानुमाने ॥ ‘एतमानन्दमयमात्मानमुपसङ्क्रम्य, इमाल्लोकान्कामान्नी कामरूप्यनुसञ्चरन् । एतत्सामगायन्नास्त’ इत्युच्यते । तत्र कामरूपत्वादिभावेऽपि नानन्दादीनां वृद्धिर्ह्रासो वा । न हि कस्यचित्स्वानन्दह्रासेच्छा । नापि वृद्धीच्छा, तत्रावृद्धिश्रुतेः सत्यकामत्वश्रुतेश्च । इच्छायां चावृद्धौ परमगतित्वस्य प्रसादोत्कर्षपात्रत्वस्य च मानसिद्धस्यायुक्तत्वापत्तेः । स्वरूपेण जन्मादिरहितस्यापि शरीरेण जन्माद्यस्ति संसारे, तदपि न मुक्तावित्याह– ‘न जायत’ इत्यादिना । न चानन्दादि-वृद्धिह्रासावित्याह– ‘न हीयते न वर्धत’ इति । आपत्तिरविद्यमानस्यागमः । विपत्तिर्विद्यमानस्य विगमः । विद्वत्प्रत्यक्षं नाम प्रमाणं प्रमाणसिद्धमित्याह– ब्रह्मवैवर्ते चेति । वृद्धौ कारणाभावोऽ-सिद्धः । मुक्तानां पुनरुपासनादित्यत आह– ‘हरेरुपासना चात्र सदैव सुखरूपिणि’ इत्यादि ॥
@@ -80,3 +87,65 @@ title = "१० स्थित्यधिकरणम्"
 
 
 [Load More](javaऽcriptःvoid(0))
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+मुक्तस्य एकप्रकारेणैव अवस्थितिः न तु वृद्धिह्रासौ स्तः । कुत; यतः स एषः इत्यादि (जाबाल) श्रुतिः स्थितिमेकप्रकारेणैव अवस्थानमाह । न केवलमेतावत्किन्तु प्रत्यक्षानुमाने च ज्ञानिप्रत्यक्षकारणाभावलिङ्गे चैवं श्रुत्युक्तार्थम् । दर्शयतः ज्ञापयतः । अत इत्यर्थः ।
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्रः "ता यो वेद स वेद ब्रह्म सर्वेऽस्मै देवा बलिमावहंती"ति प्रत्यक्षं स्पष्टं मुक्तस्य सर्वेदेवपूज्यत्वोपदेशान्मुक्तानां जगदैश्वर्यमस्तीति चेत्न । कुतः । आधिकारिकमंडलस्थोक्तेः अधिकारे नियुक्ता आधिकारिका । ऽतत्र नियुक्तऽ इति ठक् । स्वयोग्यपदवीं प्रामा देवास्तेषां मंडले नियामकतया स्थितस्य मुक्तविरिंचस्यैव तत्रोक्तेः । नाशेषमुक्तानां जगद्विषयैश्वर्यमित्यर्थः । देवमंडलेति वाच्ये एवमुक्तिर्मुक्तदेवानामपि मुक्तस्वावरनियमनाधिकारे नियुक्तत्वमस्तीति सूचायितुम् । तत्र तत्र स्थित्वा भोगान् भुङ्क्त इति मंडलस्थेत्युक्मिति तत्त्वप्रदीपोक्तिः ॥ मुक्तब्रह्मादीनाममुक्तजगव्यापारोपि कुतो नेरयत आह । तंत्रः चो नेत्यनुकृर्थः । विकारं संसारमावर्तयतीति विकारावर्ति तद्विषयं व्यापरणं मुक्तानां नास्ति । कुतः । "इमं मानवमावर्तं नावर्तंते" इति श्रुतिस्तथा दर्शयति हि यतोऽत इत्यर्थः । मानवा यत्रा५र्वतंते स मानवावर्तः संसारः तं नावर्तंते नावर्त यंतीति श्रुत्यर्थः । तंत्रः अत्र मुक्तानां भोगादिना वृद्धिह्रासौ नेष्यते । "ब्रह्मणि संपन्नो न जायते न म्रियते न हीयत न वर्धत" इति श्रुतिः स्थितिं मुक्तानामेकप्रकारेणावस्थानं आह । महतां प्रत्यक्षं । मुक्तो न वृध्वादिमाम् तद्रेतुरून्यत्वादित्यनुमानं च एवं एकप्रकारेगवस्थितिं दर्शयतः । महतां प्रत्यक्षमस्तीत्येत "न ह्रासो न च वृद्धिर्वे" इत्यादिस्मृत्याऽवसेयम् ॥ मुक्तानां भोगविशेषसत्वात्कथमेवमित्यत आह ।
+</details>
+
+## ॐ भोगमात्रसाम्यलिङ्गाच्च ॐ
+
+## **सूत्रभाष्यम्**
+
+॥ ॐ भोगमात्रसाम्यलिङ्गाच्च ॐ॥ २२॥
+
+न च भोगविशेषादिविरोधः ।  
+‘एततमानन्दमयमात्मानमनुविश्य न जायते न म्रियते न ह्रसते न वर्धते यथाकामं चरति यथाकामं चरति यथाकामं पिबति यथाकामं रमते   
+यथाकाममुपरमते' इति भोगमात्रसाम्यलिङ्गात् ।  
+अवृद्धिह्रासरूपत्वं मुक्तानां प्रायिकं भवेत् । कादाचित्कविशेषस्तु नैव तेषां निषिध्यते ।। इति कौर्मे ।  
+प्रवाहतस्तु वृद्धिर्वा ह्रासो वा नैव कुत्रचित् । नाप्रियं किञ्चिदपि तु मुक्तानां विद्यते क्वचित् ।।  
+कुत एव तु दुःखं स्यात् सुखमेव सदोदितम् । भोगानां तु विशेषे तु वैचित्र्यं लभ्यते क्वचित् ।। इति नारायणतन्त्रै ।।22।।
+
+<details><summary>Subba Rau (English)</summary>
+
+**And on account of (the Sruti containing) the indicatory circumstance, viz., the uniformity of experience in all the blessings enjoyed, (there exists no cause of increase or decrease of the blessedness of the released).**
+
+Further there is nothing against the unchangeableness of the heavenly state from the variety of enjoyments ; for amidst all the variety of enjoyments, the equality, i.e., the unchangeableness of the released is distinctly pointed out by the Sruti thus : " Having entered into this blissful Lord, he has no birth again, no death, no decrease, no increase, eats what he likes, drinks what he chooses, sports as it pleases him or ceases to do anything at his will." (Tait. V. II. 8). The Kurma Purana says : " That the released have no increase or decrease is the rule ; any occasional peculiarity, however, is not denied of them." The Narayana Tantra has the following : "The change of increase and decrease like the ebb and flow of a current does not in any respect occur in the state of the released ; nor is there anything undesirable in it at any time ; and there is absolutely no touch of misery ; for bliss only shines upon them for ever. However there may be peculiarity in the different particulars of blessings enjoyed; (while the consciousness of being blessed is *one* throughout).”
+</details>
+
+<details><summary>त्रिविक्रमपण्डिताचार्यः (तत्त्वप्रदीपः)</summary>
+
+भोगमात्रसाम्यलिङ्गाच्च ॥
+
+नच भोगविशेषादिविरोधः । एतमानन्दमयमात्मानमनुविश्य न जायते न म्रियते न ह्रसते न वर्धते यथाकामं चरति यथाकामं पिबति यथाकामं रमते यथाकाममुपरमत इति भोगमात्रसाम्यलिङ्गात् ॥
+
+अवृद्धिह्रासरुपत्वं मुक्तानां प्रायिकं भवेत् ।
+कादाचित्कविशेषस्तु नैव तेषां निषिध्यत इति च कौर्मे ॥
+
+प्रवाहतस्तु वृद्धिर्वा ह्रासो वा नैव कुत्रचित् ।
+नाप्रियं किञ्चिदपि तु मुक्तानां विद्यते क्वचित् ॥
+
+अथैवं परमगतिं गतानां परमेश्वरप्रसादोत्कर्षभाजनभूतानां सत्यसङकल्पानामुत्तरोत्तरमानन्दादिगुणवृद्धिः स्यात् । नहि कश्चित्स्वानन्दं वर्धयितुं नेच्छतीत्यत आह--स्थितिमाह दर्शयतश्चैवं प्रत्यक्षानुमाने ॥ "एतमानन्दमयमात्मानमुपसंक्रम्येमांल्लोकान्कामान्नी कामरुप्यनुसञ्चरन् । एतत्साम गायन्नास्त "इत्युच्यते । तत्र कामरुपत्वादिभावेऽपि नाऽनन्दादीनां वृद्धिर्ह्रासो वा । नहि कस्यचित्स्वानन्दह्रासेच्छा । नापि वृद्धीच्छा , तत्रावृद्धिश्रुतेः सत्यकामत्वश्रुतेश्च । इच्छायां चावृद्धौ परमगतित्वस्य प्रसादोत्कर्षपात्रत्वस्य च मानसिद्धिस्यायुक्तत्वापत्तेः । स्वरुपेण जन्मादिरहितस्यापि शरीरेण जन्माद्यस्ति संसारे , तदपि न मुक्तावित्याह--"न जायत "इत्यादिना । नचानन्दादिवृद्धिह्रासावित्याह--"न हीयते न वर्धत " इति । आपत्तिरविद्यमानस्याऽगमः । विपत्तिर्विद्यमानस्य विगमः । विद्वत्प्रत्यक्षं नाम प्रमाणं प्रमाणसिद्धमित्याह--ब्रह्मवैवर्ते चेति । वृद्धौ कारणाभावोऽसिद्धः । मुक्तानां पुनरुपासनादित्यत आह--"हरेरुपासना चात्र सदैव सुखरुपिणी "त्यादि ॥
+
+॥ छ ॥
+
+कुत एव तु दुःखं स्यात्सुखमेव सदोदितम् ।
+भोगानां तु विशेषे तु वैचित्र्यं लभ्यते क्वचिदिति च नारायणतन्त्रे ॥
+
+॥ इत्येकरुपस्थित्यधिकरणम् ॥ ८ ॥
+</details>
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+अन्यत्राविशेषं विना भोगमात्रस्य विशेषे सत्यपि मुक्तस्य साम्यशब्दितैकप्रकारोक्तिरूपलिङ्गात् न भोगविशेषः तद्बअद्धयादौ कारणमिति न मुक्तो वृद्धयादिमानित्यर्थः ।
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्रः भोगमात्रस्य साम्ये मुक्तस्यानंदवृध्वाध्वाकारणत्वे लिंगाच्च लिंगस्य सत्वाच्चेत्यर्थः । "एतमानंदमयमात्मानमनुविश्य न जायते न म्रियते न ह्रसते न वर्धते यथाकामं चरति यथाकामं पिबति यथाकामं रमते यथाकाममुपरमत" इति श्रुतौ मुक्तस्य वृध्वाद्यभावोक्तिपूर्वं भोगभावाभावोक्तेर्भोगविशेषो नाऽऽनंदवृध्वादिहेतुरित्यर्थे लिंगसत्वादिति भावः । "यथाकामं रमते यथाकाममुपरमत" इति विशेषसूचनाय "मात्र" पदोक्तिरिति तत्त्वप्रदीपोक्तिः । भोगसामान्य एत्र साम्यं न तु तद्विशेष इत्यर्थ इति न्यायामृतोक्तिः । तंत्र : अत्र मुक्तस्य भोगान्भुंजानस्यापुनरावृत्तिरुच्यते । मुक्तानामनावृत्तिः न तु सर्वकालस्यापि समाप्त्या स्वर्गिणेव पुनरावृत्तिः । कुतः । "न च पुनरावर्तते" इति शब्दात् श्रुतेरित्यर्थः । ज्ञायत इति शेषः । समस्तशास्त्रार्थावधारणार्थी सूत्रस्यैवात्र द्विरुक्तिः ।
+</details>

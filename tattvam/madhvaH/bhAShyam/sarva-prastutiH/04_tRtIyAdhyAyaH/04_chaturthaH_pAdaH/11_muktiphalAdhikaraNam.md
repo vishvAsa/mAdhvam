@@ -21,6 +21,13 @@ title = "११ मुक्तिफलाधिकरणम्"
 
 तृतीयाध्यायस्य चतुर्थः पादः ॥ ३ ॥ ४ ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**Similarly, the fruit of heavenly bliss (release) does not necessarily follow the life in which the sight (of Brahman) is obtained; (only) that being affirmed of him that has taken his stand on it (Brahman) (only) that being affirmed of him that has taken his stand on it (Brahman).**
+
+Similarly, i.e., only in the absence of Prarabdhakarma, immediately on casting off the body in which wisdom is obtained, heavenly existence is attained; but if there be (Prarabdhakarma), there are other lives to be lived. Hence release does not necessarily follow (the dawn of wisdom); for the following Sruti only emphasises the obtaining of release by him who has seen Brahman; (but it does not state that release follows the very bodily existence in which wisdom is obtained). The Sruti is: "If he has merit, surely he goes to Svarga; if he has demerit, surely he goes to hell; and having seen Brahman he does attain to immortality, having seen Brahman he does attain to immortality." The following is said in the Narayanadhyatma: "He who knows Brahman does obtain heaven, and there is no question about it; and he attains to heaven after the fall of the same body, if Prarabdhakarma is exhausted; if not, having gone through several births, he will at the end doubtless attain to heaven."
+</details>
+
 ### ***तत्त्वप्र्रदीपिका***
 
 एवं मुक्तिफलानियमस्तदवस्थावधृतेस्तदवस्थावधृतेः । यथोपासकस्याऽरब्धप्रतिबन्धकाभाव इहैव दर्शनं जायते, तद्भावे यावद्भिर्जन्मभिस्तत्क्षयस्तावद्भिरेवेति नियमः । सर्वथेह जन्मन्येवेति न नियमः । एवं दर्शनवतो मुक्तिरस्त्येवेति नियमः । तच्छरीरपातानन्तरमेवेत्यनियमः । प्रारब्धकर्माभाव इहैव तद्भावे तत्क्षय एवेति कुतः । ‘एत्येव ब्रह्मसंस्थोऽमृतमेत्येव ब्रह्मसंस्थेऽमृतम्’ इति सम्यग्दर्शिनः सर्वथा मुक्त्यवधारणात् सर्वपुरुषार्थप्राप्तिर्दर्शनात्’ इत्युक्तेऽपि इतरेषामानुषङ्गिकत्वं साक्षात्फलत्वं मुक्तेरेवेति फलशब्द इति ॥
@@ -100,3 +107,17 @@ title = "११ मुक्तिफलाधिकरणम्"
 ॥ इति मुक्तिफलाधिकरणम् ॥ ११ ॥
 
 ॥ इति चतुर्थः पादः समाप्तः ॥
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+एवं यथा ज्ञानेऽनियमः तथा मुक्तिफलानियमः । मोक्षाख्यफलेऽपि ज्ञानिनः तच्छरीरपातानन्तरमेव मोक्ष इति नियमो नास्ति । किन्तु असति प्रारब्धे तद्देहपातानन्तरमेव । सति तु तद्देहान्तरावसाने मोक्षो भवति । ननु कुत एवं कल्प्यत इत्यत उक्तम् । तदिति । तस्यां ब्रह्मसंस्थो इति श्रतौ तस्मिन् ब्रह्मणि अवस्थितस्य । तज्ज्ञानिन इति यावत् । अवधृतेः अमृतत्वमेत्येवेति मोक्षफलावधारणादित्यर्थः । अतः प्रतिबन्धकल्पनेति भावः । उक्तस्य सर्वस्यैतदध्यायार्थस्य प्रसिद्धत्वसूचनार्था द्विरुक्तिः ।
+
+इति श्रीजगन्नाथयतिकृतायां सूत्रदीपिकायां तृतीयाध्यायस्य चतुर्थः पादः ॥
+
+॥ १ ॥ वाङ्मनसाधिकरणम् ॥ ॥
+
+ॐ वाङ्मनसि दर्शनाच्चशब्दाच्च ॐ ॥
+
+वाक् वागभिमानिन्युमापदगृहीता वारुणी सौपर्णी च । मनसि मनोऽभिमानिरुद्रशब्दितशेषे गरुडे च विलीयते । कुतः वाचो मनोऽधीनत्वादिति शेषः । तत्कथम् । दर्शनात् तस्य प्रत्यक्षसिद्धत्वात् । किञ्च शब्दाच्च तथा श्रुतेश्चेत्यर्थः ।
+</details>
+

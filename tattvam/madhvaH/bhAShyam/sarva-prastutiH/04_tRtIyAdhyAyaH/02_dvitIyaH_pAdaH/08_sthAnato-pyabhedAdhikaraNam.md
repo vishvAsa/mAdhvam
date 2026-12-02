@@ -21,6 +21,13 @@ title = "०८ स्थानतोऽप्यभेदाधिकरणम�
 
 ‘प्रतिदृशमिव नैकधाऽर्कमेकं समधिगतोऽस्मि विधूतभेदमोहः’ इति च भागवते ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**Even from the difference of place, no essential difference between the manifestations of the Lord should not be supposed (to arise); for (Sruti declares of Him the identical character) everywhere (i.e., in all places and in all manifestations).**
+
+Even from difference of places or positions, no manifestation of the Lord becomes different from Him. The Sruti says, "The wise say that this Lord only is Brahman (of perfect excellences) present in all bodies (celestial, human, etc.), in all places (the eye, etc.) (At. III. 2.3)." It is said in the Matsya Purâna, "The Lord Vishnu is of identical essence (in all His various forms) in all places and positions (in respect of qualities, powers etc.), for He is the Supreme Lord of all powers, and so though He is of one (immutable) essence and form, He is observed to be of many forms like the Sun." So also the Bhagavata says; "As the wise know Him to be One only like the Sun, present in many forms with reference to every eye, so I, having shaken off the wrong notion of difference (between the manifestations of the Lord), understand this Krishna to be the unborn (eternal) Lord, seated in various forms, each almighty, in the heart of every one of the embodied beings created by Himself."
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 स्वप्नादिस्थानानां भेदात्तदपेक्षया परस्यापि तत्र तत्र स्थितस्य रूपभेद सम्भवादनुग्राह्यानु-ग्राहकभावस्तद्रूपेष्वपि स्यात् । अतो न पर्याप्तमहिमत्वमित्यत आह ॥ ॐ न स्थानतोऽपि परस्योभयलिङ्गं सर्वत्र हि ॐ ॥ स्थानापेक्षयाऽपि परमात्मनो न भिन्नं रूपम् । न हि स्थानभेद-स्तस्योभयत्वस्य कारणं लिङ्गं वा भवति । स्थानभेदेऽपि तद्गतवस्त्वेकत्वोपपत्तेः । स्वप्नाद्यवस्था-भेदेऽपि तद्वतो भोक्तुरेकत्ववत् । प्रतिदृशमनेकधा स्थितमर्कं यथैकं समधिगच्छति विद्वान्, तथा हरिमपि तत्र तत्र स्थितमेकं समधिगतोऽस्मि । विष्णौ भेदोऽस्तीति व्यामोहो भेदमोहः ।
@@ -105,6 +112,16 @@ title = "०८ स्थानतोऽप्यभेदाधिकरणम�
 
 ॐ न भेदादिति चेन्न प्रत्येकमतद्वचनात् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+परस्य परमात्मनः । स्थानतोऽपि अक्ष्यादिस्थानभेदादपि । उभयलिङ्गं भिन्नरूपम् । नास्ति । किन्तु सर्वत्र सर्वस्थानेषु स्थितं रूपमेकमेव । कुतः हि यस्मात् । "सर्वेषु’ इति (ऐ.आ.३-२-३) श्रुतिरत्रास्ति । अत इत्यर्थः ।
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : अत्र ईशस्य सर्वत्र निर्दोषाशेषगुणत्वमभिन्नत्वं च साध्यते । स्थानत१ इति तद्भेदो लक्ष्यते । आद्यादित्वात्समभ्यर्थे तसिः । उभशब्द२र्याय उभयशब्दः । उभशब्दश्च३ संख्या तदन्यार्थयोर्वाचकः । "उभादुदात्त" इति सूत्रे द्वयर्थत्वस्य वृत्त्यादौ दर्शितत्वात् । एवं "चोभय हेतुक" इत्यत्र संख्यापरत्वेऽपीह भिन्नपरत्वं न विरुध्यते । सुरनरतिर्यगावृक्षादि स्थानभेदेऽपि परस्य४ शास्त्रोभयलिंगं भिन्नरूपं नास्ति । "लिंगं स्वरूप भुद्दिष्टं लिंगं ज्ञापकमेव चे" त्यादेः । उपलक्षणमेतत् । दोषित्वादि च नेति ध्येयम् । कुतः । सर्वत्र हि । हि यस्मात्सर्वस्थानेषु निर्दोषाशेषगुणो निर्भेदश्च परः "सर्वेषु भूतेषु एतमेव ब्रह्येत्याचक्षत" इत्यादौ श्रूयत इत्यर्थः । उभयत्रमिति वाच्ये लिंगमित्युक्तिः पाण्यादेकैक५देशेनानेकत्र स्थितिः किं तु समग्रेषु विग्रहेष्वनेकत्र सत्स्वपि तेषां भिन्नत्वमात्रं नेति द्योतयितुम् । "अर्मकौकस्त्वादि" त्यत्र व्योमवत्सर्वगतस्याप्येकैकत्र स्थितांशस्यापि पूर्णत्वमुक्तम् । अत्र त्वेकैकत्र स्थितस्य समग्रावयवत्वमुच्यत इति भेदः । रूपमिति वाच्ये लिंगमित्युक्तिः स्थानभेदो न परस्योभयत्वे लिंगमप्रयोजकत्वादिति तत्त्वप्रदीपोक्तदिशार्थांतरसूचनाय ॥ उक्तमाक्षिप्याऽऽह । तंत्र : परस्येत्यस्ति । भेदेत्युपलक्षणम् । "कार्यकारण बद्धावि" ति श्रुतौ "जाग्र-
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ न भेदादिति चेन्न प्रत्येकमतद्वचनात् ॐ ॥ १२ ॥
@@ -124,6 +141,13 @@ title = "०८ स्थानतोऽप्यभेदाधिकरणम�
 तदेतद्ब्रह्मापूर्वमनपरमनन्तरमबाह्यमयमात्मा ब्रह्म सर्वानुभूरित्यनुशासनम्’
 
 (बृ.उ.४-५-१९) इति प्रत्येकमभेदवचनात् ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**If it be said that the identity cannot be admitted on account of statements declaring difference, (we reply), the objection is not valid, on account of the distinct statement in each context of the absence of difference.**
+
+It may be said that the identity of Visva, Taijasa, etc., the manifestations of the Lord, cannot be maintained on account of the Sruti declaring difference between them and implying the relation of being the support and the supported, between the Lord and those manifestations, "Those two, Visva and Taijasa, are confined to the cause and effect, but Pragna is confined to the cause only. But both these (relations) cease to be in the fourth" (Man. II. 16). But this view is wrong; for in Srutis, the Lord declared to be present in various places as Prithivi, etc., is at each step shown to be identical with His own supreme essence in, "He is thy Lord, the immortal guide within thee, etc." (Bri. V. 7. 3). Similarly the non-difference mutually between the manifestations of the Lord, is declared in, "He who is the perfect light, the absolutely immortal, etc., is the same Lord spoken of as the inner guide; and this is the thing eternally blessed and all this world is itself (dependent upon) Brahman" (Bri. IV. 5. 1). Again the non-difference of the various manifestations from the one all-pervading essence of the Lord is declared in, "The ten named Hari are He indeed; the hundred named Narayana, Hari, etc., the thousand named Visva, etc.; the many named Para, etc., the innumerable named Ajita, Hari, etc., are indeed He only; and all this multitude of forms are but Brahman the perfect which has nothing before it, nothing after it, nothing second to it, nothing without it ; but which encompasses everything else ; and this Brahman is the Lord of all powers and perfect wisdom (who directly perceives every thing.) This is the meaning of the Rik.” (Bri. IV. 5. 19).
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -166,3 +190,77 @@ title = "०८ स्थानतोऽप्यभेदाधिकरणम�
     
 
 [Load More](javaऽcriptःvoid(0))
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+भेदात् कार्यकारणबद्धाविति (मां.२-१६) स्वप्नजाग्रदनुभवजनकत्वरूपभेदकत्वधर्मश्रवणात् विश्वादिरूपाणां नाभेद इति चेन्न । कुतः प्रत्येकं परस्परम् । तेषां रूपाणाम् । अतद्वचनात् "एष त आत्मा’ इत्यभेद श्रुतेरित्यर्थः ।
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+द्वौ विश्वः स्वप्रबद्धस्तैजसोऽज्ञानबद्धः प्राज्ञ इत्यादि भेददोषित्वादिवचनान्नाभेदः परस्येति चेन्न । प्रत्येकमतद्वचनात् । तत् भेदः अतत् अभेदः । "एष त आत्मांतर्यामृतः" इत्यत्र पृथिव्यंतर्यामीत्येव तंवांतर्यामीति "अयमेव सः" "योऽयमात्मा" त्यादावीशरूपाणां प्रत्येकं परस्पर मूलरूपेण चाभेदवचनादित्यर्थः । "बद्धो बंधादि-साक्षित्वादि" त्यादौ निर्दोषतावचनादित्युपलक्ष्यते । अतद्वचनादित्येव पूर्वी प्रत्येकमित्युपलक्ष्यते । तेन भेदोक्तितः अभेदोक्तेः प्राबल्यमिति भावः ॥ अभेदोक्तेः कतिपयरूपपरत्वसंभवात्र ततो भेदश्रुतेर्बाध इत्यत आह । तंत्र : एकेऽपि शाखिन एवमभेदं "अमात्रोऽनंतमात्रश्च" इति परस्य पठंतीत्यर्थः । च शब्दोऽनंतरूपत्वं चेति समुच्चिनोति । "अमात्रो" भिन्नांशरहित इत्यर्थात् । भेदव्यपदेशः स्थानभेदादैश्वर्याच्च युक्त इति भावः ।
+</details>
+
+## ॐ अपि चैवमेके ॐ
+
+## **सूत्रभाष्यम्**
+
+॥ ॐ अपि चैवमेके ॐ॥ १३॥
+
+एवमभेदेनैव । चशब्दादनन्तरूपत्वं चैके शाखिनः पठन्ति ।   
+‘अमात्रोनन्तमात्रश्च द्वैतस्योपशमः शिवः । ओङ्कारो विदितो येन स मुनिर्नेतरो जनः ॥' इति ।  
+अभेदेपि भेदव्यपदेशः स्थानभेदादैश्वर्ययोगाच्च युज्यते । ब्रह्मतर्के च -  
+बद्धो बन्धादिसाक्षित्वाद्भिन्नो भिन्नेषु संस्थितेः । निर्दोषाद्वयरूपोपि कथ्यते परमेश्वरः ।। इति ।।  
+।। इति स्थानभेदाधिकरणम् ।।8।।  
+रूपवत्त्वादनित्यत्वमित्यतो वक्ति-
+
+<details><summary>Subba Rau (English)</summary>
+
+**And also some (sakhins read) thus :**
+
+Thus, i.e., as absolutely non-different ; and also as having innumerable identical forms, some sakhins read of Him in their texts (thus) : “Though destitute of separate parts, He is of unlimited parts (which are all wholes) of identical essence ; He is the cause of ending all mistaken notions (wrong knowledge) ; he is the sage who knows that Lord that is declared by the sacred syllable ‘Om’ and consists of bliss” (Man. IV. 7). Again the statement of separateness, while the non-difference really exists, proceeds from the difference of places and positions themselves as well as from the inconceivable power of the Lord, and as such it is consistent. It is also said in the Brahma Tarka, “Though the Supreme Lord is destitute of all defects and unassailed by shortcomings, still being the witness and the author of bondage, etc., (all the states to which the beings are subject), He is called Baddha (that which is bound). Similarly though the Lord is essentially of individual character (devoid of parts), still he is spoken of as different individuals on account of His being present in things that are separate.”
+
+It has been said that the Lord is of different hues and forms ; but that would involve destructibility. In reply to this objection, the Sutrakara says :
+</details>
+
+<details><summary>त्रिविक्रमपण्डिताचार्यः (तत्त्वप्रदीपः)</summary>
+
+अपि चैवमेके ॥
+
+एवमभेदेनैव । चशब्दादनन्तरुपत्वं चैके शाखिनः पठन्ति - अमात्रोऽनन्तमात्रश्च द्वैतस्योपशमः शिवः । ओङ्कारो विदितो येन स मुनिर्नेतरो जन इति ॥
+
+अभेदेऽपि भेदव्यपदेशः स्थानभेदादैश्वर्ययोगाच्च युज्यते ॥
+
+ब्रह्मतर्के च-- बद्धो बन्धादिसाक्षित्वाद्भिन्नो भिन्नेषु संस्थितेः । निर्दोषाद्वयरुपोऽपि कथ्यते परमेश्वर इति ॥
+
+॥ इति स्थानभेदाधिकरणम् ॥ ८ ॥
+
+तत्र प्रत्येक "मयमेव स योऽयमात्मे "ति तस्यैवाभेदवचनात् ॥ ॥ छ ॥
+
+अपि चैवमेके ॥ अन्येऽप्येके शाखिनः पठन्त्यभेदेनैव । अमात्र इति परिमाणरहितः । अनन्तमात्रोऽनन्तरुपः द्वैतस्योपशमो भेदरहितः । "ओमित्याक्रियते यस्मादोङ्कारोऽसावतः परः । सर्वत्वमिति पूर्णत्वं तन्नान्यस्य हरेः क्वचिदि "ति नैर्गुण्ये ॥
+
+"अभेदमपि तद्ब्रह्म बहुरुपं विशेषतः ।
+करोति न करोतीति व्यवहार्यं स्वशक्तित "इति प्रत्यये ॥
+
+बन्धबन्धकबद्धसाक्षित्वात् बद्धः । साक्षित्वं स्वातन्त्रेण ।
+"कार्यकारणबन्धस्य तदधीनत्वतो विभुः ।
+विश्वादिरुपो भगवान्बद्ध इत्युच्यते श्रुतौ ।
+कुतो बन्धः परस्यास्य बन्धेशस्य चिदात्मन "इति प्रत्याहारे ॥
+
+"स बद्धः स दुःखी स बन्धयति स दुःखयतीति , स जीवः स प्रकृतिः स जीवयति स प्रकरोतीति , सोऽवरः सोऽनित्यः सोवरयति सोऽनित्ययती "ति च कौषारवश्रुतिः ॥
+
+"नाऽत्मानं न परांश्चैव न सत्यं नापि चानृतम् ।
+प्राज्ञः संवेदयेत्किञ्चिज्जीवकालतमो विना ॥
+
+सुप्त्यवस्थां सुखं वाऽपि नान्यत्किञ्चित्प्रदर्शयेत् ।
+सर्वं तु दर्शयेन्मुक्तौ तुरीयः पुरुषोत्तम "इति प्रत्यये ॥ ॥ छ ॥
+
+इति स्थानभेदाधिकरणम् रुपवत्त्वादनित्यत्वमित्यतो वक्ति--
+</details>
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+यत एवमभेदं चशब्दादनन्तरूपत्वं चैके शाखिनः "अमात्रः’ इति (मां.४-७) श्रुतौ पठन्ति । अपि अभेदेऽपि भेदव्यपदेशः स्थानभेदाद्युज्यते इत्यर्थः ।
+
+॥ ९ ॥ अरूपाधिकरणम् ॥
+</details>

@@ -11,6 +11,13 @@ title = "०६ आसनाधिकरणम्"
 
 सर्वदोपासनं कुर्वन्नप्यासीनो विशेषतः कुर्यात् । तदा विक्षेपाल्पत्वेन सम्भवात् ॥ ७ ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**The contemplatist shall (always) practise meditation (only) sitting: for (then only) it is possible.**
+
+Though he may always contemplate the Lord, still he shall specially meditate on Him in the sitting posture; for then the distraction of mind being minimised, that is possible.
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 सर्वदोपास्तिः कार्येत्युक्तम् । अनुव्याख्यायां च–
@@ -65,6 +72,11 @@ title = "०६ आसनाधिकरणम्"
 
 ॐ ध्यानाच्च ॐ
 
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : अत्र ध्यान आसनादिनियमः साध्यते । आसीनः आसन उपविष्ट एव सदोपासनं कुर्यात् । कुतः । सम्भवात् आसीनस्यैव सम्भवात् । अन्यस्यासम्भवादित्यर्थः ॥ आसनसदोपासनयोर्द्वयोर्विरोधादासनं नाऽऽवश्यकमित्यत आह । तंत्र : भावप्रधानम् । आसीनेन क्रियमाणस्य ध्यानरूपत्वादविरोधश्चेत्यर्थः । स्मरणध्यानभेदेनोपासनस्य द्वैविध्यान्निस्यं कार्यम् । स्मरणस्य तदनपेक्षत्वेपि ध्याने तदावश्यकम् । अन्यथा चित्तविक्षेपादिति भावः । प्रत्याहारादिनाऽपि विक्षेपनिरासाच्किमासनेनेत्यत आह । तंत्र : मनोविक्षेपाभाव इति शेषः । न केवलं प्रत्याहारादिना किं तु शरीराचलत्वं चापेक्ष्य मनो विक्षेपाभावो भवतीत्यत आसीन एव ध्यायीतेत्यर्थः । तत्वप्रदीपे तु अनिद्रत्वं चशब्दार्थ इत्युक्तम् ॥ स्मृतिभिरप्यासनस्यावश्यकत्वमाह । तंत्र : कृष्णादय उक्तमर्थ "मुपविश्यासने" "समं कायशिरोग्रीवमि" त्यादिना स्मरंतीत्यर्थः । स्मृतिबहुत्वसूचनाय बहुवचनम् । "पर्वताग्रे नदीतीरे" "ब्राह्मे मुहूर्ते उत्थाये" त्यादेर्देशकालोरप्यासनत्रदावश्यकत्वं स्यादत आह । तंत्र : ध्यानस्येति विपरिणम्यास्ति । यत्र देशकालादौ ध्यानस्यैकाग्रता स्यात् तत्र ध्यानं कार्यम् । न तु देशविशेषनियतिः । कुतः । किं ध्यानोपयोगितया आसनवत्तदावश्यकम् । उत तज्ज्ञानोपयोगितया । न द्वयमपि । अविशेषात् । नियतदेशादिना ध्याने ज्ञाने वा तेन विशेषाभावादित्यर्थः । "अविशेषादि" त्युक्त्या "तमेव देशं सेवेते"त्यादिस्मृतिः सूचिता ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ ध्यानाच्च ॐ ॥ ८ ॥
@@ -82,6 +94,13 @@ title = "०६ आसनाधिकरणम्"
 स्मरणात्परमं ज्ञेयं ध्यानं नास्त्यत्र संशय’ इति नारायणतन्त्रे ॥
 
 अतो ध्यानत्वाच्च ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**And because it is meditation (uninterrupted continuity of thought).**
+
+The Narayana Tantra has the following: "Contemplation is of two kinds, one of remembrance, the other of deep meditation. The former (the constant remembering of the qualities of Brahman) is fit to be practised always, the latter (deep meditation) is possible (only) in the sitting posture. Meditation is explained by the wise to be uninterrupted course of conscious states, and this is possible only for him who sits up (in complete wakefulness), but not for him who is lying in bed overcome by sleep, or standing or walking; for then distraction would necessarily set in. Meditation is far superior to (mere) remembrance; and this is beyond a doubt. Hence the necessity for the sitting posture, especially the practice being meditation." Hence, it being meditation, (the necessity for the sitting posture, etc., is proved).
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -123,6 +142,13 @@ title = "०६ आसनाधिकरणम्"
 
 चलने तु शरीरस्य चञ्चलं तु मनो भवेत्’ इति ब्रह्माण्डे ॥ ९ ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**And (the absence of mental distraction) depends also upon the body being in a state of rest.**
+
+For the Brahmandapurana says ; "If the body is at rest, there is rest for the mind also; if the body is in motion, (is restless), the mind too becomes restless."
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 निरन्तरमनोवृत्तिरूपं हि ध्यानम् । तन्मनसश्चलने न सम्भवति । तच्च सवृत्तिकस्य मनसोऽचलत्वं शरीरस्याचलत्वमपेक्ष्यैव भवति । चकारादनिद्रत्वं च । तदुभयं चासीनस्यैव सम्भवति । तस्मादासनापेक्षत्वादचलत्वादेरासीन एवोपासनं विशेषतः कुर्यात् । तच्चाचलत्वं शरीरस्य समत्वमपेक्ष्यैव भवति ।
@@ -159,6 +185,13 @@ title = "०६ आसनाधिकरणम्"
 
 सम्प्रेक्ष्य नासिकाग्रं स्वं दिशश्चानवलोकयन्’ इत्यादि ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**(Krishna and others) also have thus enunciated (it) in Smriti.**
+
+"For the purification of self, he shall be engaged in meditation holding his body, head and neck erect and motionless, keeping his mind firm, directing his eyes to the tip of his nose and controlling them (the eyes) from straying in the various directions (i.e., withdrawing his looks from all the cardinal points)," and so on.
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 तं च विशेषं स्मरन्ति कृष्णादयः । शरीरं समत्वेनाचलं धारयन्मनसि स्थिरो भवतीत्यर्थः । ‘सम्प्रेक्ष्य नासिकाग्रं स्वम्’ इत्यादेर्दृष्टेरचलत्वं चापेक्ष्यमित्यर्थः ॥
@@ -188,3 +221,42 @@ title = "०६ आसनाधिकरणम्"
 कृष्णादय उक्तमर्थमुपविश्यासनेत्यादिना स्मरन्ति चेत्यर्थः । कायशिरोग्रीवमचलं समं धारयन्नित्यनेनैव शरीरस्थैर्यलाभात् स्थिर इति पुनरुक्तमित्यत आह ॥ स्थिरः स्थिरमना इति ॥ नन्वत्र स्मृतावासनस्यावश्यकत्वानुक्ते कथमुदाहरणमित्यत आह ॥ अस्येति ॥ दिशश्चा-नवलोकयन्’ ‘पविश्यासने युञ्ज्यात्’ इति सन्धानादित्यर्थः ।
 
 [Load More](javaऽcriptःvoid(0))
+
+## ॐ यत्रैकाग्रता तत्राविशेषात् ॐ
+
+## **सूत्रभाष्यम्**
+
+॥ ॐ यत्रैकाग्रता तत्राविशेषात् ॐ॥ ११॥
+
+देशकालावस्थादिषु यत्रैकाग्रता भवति तत्रैव स्थातव्यम् ।   
+तमेव देशं सेवेत तं कालं तामवस्थितिम् । तानेव भोगान् सेवेत मनो यत्र प्रसीदति ।।  
+न हि देशादिभिः कश्चित् विशेषः समुदीरितः । मनः प्रसादनार्थं हि देशकालादिचिन्तना ।। इति वाराहे ।।11।।  
+।। इति आसनाधिकरणम् ।।6।।
+
+<details><summary>Subba Rau (English)</summary>
+
+**Meditation may be practised where, (when, etc.), concentration arises; for in that (in meditation or in knowledge), no difference is caused by particular spots, etc.**
+
+Only in that place, at that time, in that condition, etc., he should be (and practise meditation) where concentration is possible. This is said in the Varahapurana : "He should resort to that place only, seize that hour only, place himself in that condition only, seek those comforts only, which are favourable to securing serenity of mind. For by time, place, etc., there is no peculiarity said to be wrought in meditation, but all enquiry about time, place, etc., is meant for making the mind serene."
+</details>
+
+<details><summary>त्रिविक्रमपण्डिताचार्यः (तत्त्वप्रदीपः)</summary>
+
+यत्रैकाग्रता तत्राविशेषात् ॥
+
+देशकालावस्थादिषु यत्रैकाग्रता भवति तत्रैव स्थातव्यम् ॥
+
+तमेव देशं सेवेत तं कालं तामवसस्थितिम् ।
+तानेव भोगान्सेवेत मनो यत्र प्रसीदति ॥
+
+नहि देशादिभिः कश्चिद्विशेषः समुदीरितः ।
+मनः प्रसादनार्थं हि देशकालादिचिन्तनेति हि वाराहे ॥
+
+॥ इत्यासनाधिकरणम् ॥ ६ ॥
+
+स्मरन्ति च ॥ तं च विशेषं स्मरन्ति कृष्णादयः । शरीरं समत्वेनाचलं धारयन्मनसि स्थिरो भवतीत्यर्थः । "सम्प्रेक्ष्य नासिकाग्रं स्वमि " त्यादेर्दृष्टेरचलत्वं चापेक्ष्यमित्यर्थः ॥ ॥ छ ॥
+
+यत्रैकाग्रता तत्राविशेषात् ॥ तानेव भोगान्सेवेत येषु सेवितेषु मनः प्रसीदति कालुष्यं हित्वा ध्यातव्ये वर्तते , तावत एव सेवेत यावत्सु मनः प्रसीदति । "नात्यश्नतस्तु योगोऽस्ती "त्यादेः । या तु योगशास्त्रे हरिक्षेत्रदिनादिदेशकालविशेषादिचिन्ता क्रियते सा हरेर्विशेषाभिव्यक्तिहेतुत्वेन तेषां मनः प्रसादकत्वेनैव नान्यविशेषहेतोः । तदाह--"नहि देशादिभिः कश्चिद्विशेष "इत्यादिना ॥ ॥ छ ॥
+
+इत्यासनाधिकरणम्
+</details>

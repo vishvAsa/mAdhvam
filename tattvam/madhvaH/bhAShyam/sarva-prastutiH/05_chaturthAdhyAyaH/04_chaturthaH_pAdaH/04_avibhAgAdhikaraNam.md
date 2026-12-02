@@ -21,6 +21,13 @@ title = "०४ अविभागाधिकरणम्"
 
 ॥ इति अविभागाधिकरणम् ॥ ४ ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**The released soul has (some of the) enjoyments in nondivision from those of the Lord; because that is observed (in Scripture, as in the world).**
+
+Only those enjoyments which are in the experience of the Supreme Lord are partaken of by the released souls (also). For it is seen from the Chaturveda Sikha. Only those I hear, only those I see, only those I smell—those only, these souls having been released from this body enjoy; also from the Bhavishyat Parvan: "The released having attained to the perfect Vishnu enjoy but a small measure of the blessings enjoyed by the Lord, which does not form part of the Lord's essence; but they are never subject to the experience of anything other than that of bliss, etc."
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 स्वरूपानन्दव्यतिरेकेण बहिर्भोगाश्च सन्ति मुक्तानामित्युक्तम् । के पुनस्त इत्याकाङ्क्षायां प्राप्तं ये परमेश्वरस्य भोगा न ते मुक्तानां भोग्याः, तदन्य एव, तस्य परमैश्वर्यवतो भोगानामत्युच्चत्वात्, ततो निकृष्टानां तत्तन्त्राणां तदनधिकारात्, ‘न चाऽधिकारिकमपि’ इत्युक्तन्यायाच्चेत्यत आह– अविभागेन दृष्टत्वात् ॥ ये परमात्मभोग्या न तेभ्योऽन्ये मुक्तभोग्याः । सर्वभोगवत्वात्तस्य । किन्तु अविभागेन तेषामेव केचिदत्यल्पा मुक्तैर्भुज्यन्ते । तथा दृष्टत्वात्स्मृतत्वाच्च । यथा राजादिषु मन्त्र्यादयः सामान्यभोगान्गीतलास्यादीननुभवन्ति । न त्वसाधारणानन्तः पुरादिगोचरान् । विभक्तभोग्याङ्गीकारे परमात्मनस्तद्भोगाभावात्सुखापरिपूर्तिप्रसङ्गः ॥
@@ -74,3 +81,83 @@ title = "०४ अविभागाधिकरणम्"
 असिद्धेरिति ॥ सायुज्यभाग्भोग्यभोक्तृत्वादिति भावः । सायुज्यस्यैवाप्रसक्तत्वात् सायुज्य-भाग्भिर्भुज्यन्तेति संशयानुपपत्तिरित्यत आह ॥ प्राप्तिश्चेति ॥ ॐ अविभागेन दृष्टत्वात् ॐ ॥ मुक्ता अविभागेन परमात्मभोगापरित्यागेन तद्भक्तानेवेति यावत् । भोगान् भुञ्जते कुतः यानेवेति श्रुतौ तथा दृष्टत्वादित्यर्थः ।
 
 ॥ इति अविभागाधिकरणम् ॥ ४ ॥
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+अविभागेन परमात्मभुक्तभोगान् । क्रमेणैव मुक्तैः भोगाः भुज्यन्ते । कुतः दृष्यत्वात् "यानेवाहम्’ इति (चतुर्वेद शि) श्रुतेरित्यर्थः ।
+
+। ५ ॥ ब्राह्माधिकरणम् ॥
+</details>
+
+## ॐ ब्राह्मेण जैमिनिरुपन्यासादिभ्यः ॐ
+
+## **सूत्रभाष्यम्**
+
+॥ ॐ ब्राह्मेण जैमिनिरुपन्यासादिभ्यः ॐ॥ ५॥
+
+सर्वदेहपरित्यागेन मुक्ताः सन्तो ब्राह्मेणैव देहेन भोगान् भुञ्जत इति जैमिनिर्मन्यते । ‘स वा एष ब्रह्मनिष्ठ इदं शरीरं मर्त्यमतिसृज्य   
+ब्रह्माभिसम्पद्य ब्रह्मणा पश्यति ब्रह्मणा शृणोति ब्रह्मणैवेदं सर्वमनुभवति' इति माध्यन्दिनायनश्रुतावुपन्यासात् ।  
+आदत्ते हरिहस्तेन हरिदृष्ट्यैव पश्यति । गच्छेच्च हरिपादेन मुक्तस्यैषा स्थितिर्भवेत् ।। इति स्मृतेः ।।  
+गच्छामि विष्णुपादाभ्यां विष्णुदृष्ट्या च दर्शनम् । इत्यादि पूर्वस्मरणान्मुक्तस्यैतद्भविष्यति ।। इति बृहत्तन्त्रोक्तयुक्तेश्च ।।5।।
+
+<details><summary>Subba Rau (English)</summary>
+
+**The released, only through the Lord's (person), enjoys the blessings; Gaimni opines thus, from the explanation (in Scripture), etc.**
+
+Gaimini thinks that the souls that have become released on the dissolution of all material coats enjoy the blessings only through the Lord's person, (not by means of any gross or subtle body); for Mâdhyandinâyana Sruti speaks to that effect: "He who is thus devoted to Brahman, having certainly abandoned this body and reached Brahman, through Brahman hears and only through Brahman enjoys all this." And Smriti also says: "The released takes (everything) with the hand of Hari; sees through the eye of Hari only; with the feet of Hari he walks; and this is the state of the released (that has attained to Sayujya mukti." Further it is seen from the reasoning presented in the Brihat Tantra: "Since the devoted is (during life) contemplating thus, 'I walk with the feet of Vishnu, I see with the eye of Vishnu, etc.,' it is but right that similar state results for the released (soul)."
+</details>
+
+<details><summary>त्रिविक्रमपण्डिताचार्यः (तत्त्वप्रदीपः)</summary>
+
+ब्राह्मेण जैमिनिरुपन्यासादिभ्यः ॥
+
+सर्वदेहपरित्यागेन मुक्ताः सन्तो ब्राह्मेणैव देहेन भोगान्भुञ्जत इति जैमिनिर्मन्यते । स वा एष ब्रह्मनिष्ठ इदं शरीरं मर्त्यमतिसृज्य ब्रह्माभिसम्पद्य ब्रह्मणा पश्यति ब्रह्मणा शृणोति ब्रह्मणैवेदं सर्वमनुभवतीति माध्यन्दिनायनश्रुतावुपन्यासात् ॥
+
+आदत्ते हरिहस्तेन हरिदृष्ट्यैव पश्यति ।
+गच्छेच्च हरिपादेन मुक्तस्यैषा स्थितिर्भवेदिति स्मृतेः ॥
+
+गच्छामि विष्णुपादाभ्यां विष्णुदृष्ट्या च दर्शनम् ।
+इत्यादिपूर्वस्मरणान्मुक्तस्यैतद्भविष्यतीति बृहत्तन्त्रोक्तयुक्तेश्च ॥
+</details>
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+ब्राह्मेण ब्रहम्सम्बन्धिदेहेनैव । मुक्तो भोगान् भुङ्क्ति । कुतः उपन्यासादिभ्यः ब्रह्मणेति (माध्यन्दिनायन) श्रुतेः । आदिपदोक्तादत्त इति स्मृतेः युक्तेश्चेति जैमिन्याचार्यो मन्यत इत्यर्थः ।
+</details>
+
+## ॐ चितिमात्रेण तदात्मकत्वादित्यौडुलोमिः ॐ
+
+## **सूत्रभाष्यम्**
+
+॥ ॐ चितिमात्रेण तदात्मकत्वादित्यौडुलोमिः ॐ॥ ६॥
+
+चितिमात्रो देहो मुक्तानां पृथग्विद्यते तेन भुञ्जते । सर्वं वा एतदचित् परित्यज्य चिन्मात्र एवैष भवति चिन्मात्र एवावतिष्ठते तामेतां   
+मुक्तिरित्याचक्षते ।' इत्युद्दालकश्रुतेश्चिदात्मकत्वात् इत्यौडुलोमिः मन्यते ।।6।।
+
+<details><summary>Subba Rau (English)</summary>
+
+**Audulomi thinks that the released enjoy blessings by their absolutely intelligent (and essential) personality; for they are of such essence.**
+
+The released have their own separate body (separate from that of the Lord) consisting of simple (pure) intelligence and by that they enjoy their blessings. Audulomi thus opines on account of the released having such essential body as may be seen from the following Uddâlaka Sruti. "Having cast off all this non-intelligent material coat, he becomes simple intelligence; and continues to be such for ever; and this state the wise call RELEASE."
+</details>
+
+<details><summary>त्रिविक्रमपण्डिताचार्यः (तत्त्वप्रदीपः)</summary>
+
+चितिमात्रेण तदात्मकत्वादित्यौडुलोमिः ॥
+
+चितिमात्रो देहो मुक्तानां पृथग्विद्यते , तेन भुञ्जते । सर्वं वा एतदचित्परित्यज्य चिन्मात्र एवैष भवति चिन्मात्र एवावतिष्ठते तामेतां मुक्तिरित्याचक्षत इत्युद्दालकश्रुतेश्चिदात्मकत्वादित्यौडुलोमिर्मन्यते ॥
+
+तथा दृष्टत्वात्स्मृतत्वाच्च । यथा राजादिषु मन्त्र्यादयः सामान्यभोगान्गीतलास्यादीननुभवन्ति । नत्वसाधारणानन्तः पुरादिगोचरान् । विभक्तभोग्याङ्गीकारे परमात्मनस्तद्भोगाभावात्सुखापरिपूर्तिप्रसङ्गः ॥ ॥ छ ॥
+
+इत्यविभागाधिकरणम् ब्राह्मेण जैमिनिरुपन्यासादिभ्यः ॥ सर्वदेहपरित्यागेनेति स्थूलसूक्ष्मशरीरविवक्षयोच्यते, नतु चिन्मात्रदेहविवक्षयाऽपि , श्रुतौ मर्त्यमिति विशेषणात् । "अतिसृज्य ब्रह्माभिसम्पद्ये "ति चोक्तेः । "इदं शरीरं मर्त्यमतिसृज्ये "ति श्रुत्युक्ते स्थूलशरीरमेवातिसृज्येति मतिर्मा भूदिति सर्वदेहपरित्यागेनेत्युक्तम् । सुक्ष्मशरीरस्यापि प्रत्यक्षैकदेशत्वादिदन्त्वम् । प्रलयेऽपचयान्मुक्तौ विनाशाच्च मर्त्यत्वम् । ब्राह्मेणैव देहेनेत्ययोगव्यवच्छेदः । न ब्राह्मेण देहेन विना भोगोऽस्तीति हेत्वर्थे वा । चिता वाऽचिता वेति विकल्पाम्नानाच्चिदात्मकात्स्वदेहादन्यदेहस्यापि भावं वक्ष्यमाणो १ जैमिनिर्मुक्तानां चिदानन्दात्मकं देहं प्रतिषेधतीति न मन्तव्यम् ॥ ॥ छ ॥
+
+चितिमात्रेणेत्यादि सूत्रम् ॥ न चिन्मात्रात्मकेन देहेन विना भोगः । किन्तु तद्वत एव।
+तस्य स्वरुपभूतत्वादित्यौडुलोमिः ॥ ॥ छ ॥
+
+१ ब्रूञ आत्मनेपदे लृटः शतरि रुपम् । वक्ष्यन्नित्यर्थः ।
+</details>
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+चितिमात्रेण ज्ञानैकस्वरूपदेहेन । मुक्तो भोगान्भुङ्क्ते । कुतः तदात्मकत्वात् । चिन्मात्रदेहस्यैव मुक्तस्वरूपत्वात् । तस्य च संसृत्यहेतुत्वादित्यौडुलोमिराचार्यो मन्त इत्यर्थः ।
+</details>

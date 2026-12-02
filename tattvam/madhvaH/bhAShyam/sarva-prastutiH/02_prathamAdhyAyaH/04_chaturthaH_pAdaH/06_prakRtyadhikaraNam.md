@@ -13,6 +13,13 @@ title = "०६ प्रकृत्यधिकरणम्"
 
 ‘हन्तैतमेव पुरुषं सर्वाणि नामान्यभिवदन्ति यथा नद्यस्स्यन्दमानाः समुद्रायणाः समुद्रमभिविशन्त्येवमेवैतानि नामानि सर्वाणि पुरुषमभिविशन्ति’ इति प्रतिज्ञादृष्टान्तानु-परोधात्प्रकृतिशब्दवाच्योऽपि स एव ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**The Lord is also called Prakriti, agreeably to the argument and illustrative instances.**
+
+"Verily this Person alone all the names declare; just as all the rivers going to the sea, flow towards and enter it, so do all names enter and declare the Perfect Being." Thus agreeably to the argument and the illustration given (in the above text), the same Lord is (to be taken as) necessarily denoted by the word Prakriti also.
+</details>
+
 ### **सत्तर्कदीपावली**
 
 ननु परमपुरुषे स्त्रीवाचकशब्दासम्भवात् । न ततः समाकर्षः स्त्रीषु तेषां किन्तु तास्वेव मुख्यास्ते इति पूर्वपक्षं प्रतिक्षिपतीत्याह ॥ स्त्रीत्यादिना ॥ प्रकृतं परमपुरुषमेव सर्वाणि नामानि सर्वतो मुख्यतश्च वदन्तीति प्रतिज्ञाय नदीवन्मध्ये स्थिरचरव्यवहारान् घटयन्त्यपि परमपुरुषैकायनस्वप्रवृत्तिनिमित्तधर्माण्यतस् तमेव सर्वतो मुख्यतश्च वदन्तीति दृष्टान्ताभिधानात् । प्रकृतिशब्दमुक्यार्थोऽपि स एव । एवं सति तयोरनुपरोधात् । अन्यथोपरोधादित्यर्थः ।
@@ -65,6 +72,16 @@ title = "०६ प्रकृत्यधिकरणम्"
 
 ॐ अभिध्योपदेशाच्च ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+ईश्वरः न केवलं पुल्लिङ्गाभिधेयः किन्तु प्रकृतिः । सैषा प्रकृतिरित्याद्युक्तप्रकृत्यादिस्त्रीलिङ्गशब्दवाच्यश्च भवति । कुतः? एवं सत्येव प्रतिज्ञादृष्यान्तानुपरोधात् हन्तैतमिति प्रतिज्ञायाः यथेति नदीसमुद्रदृष्यान्तस्य चानुपरोधात् अविरोधात् । अन्यथा तद्विरोधः स्यादित्यर्थः ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : अत्र स्त्रीलिंगाः शब्दाः समन्वीयंते । श्रीवाचितया प्राधान्याप्रकृति पदस्यान्योपलक्षणत्वात् । तत्त्वित्यस्ति । "सैषा प्रकृति" रित्याद्युक्तप्रकृत्यादिमुख्यतो ब्रह्मैव । न तु श्रीतत्वादि । कुतः । "हंतैतमेव पुरुषं सर्वाणि नामान्यभिवदंती" ति प्रतिज्ञा "यथा नद्यः स्यंदमानाः समुद्रायणाः समुद्रमभि विशंति एव मैवतानि नामानी" ति दृष्टांतः तयोरनुपरोधात्तदनुसारादित्यर्थः । अन्यथा तदुपरोधः स्यादिति भावः । सर्वस्त्रीशब्दसमुच्चायकश्च इति तत्वप्रदीपे । "न केवलं पुमान्कि त्वव्यवाहितसूतिहेतुत्व- रूपस्त्रीत्वात्प्रकृत्यादि सर्वशब्दत्र्याश्च त्रिष्णुरिति समुचिनोति । तेन स्त्रीत्वं चेत्पुंस्त्वं न स्यादिति न शंकयामिति टीकाचंद्रिकयोरुक्तम् । प्रागुक्तहेतुभिरेव पूर्वत्रैव प्रकृत्यादि ब्रह्मेति सिद्धावपि "नामानि सर्वाणि" त्यत्र सर्वशब्दे संकोचशंकानिरासाय पुनः साधकोक्तिः ॥ इतश्चैवमित्याह । तंत्र : प्रकृतिरित्यनुवर्तमानमावर्तते । द्वितीयं भावप्रधानं । योग्यतयाऽभिध्येयनेन्चेति । अभिध्येत्यप्यावर्तते । द्वितीयं भावप्रधानम् । प्रकृतिरेव । कुतः । प्रकृतित्वेन प्रकृतिशब्दवाच्यत्वेनाभिध्यायां इच्छाया उपदेशात् । "प्रकृतिर्वासनेयेव तेन्छा स् ऽन्ते" ति स्मृतौ तथा ब्रह्मणोऽभिध्यात्वोपदेशादिच्छारूपत्वोपदेशात् । "सोऽभिध्या स जुति" रिति श्रुतावित्यर्थः । प्रकृतिशब्दवाच्येच्छात्मकत्वाच्च प्रकृतिशब्दं ब्रह्मेति भावः ॥ आद्योक्तं सामान्यरूपं द्वितीयोक्तं पारंपर्यरूपं च मानं विना विशिष्यमाणाभावात्कथं प्रकृत्यादिशब्दं ब्रह्मेयत आह ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ अभिध्योपदेशाच्च ॐ ॥ २५ ॥
@@ -80,6 +97,15 @@ title = "०६ प्रकृत्यधिकरणम्"
 ‘ध्यायति ध्यानरूपोऽसौ सुखी सुखमतीव च ।
 
 परमैश्वर्ययोगेन विरुद्धार्थतयेष्यत’ ॥ इति ब्रह्माण्डे ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**And (Prakriti is Brahman only) on account of His (divine) will being called (Prakriti or of His being spoken of as Will, i.e., Prakriti).**
+
+"Let him know the Lord's will to be Prakriti and the Supreme Lord to be the master of the Will." (Rv. iv. 10) O Eternal One, Thy will is variously designated as Mahamaya, Avidya, the Decree, or Mohini that which stupifies Prakriti and Vasana." According to this statement, it is only the will of the Lord that is spoken of as Prakriti.
+
+"He is Will, He is the guiding thought, He is wisdom, He is bliss." This Sruti shows His will is essentially the Lord Himself." He is meditating and He is meditation; He is immeasurably blessed and He is blessedness." These contradictory attributes are admissable in Him only on account of the Lord's supreme power (Brahmanda Purana).
+</details>
 
 ### **सत्तर्कदीपावली**
 
@@ -125,11 +151,23 @@ title = "०६ प्रकृत्यधिकरणम्"
 
 ॐ साक्षाच्चोभयाम्नानात् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+अभिध्यायाः ईश्वरेच्छायाः । उपदेशात् "मायान्तु’ (श्वे.४-१०) इति श्रुतौ प्रकृतिशब्दवाच्यत्वोक्तेश्च इच्छाभिन्नेश्वरस्यापि तच्छब्दवाच्यत्वाच्चेत्यर्थः ॥
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ साक्षाच्चोभयाम्नानात् ॐ ॥ २६ ॥
 
 ‘एष स्त्र्येष पुरुष एष प्रकृतिरेष आत्मैष ब्रह्मैष लोक एष आलोको योऽसौ हरिरादि-रनादिरनन्तोऽन्तः परमः पराद्विश्वरूप’ इति पैङ्गिश्रुतौ साक्षादेव प्रकृतिपुरुषत्वाम्नानात् ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**And because He (Vishnu) is directly spoken of as both (Prakriti and Purusha).**
+
+"He is woman; He is man; He is Prakriti; He is the (Purusha) Lord; He is Brahman; He is the support; He is the light, who is the Lord Hari, the cause of all; Himself without beginning or end, but the end of all; the highest of the high; the original present in all." In this text of the Paingins, He is (directly) explicitly spoken of as both Prakriti and Purusha.
+</details>
 
 ### **सत्तर्कदीपावली**
 
@@ -169,6 +207,11 @@ title = "०६ प्रकृत्यधिकरणम्"
 
 ॐ आत्मकृतेः परिणामात् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+चः अवधारणे । साक्षात् द्वारमन्तरेणैव । उभयाम्नानात् "एषस्त्रैष पुरुषः’ (पैङ्गिश्रुतिः) इति वाक्येन प्रकृतिपुरुषोभयशब्दवाच्यत्वाभिधानात् ईश्वरस्य प्रकृत्यादिशब्दवाच्यत्वमावश्यकमित्यर्थः ॥
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ आत्मकृतेः परिणामात् ॐ ॥ २७ ॥
@@ -180,6 +223,17 @@ title = "०६ प्रकृत्यधिकरणम्"
 अनुप्रविश्य गोविन्दः प्रकृतिश्चाभिधीयते’ ॥ इति नारदीये ।
 
 न चान्यत्कल्प्यम्, अप्रमाणिकत्वात् ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**(Prakriti is Brahman only) also for the reason that He moulds forms out of (Prakriti the material cause); in which He (also) exhibits Himself in various forms (ways), and makes (everything).**
+
+Further The Lord is Prakriti as may be easily seen from the etymology: "He works eminently." For the Lord enters into Prakriti the material cause, shapes it differently and in the different shapes He dwells as a ruling principle for which purpose He assumes numerous forms." The Bhallaveya Sruti accordingly says, "Now indeed the Lord enters into Prakriti, makes Himself many, hence He is Prakriti, hence He is Prakriti, they say."
+
+'The Supreme Lord Govinda, though He undergoes no change, only having entered into Prakriti, the changeable, is spoken of as Prakriti (Naradiya Purana).
+
+No other interpretation is to be put upon it, for that would be against the authority of scripture.
+</details>
 
 ### **सत्तर्कदीपावली**
 
@@ -234,3 +288,53 @@ title = "०६ प्रकृत्यधिकरणम्"
 परिणामात् प्रकृतेः परिणामं विधाय तत्रात्मनो बहुधाकरणात्प्रकृतिशब्दवाच्यं ब्रह्मेत्यर्थः । अन्वित्यस्यार्थोऽनुकूलतयेति । स्मृतावनुप्रवेशस्य प्रकृतित्वप्रयोजकत्वमुच्यत इति प्रतीति-निरासायाह ॥ स्मृतिरपीति ॥ अनुप्रविश्येत्यनन्तरं तां परिणाम्येत्यादि द्रष्टव्यमिति भावः । प्रतिज्ञाय येनाश्रुतं श्रुतं भवतीत्यादिना युक्त्या यथासोम्येत्यादिना ॥ तत्सिद्धिरिति ॥ घटादेर्मृदुपादानकत्वेन तज्ज्ञाने ज्ञातत्ववज्जगतोऽपि ब्रह्मोपादानकत्वेन तज्ज्ञाने ज्ञातत्व-मित्युक्तावुपादानत्वं सिध्यतीत्यर्थः । व्याख्यातत्वात् । यथैकेन मृत्पिण्डेनेत्यादिना निरस्ते आनुमानिकमित्यादिना असङ्गतिमेव दृष्टान्तोक्त्योपपादयति ॥ तदुक्तेरिति ॥ प्रधानस्वरूप-निषेधोक्तेरित्यर्थः ॥ जगत्कारणत्वेति ॥ उपादानत्वेनेति शेषः ॥ सममिति ॥ प्रकृतेरपि साक्षिवेद्यत्वादिति भावः । अत एवोक्तं पद्धतौ प्रकृतिः कालोऽव्याकृताकाशश्चेति ब्रह्मणो जगदुपादानत्वे निर्विकारोऽक्षरः शुद्ध इत्यादि बहुमानविरोध इत्याशयेनाह ॥ अलमिति ॥
 
 [Load More](javaऽcriptःvoid(0))
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+प्रकृतिपरिणामं विधाय तत्प्रेरणाय । आत्मकृतेः स्वस्य बहुधाकरणात् प्रकृतिशब्दवाच्यो विष्णुरेवेत्यर्थः ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : च एव । प्रकृत्यादिश्रेव । साक्षादेव सामान्यपारंपर्ये विनोभयस्य प्रकृत्यादि-शब्दत्वस्य पुरुषशब्दत्वस्य चाऽज्ञानात् । "एष स्त्री एष पुरुष" इति श्रुतावित्यर्थः ॥ निमित्ताभावान् प्रकृतिशब्दं ब्रह्मेयत आह । तंत्र : योग्यतया प्रकुतेरियन्नेति । परिणामादिति त्यब्लोपे पंचमी । प्रकृतेः परिणामं विधाय तत्प्रेरणायाऽऽत्मनः कृतेर्बहुधा कारणात् प्रकृतिर्ब्रह्मेत्यर्थः । प्रकृष्ठा कृतिर्यस्येति योगसंभवात् । तद्धीनत्वे सत्यपि तदनादरेण गुणपूर्त्यर्थं निमित्तांतरोक्तिः । परिणामादि-युक्तिरात्मकृतेस्तत्प्रेरणारूपफलोक्त्यर्थः । कथं प्रकृत्यादिस्त्रीलिंगशब्दवाच्यत्वं विष्णोः स्त्रीत्वरूपनिमित्ताभावादत आह ॥ तंत्र : हि यस्माद्योनिश्च स्वदेहादुत्पादकं ब्रह्म गीयते । "यद्भूतयोनिं परिपश्यंती" ति श्रुतावतः प्रकृत्यादिशब्दं ब्रह्मेत्यर्थः । "सूतिरुत्यधानेने" ति स्मृतेरुत्यधानेन स्वदेहादुत्पादकत्वरूपयोनिशब्दितस्त्रीत्वसंभवादिति भावः । प्रकृतिशब्दनिमित्तेन सह तदुपलक्षितस्त्रीशब्दमात्रनिमित्तसमुच्चये च: । तंत्र : अत्र नये निषेधार्थाः शब्दाः समन्वीयंते । एतेन तदधीनत्वादिप्रागुक्तहेतुजातेन सर्वे शून्यासदादिशब्दास्तु मुख्यवृत्त्या ब्रह्मैवेति व्याख्याताः प्रतिपादिता इत्यर्थः । प्रागुक्तसर्वप्रमेयावधारणार्था द्विरुक्तिः । "अवधारणार्थं सर्वस्ये" त्यादेः ।
+</details>
+
+## ॐ योनिश्च हि गीयते ॐ
+
+## **सूत्रभाष्यम्**
+
+॥ ॐ योनिश्च हि गीयते ॐ॥ २८॥
+
+अव्यवधानेनोत्पत्तिद्वारत्वं प्रकृतित्वम् । तच्चास्यैव गीयते-  
+‘यद्भूतयोनिं परिपश्यन्ति धीरा' इति ।   
+व्यवधानेन सूतिस्तु पुंस्त्वं विद्वद्भिरुच्यते । सूतिरव्यवधानेन प्रकृतित्वमिति स्थितिः ।।  
+उभयात्मकसूतित्वात् वासुदेवः परः पुमान् । प्रकृतिः पुरुषश्चेति शब्दैरेकोभिधीयते ।। इति ब्रह्माण्डे ।।28।।  
+।। इति प्रकृत्यधिकरणम् ।।6।।
+
+<details><summary>Subba Rau (English)</summary>
+
+**And because Brahman is called the Source.**
+
+The state of being Prakriti consists in being the immediate means of bringing forth ; and this is indeed declared only of Him, as in the text, 'Whom the wise clearly find to be the immediate source of beings.' The wise also say that the characteristic of the male consists in being the mediate cause of bringing forth. And to bring forth directly is the characteristic of the female. Such is the distinction between the connotation of the words, male and female. The one Lord Vasudeva the Perfect Man, being both (the means of bringing forth is declared to be both Prakriti and Purusha (man and woman) or male and female by all words (by words in both the masculine and feminine gender). (Brahmanda purana).
+</details>
+
+<details><summary>त्रिविक्रमपण्डिताचार्यः (तत्त्वप्रदीपः)</summary>
+
+योनिश्च हि गीयते ॥
+
+अव्यवधानेनोत्पत्तिद्वारत्वं च प्रकृतित्वम् ।
+तच्चास्यैव हि गीयते यद्भूतयोनिं परिपश्यन्ति धीरा इति ॥
+
+व्यवधानेन सूतिस्तु पुंस्त्वं विद्वद्भिरुच्यते ।
+सूतिमव्यवधानेन स्त्रीत्वमाहुर्मनीषिणः ॥
+
+उभयात्मकसूतित्वाद्वासुदेवः परः पुमान् ।
+प्रकृतिः पुरुषश्चेति शब्दैरेकोऽभिधीयत इति ब्रह्माण्डे ॥
+
+॥ इति प्रकृत्यधिकरणम् ॥ ६ ॥
+</details>
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+हि यस्मात् । ईश्वरः "यद्रूतयोनिम्’ (मुं१-१-६) इति श्रुत्या योनिः स्वदेहादेवापत्योत्पादकश्च गीयते प्रतिपाद्यते । तस्मात्प्रकृत्यादिस्त्रीलिङ्गशब्दवाच्य इत्यर्थः ॥
+</details>

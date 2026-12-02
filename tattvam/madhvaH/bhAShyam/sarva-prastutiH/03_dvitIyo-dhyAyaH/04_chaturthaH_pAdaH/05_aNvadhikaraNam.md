@@ -13,6 +13,15 @@ title = "०५ अण्वधिकरणम्"
 
 ‘तद्यथा ह्यणुनश्चक्षसः प्रकाशो व्यातत एवमेवास्य पुरुषस्य प्रकाशो व्याततोऽणुर्ह्येवैष पुरुषो भवति’ति शाण्डिल्यश्रुतिः ।
 
+<details><summary>Subba Rau (English)</summary>
+
+**The organs of sense are atomic indeed; also (pervade by their radiance).**
+
+It is (to be understood) thus; "Just as the light of the minute eye is pervading everywhere, so also the light of the soul pervades. Atomic indeed is the soul." So says Sandilya Sruti, (meaning that the eye and the other organs of the same class are minute (atomic).
+
+"This Prana (breath) does not originate, nor does he cease to be but stands absolute and unchanged between birth and death; (i.e., is always in the prime of life). Hence the wise call him the Middle." Thus absence of origin is declared of Mukhya Prana (or the Chief of breaths). Further the observation in the Vâyuprokta contains a reason, viz., "How is it possible to think of the origin and dissolution of that Prana whose presence is life and whose separation is death?" On the other hand another text says: "That Prana springs from the Supreme Lord" (Pr. III. 3). So the Sutrakara says:
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 अणवश्च । अणवश्च वितताश्च प्राणाः । अणुत्वश्रुतेः स्वरूपतोऽणवः, विततत्वश्रुतेः प्रकाशतो वितताः । तदिदमाह तद्यथेत्यादिकामुभयश्रुत्योरविरोधप्रकाशिकां श्रुतिमुदाहरन्नभीष्टदृष्टान्तावष्टम्भाम् ।

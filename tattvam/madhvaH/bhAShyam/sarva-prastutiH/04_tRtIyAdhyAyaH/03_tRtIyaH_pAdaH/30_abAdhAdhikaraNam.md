@@ -27,6 +27,13 @@ title = "३० अबाधाधिकरणम्"
 
 अतो न प्रमाणान्तरबाधः । ‘कर्मणैव’ (भ.गी.३-२०) इत्ययोगव्यवच्छेदः ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**And on account of Sruti, etc., being stronger, there is nothing to contradict the view that release is the result of knowledge.**
+
+Emphatic and strong is the Sruti: "The king Indra having performed a hundred Asvamedha sacrifices betook himself to the praiseworthy Brahma and reverentially said, "Neither by means of Karma (pious acts) nor by wealth nor by other means I find happiness; therefore be pleased to instruct me as to what is true." The indication contained herein is very strong (decisive). A reason also is furnished by the text, "(Heaven) that which is not made cannot be obtained by action (which is of course productive of limited consequences)" (Ath. I. 2). "The being (soul) is subject to bondage on account of Karma, and by knowledge obtains release; hence the sages that have conquered their passions and seen the perfect Being, do not perform (the sacrificial) acts, etc." And this statement of the glorious Krishna is full of justification; hence no conflict with other authorities. In the Gita text quoted in the beginning, viz., "By Karma only, etc.," the emphatic particle 'only' has the force of excluding the absence of other means. [That is, it has to be construed with the predicate. Then the meaning of the passage is (1) Janaka, etc., only by performing Karma (also), attained the Highest Good, (2) Janaka, etc., who were performing Karma (also), did attain the Highest Good].
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 सावधारणा बलवती श्रुतिः । ‘तमेव विदित्वा’ इति ‘द्दष्ट्वैव तं मुच्यते नापरेण’ इति च । ‘परीक्ष्य लोकान्कर्मचितानि’ इत्यादेरयमर्थः । कर्मणा सञ्चितान्मन्दिरादीन्विनाशिनः परितो वीक्ष्य तद्वत्परानपि कर्मभिश्चितान्लोकान्विनाशिन एव परीक्ष्य तेभ्यो निर्वेदमायाद् ब्रह्मनिष्ठः । ‘नास्त्यकृतः कृतेन’ इति, अकृतप्रियो भगवान् कृतेन न लभ्यत इति । ‘प्रियो हि ज्ञानिनोऽत्यर्थमहं स च मम प्रिय’ इति भगवद्वचनम् । ‘कर्मणात्वधमः प्रोक्तः’ इत्यादि च । तस्य प्रियज्ञानस्य विष्णोर्विज्ञानार्थं स गुरुमेवाभिगच्छेदिति । कर्मणैवेत्ययोगव्यवच्छेदः । कर्म कृत्वैव नाकृत्वेत्यर्थः ।
@@ -98,3 +105,11 @@ title = "३० अबाधाधिकरणम्"
 ॐ श्रुत्यादिबलीयस्त्वाच्च न बाधः ॐ । ज्ञानस्य मोक्षहेतुत्वोक्तौ न बाधः नोक्तस्मृतिबाधः । कुतः श्रुत्या बलीयस्त्वात्, तथा प्रतिपादकानां श्रुतिलिङ्गयुक्तिस्मृतीनां बलवत्त्वादित्यर्थः ॥ असम्भिन्नेति ॥ अमिश्रेत्यर्थः । कृतशब्दार्थ उत्पत्त्यादीति । अकृत इत्यस्य नित्यपुरुषार्थेति ॥ युक्तिमत्त्वेनेति ॥ कर्मणो बन्धकत्वरूपयुक्तिमत्त्वेनेत्यर्थः ॥ अतिशयार्थेति ॥ न तु मोक्षार्थः येन ज्ञानकर्मसमुच्चयसाध्यत्वं मोक्षस्येति भावः ।
 
 ॥ इति अबाधाधिकरणम् ॥ ३० ॥
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+मोक्षस्य ज्ञानसाध्यत्वेऽबाधःकर्मणैवेति स्मृतिविरोधो नास्ति कुतः । श्रुत्यादिबलीयस्त्वात् ज्ञानस्य मोक्षसाधकत्वोपपादकत्वं "एवं विदित्वा’ इत्यादि श्रुतिलिंगादेरतिबलवत्वेन स्मृतिगतैवशब्दस्यायोगव्यवच्छेदार्थत्वोपपत्तेरित्यर्थः । एतत्सूचनाय चशब्दः ।
+
+॥ ३१ ॥ अनुबन्धाधिकरणम् ॥
+</details>
+

@@ -11,6 +11,13 @@ title = "२१ इयदामननाधिकरणम्"
 
 नामाद्यारभ्य प्राणान्तमुत्तरोत्तरमुत्तमत्वमुक्तम् । न प्राणात्किञ्चिद्भूय उक्तम् । तथाऽपि पूर्ववत्स्यादि(दपी)ति न वाच्यम् । ‘प्राणो वाव सर्वेभ्यो भूयान्न हि प्राणाद्भूयान्प्राणो ह्येव भूयांस्तस्माद्भूयान्नाम’इति कौण्ठरव्यश्रुतेः ।
 
+<details><summary>Subba Rau (English)</summary>
+
+**It (the gradation of the leigible) is of this limit (terminus), as (Sruti) declares.**
+
+Though superiority of one over the other in the ascending order beginning with the deities presiding over Nama, etc., and ending with Prana, is described in the Chandogya Upanishad and none is mentioned higher than Prana, still it may be supposed that there is some one higher than Prana as in the case of the previous members of the series ; but this cannot be stated. For Prana is at the head of the eligible, and with him the series ends ; (i.e., he is the ultimate link or step of the series in the ascending order). This may be seen from the Kauntharavya Sruti : " Prana indeed is higher than all (others) ; for none is higher than Prana ; so Prana is the foremost among the eligible, and so he is called the Foremost."
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 अवसितः प्रासङ्गिको मुक्तविषयो विचारः । इदानीमधिकारितारतम्यस्य विश्रान्तिस्थानमाह–इयदामननात् ॥ नामवाङ्मनःसङ्कल्पचित्तध्यानविज्ञानबलान्नाप्तेजाऽकाशस्मराशाप्राणा नामादि-प्राणान्ताः । तत्र चोक्तमनुव्याख्याने–
@@ -69,11 +76,23 @@ title = "२१ इयदामननाधिकरणम्"
 
 ॐ अन्तरा भूतग्रामवदिति चेत्तदुक्तम् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+अधिकारितारतम्यं इयदेव प्राणावधिकमेव । कुतः आमननात् "प्राणो वाव’ इति (कौण्ठरव्य) श्रुतेरित्यर्थः ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ अन्तरा भूतग्रामवदिति चेत्तदुक्तम् ॐ ॥ ३६ ॥
 
 यथा भूतग्राम एकस्मादेक उत्तमोऽस्त्येव, एवं प्राणादपि परमात्मानमन्तरा विद्यत इति चेन्न । प्राणादुत्तमाभावे प्रमाणमुक्तम् । अन्यत्रोत्तमाभावे न प्रमाणम् । दृश्यते चान्यत्रोत्तमत्वम् ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**If it be said that there may be some one between Prana and the Akshara (Brahman) [as between the previous members (elements), it is to be denied ; for that is declared (by Sruti).**
+
+Just as in the series from Nama to Prana, there is one above another, so there may be one above Prana too, besides the Supreme Being ; but this supposition is groundless ; for authority has been furnished as to the absence of one (of the same order) above Prana, while no authority exists to show the absence likewise of one above the other members ; on the other hand the existence of one above another is seen in the case of every other member of the series.
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -120,3 +139,52 @@ title = "२१ इयदामननाधिकरणम्"
 भूतानां नामादीनां ग्रामवत् समुदायवत् प्राणोऽप्यन्तरा परमात्मानं विना अन्योत्तमोपेत इति चेन्न, कुतः, तदुक्तं तदिति तन्त्रं तत्र प्राणाधिकाभावे तत् प्रमाणं प्राणो वावेत्युक्तं यद् इत्यर्थः ॥ वाग्वेति ॥ वाक् स्वाहादेवीनाम्ना उषायाः सकाशाद्भूयसी श्रेष्ठेत्यर्थः ॥
 
 [Load More](javaऽcriptःvoid(0))
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+भूतग्रामवत् यथा नामादिप्राणसमूहे एकस्मादेक उत्तमो दृष्यः । तथा अन्तरा परमात्मानं श्रियञ्च विना प्राणादप्युत्तम्रोस्त्विति चेत् । नेति शेषः । यतस्तदुक्तं तत्र प्राणादुत्तमाभावे नहीति (कौण्ठरव्य) प्रमाणमुक्तम् । अत इत्यर्थः ।
+</details>
+
+## ॐ अन्यथा भेदानुपपत्तिरितिचेन्नोपदेशवत् ॐ
+
+## **सूत्रभाष्यम्**
+
+॥ ॐ अन्यथा भेदानुपपत्तिरितिचेन्नोपदेशवत् ॐ॥ ३७॥
+
+प्राणस्य सर्वोत्तमत्वे परमात्मना भेदानुपपत्तिरिति चेन्न । श्रुत्युपदिष्टवदुपपत्तेः । अन्येभ्यः प्राणस्योत्तमत्वं तस्मात् परमात्मनो ह्युपदिष्टम् ।।37।।  
+।। इति इयदामननाधिकरणम् ।।21।।  
+नेति चेन्न
+
+<details><summary>Subba Rau (English)</summary>
+
+**If it be objected that otherwise (i.e., there being none higher than Prana), he cannot be different from the Supreme Being, we reply the objection is not valid; for (it is fit to narrow the denotation of 'all' in the Sruti) as taught by Scripture.**
+
+When it is stated that Prana is the foremost of all, it may seem that the separateness of Prana from the Supreme is not possible to maintain; but this is no difficulty; for the statement will be seen consistent if things are admitted as postulated by Scripture; and the Scriptural teaching here is that Prana is superior, (not absolutely to all, but) to all other souls and the Supreme Being is superior to Prana.
+
+If it be said that there is none higher than Prana, it is to be denied; for,
+</details>
+
+<details><summary>त्रिविक्रमपण्डिताचार्यः (तत्त्वप्रदीपः)</summary>
+
+अन्यथा भेदानुपपत्तिरिति चेन्नोपदेशवत् ॥
+
+प्राणस्य सर्वोत्तमत्वे परमात्मना भेदानुपपत्तिरिति चेन्न ।
+श्रुत्युपदिष्टवदुपपत्तेः ।
+अन्येभ्यः प्राणस्योत्तमत्वं तस्मात्परमात्मनो ह्युपदिष्टम् ॥
+
+॥ इतीयदामननाधिकरणम् ॥ २१ ॥
+
+नेति चेन्न--
+</details>
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+अन्यथा प्राणादप्युत्तमाभावे । प्राणपरमात्मनो; भेदानुपपत्तिरिति चेन्न । कुतः यतः उपदेशवत् यथा श्रुतावुक्तं तथाऽङ्गीक्रियते । अतो नोक्तदोष इत्यर्थः ।
+
+॥ २२ ॥ व्यतिहाराधिकरणम् ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : दृष्टांतबलात् प्राणः साधिकः अधिकारित्वादिति साध्यहेतू संबध्येते । अक्षरमिति विभागेनाऽन्वेति । यथा भूतग्रामे नामत्वाद्मनःसंकल्पचित्तध्यानविज्ञानबलान्मे-जआकाशस्मराशाप्राणसमूहे एकस्मादेकोऽधिको दृष्टः । तथाऽधिकारित्वाद्प्राणः अक्षरं ब्रह्म अंतरा विना साधिकः स्यात् । ईशेन सिद्धसाधनतावारणाय "अंतरा ब्रह्मे"त्युक्तम् । इति चेत् नेत्यप्रतनमाकृष्यते । कुतः । तदुक्तम् । तदिति तंत्रं । तत्र प्राणादधिकाऽ भावे । तत् प्रमाणम् । "प्राणो वावे" त्युक्तं यतोऽत इत्यर्थः । तद्दाधितमनुमानमिति भावः । प्राणादधिकाभावे नामादिम्योऽपि स न स्यादिति वाच्यम् । कुतः । तत् नामादिम्यो वागादेरुत्तमत्वं उक्तं "वाग्वाव नाम्नो भूयसी" त्यादीति वृत्त्यंतरं तदुक्तमित्यस्य बोध्यम् ॥ उक्तमाक्षिप्याऽऽह । तंत्र : अन्यथा प्राक् पूर्वपक्षुक्तादन्यथा प्राणादधिकाभावे अस्यैव सर्वोत्तमत्व इत्यर्थः । भेदानुपपत्तिः प्रस्तुतब्रह्मणा प्राणस्य भेदः श्रुत्यादिसिद्धोऽयुक्तः स्यात् । द्वयोरसंकुचितसर्वोत्तमत्वायोगात् । संकोचास्थियानित्यनिश्चित इति चेन्न उपदेशवत् । यथोपदेशं सर्वेभ्यो भूयानि" ति सर्वशब्दसंकोचोपपत्तिरिति योज्यम् । अन्येभ्यः प्राणस्य ततो हरेराधिक्यस्य श्रुताक्तत्वादिति भावः । अंतरेत्युक्तावष्युक्तदिशा शंकोत्तरे युक्ते ।
+</details>

@@ -23,6 +23,15 @@ title = "३४ ताद्विध्याधिकरणम्"
 
 सर्वशब्दानां ब्रह्मणि प्रवृत्तेश्च ।
 
+<details><summary>Subba Rau (English)</summary>
+
+**(That perception is, however, caused) only by the Supreme; (still) such a declaration of scripture (is admissible); for devotion is (indeed) the pre-eminent (means).**
+
+As the Supreme Being of His own accord shows Himself in consideration of the soul's devotion and bestows upon him final beatitude; devotion becomes the foremost of all the means, and consequently it is spoken of as the only means. This is also said in the Maya Vaibhava: "The Supreme Being Vishnu is in devotion and by devotion brings him under His influence and in consideration of devotion He discovers Himself and bestows final beatitude (on the devotee). The intense love which proceeding from a knowledge of His greatness becomes the tie between the Lord and the soul, is called devotion; and that indeed is the (chief) instrument of the Supreme Ruler." (Even the word 'devotion' in the Sruti is the name of the Lord), because all the words have been shown to declare Brahman.
+
+Objection:—In the matter of meditation, etc., the essential capability of the individual need not be taken into consideration. For the capability itself must have a beginning if the capable have a beginning. Now the parts of the soul as in the case of Arjuna, etc., having separate origin, eternal capability is not required (or cannot be granted). But this ought not to be supposed; for
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 भक्तेः सर्वसाधनेषु प्राधान्यमुक्तम् । श्रुतिं चाह– ‘भक्तिरेवैनं दर्शयति’ इत्यादि । अतस्तयैवास्य दर्शनं न परमात्मनेति शङ्कां निराकरोति नेत्यादिना । ‘एतैरुपायैर्यतते यस्तु विद्वांस्तस्यैव आत्मा विशते ब्रह्मधाम’ इत्याथर्वणी श्रुतिः ॥
@@ -127,3 +136,11 @@ title = "३४ ताद्विध्याधिकरणम्"
 ॐ परेण च शब्दस्य ताद्विध्यं भूयस्त्वात्त्वनुबन्धः ॐ ॥ ज्ञानं परेण च परमात्मनैव भवति न भक्त्या तर्हि ‘भक्तिरेवैनम्’ इति श्रुतेः का गतिरित्युक्तम् ॥ शब्दस्य ताद्विध्यमिति ॥ शब्दस्योक्तश्रुतेस्ताद्विध्यं तु भक्तिहेतुत्वप्रतिपादकत्वं भक्तेः करणत्वादुपपन्नम् । साधनान्तरत्यागेन भक्तेरेवेत्युक्तिः कुत इत्यत उक्तम् ॥ भूयस्त्वात्त्वनुबन्ध इति ॥ अनुबन्धस्तु भक्तिस्तु करणेषु भूयस्त्वात्प्रधानत्वादुक्त इत्यर्थः ॥ सैवेत्यस्यापीति ॥ साधनान्तराण्यनुक्त्वा किं विशिष्य भक्तिरेव करणत्वेनोच्यत इत्यतः सैवेत्युक्तमिति पूर्वसङ्गतिरित्यर्थः । तथा च सैव मुख्यं न त्वन्यदित्यर्थः ।
 
 ॥ इति ताद्विध्याधिकरणम् ॥ ३४ ॥
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+तुरपि यद्यपि । परेण च परमात्मनैव । ब्रह्मदर्शनम् । तथापि शब्दस्य "भक्तिरेवैनमिति’ (माठर) श्रुतेः ताद्विध्यं परमात्मन इव भक्तेः स्वातन्त्रयेण ब्रह्मदर्शनहेतुत्ववाचित्वं युज्यते । कुतः दर्शनादौ कारणत्वादिति हेतुरुपस्कर्तव्यः । यद्वा परेण वाच्येन निमित्तेन शब्दस्य भक्तिरिति श्रुतेः । ताद्विध्यं युक्तमित्यर्थः । तर्हि कथं भक्तिरिति वाक्येन सत्स्वप्यन्यसाधनेषु अनुबन्धो भक्तिः विशिष्योच्यत इत्यत उक्तम् । भूयस्त्वादिति । तस्याः साधनेषु । भूयस्त्वात् प्राधान्यात् । तदभिप्रायेणानुबन्धो भक्तिर्विशिष्योच्यत इत्यर्थः ।
+
+॥ ३५ ॥ एकाधिकरणम् ॥
+</details>
+

@@ -17,6 +17,15 @@ title = "२२ व्यतिहाराधिकरणम्"
 
 तेभ्यः प्राणस्य तस्माच्च नित्यमुक्तस्य वै हरेः’ इति (च) बृहत्तन्त्रे ।
 
+<details><summary>Subba Rau (English)</summary>
+
+**(It is proper to hold that Satya, the Lord, is superior to Prana, (as it may be seen from) supplying the ellipsis, for they (Chandogas) have added to Satya a distinguishing element (particle) as in every other case.**
+
+That the superiority of the Lord is declared in the passage would become evident on supplying the question and answer as in the previous cases; for the Sakhins distinguish Satya from Prana thus: "But he indeed speaks of the Supreme Thing, who speaks of Satya"; (i.e., by using the adversative conjunction 'But' they draw the distinction that he who speaks of Satya is really speaking of the Supreme Thing with greater truth than he who speaks of Prana) (Ch. VII. 16). Just as there is the use of distinguishing attributes and statements in other cases, (so also distinction is drawn in the Case of Satya by saying, "But he, etc."). And this is said also in the Brihat Tantra: "The superiority over man of the gods remains the same even in heaven; and over them, of Prana; and over Prana, certainly that of Hari, the eternally blessed."
+
+Then an objection may be raised thus; not only Vishnu called Satya is above Prana, there are many others too; for after Satya, Kriti, Nishtha, Vignana and others are mentioned as different from one another. But this objection is not valid.
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 न प्राणात्परमात्मन उत्तमत्वं तत्रोक्तमिति चेन्न । व्यतिहारो विशिंषन्ति हीतरवत् । उपदिष्टमेव तत्र प्राणात्परमात्मन उत्तमत्वं पूर्वोक्तप्रश्नप्रतिवचनाध्याहारेण ‘अस्ति भगवः प्राणाद्भूय इति, प्राणाद्वाव भूयोऽस्तीति, तन्मे भगवान्ब्रवीत्विति, वाग्वाव नाम्नो भूयसी’इत्यादि । अध्याहारयुक्ति-माह– ‘एष तु वा अतिवदति’ इति विशिंषन्ति हीति । अयमर्थः । ‘अतिवाद्यसीति, अतिवाद्य-स्मीति ब्रूयान्नापह्नुवीत’इत्युक्तात्प्राणातिवादिनः सत्यातिवादिनं विशिंषन्ति च्छन्दोगाः, ‘एष तु वा अतिवदति यः सत्येनातिवदति’ इति । एवं विशिंषन्तः प्राणात्सत्यं विशिंषन्ति हि । यथेतरेषु वागादिषु नामादिभ्यो विशेषणं भेदादिज्ञापनम् एवमेतत्सत्यस्य परमात्मत्वे ।
@@ -74,3 +83,11 @@ title = "२२ व्यतिहाराधिकरणम्"
 ॐ व्यतिहारो विशिंषन्ति हीतरवत् ॐ ॥ सत्यप्रकरणे प्रश्नप्रतिवचनयोर्व्यतिहारोऽध्याहारः कार्यः कुत इतरवत् प्रश्नप्रतिवचनाभ्यां नामादितो वागादिकमिव प्राणात्सत्यं तुशब्देन विशिंषन्ति व्यावर्तयन्ति छन्दोगा हि यस्मात्तस्मादित्यर्थः ॥ स वा इति ॥ स एषोऽधिकारी एवं विजानानः शृृण्वन् मन्वानो विचारयन् पश्यन् ध्यायन्नतिवादी प्राणाख्योत्तमवस्तुवादी भवतीत्यर्थः । अयं सत्योऽसौ प्राण एकवस्तुज्ञानिनस्तारतम्यायोगादिति भावः । एतत् तुशब्दाख्यम् ॥ प्राणा-त्सत्यस्येति ॥ प्राणात्सत्यस्योत्तमत्वाभावे तद्वादिनस्तद्वाद्यपेक्षया आधिक्यायोगादिति भावः ।
 
 ॥ इति व्यतिहाराधिकरणम् ॥ २३ ॥
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+व्यतिहारः प्राणप्रकरणादनन्तरं विष्णोः प्रकरणात् प्राक् प्रश्नप्रतिच्वचनयोरध्याहारः कार्य; । कुतः हि यस्मात् । इरवत् नामादितो वागादिकमिव प्रारवादिनः सकाशात् सत्याख्यविष्णुवादिनः छन्दोगाः "एष तु वा’ इति (छां.७-१६) तुशब्देन विशिंषन्ति व्यावर्तयन्ति । तस्मादित्यर्थः ।
+
+॥ २३ ॥ सत्याधिकरणम् ॥
+</details>
+

@@ -13,6 +13,15 @@ title = "०४ आतिवाहिकाधिकरणम्"
 
 कुतः?–
 
+<details><summary>Subba Rau (English)</summary>
+
+**(The aforesaid Vayu is one called) Ativahika on account of the indicatory marks pointing to him.**
+
+The Vayu that has been previously spoken of is only the Ativahika; it is so concluded from the circumstance of the soul's going to him in the earlier stage.
+
+On what grounds?
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 ननु ‘द्यौर्वाव विद्युत्तत्पतिं वायुमुपगम्य तेनैव परमभिगच्छति’ इति श्रुतेरुपरि च वायोर्गम्यत्वादेक एव द्विरूपो गम्यतेऽर्चिर्देववदित्येष्टव्यं स्यान्मतं, नासौ न्यायोऽत्रावतरति । तत्र तु द्वैरूप्यम् । ‘अग्निर्ज्योतिरिति द्वैधैवार्चिषः सम्प्रतिष्ठितिः’ इत्यादिविशेषवचनात् । नात्र द्वैरूप्ये प्रमाणं, बहुत्वाच्च वायूनां, द्वावेतौ वायू इति । तर्हि पूर्वः प्रधानोऽस्तु तत्प्रेषणे तूत्तरेषु गन्तॄणा-मवकाशदानाद्युपपत्त्या पूर्वं तस्य प्राप्तेर्युक्तत्वात्, गतौ तारतम्यक्रमस्यानपेक्षितत्वात्, न हि सोमाग्नीन्द्रध्रुवगतिः क्रमानुरोधिनीत्यत आह– आतिवाहिकस्तल्लिङ्गात् ॥ पूर्वत्रोक्तो वायुराति-वाहिकः, न प्रधानः, पूर्वप्राप्यत्वादेव लिङ्गात् ॥
@@ -60,3 +69,59 @@ title = "०४ आतिवाहिकाधिकरणम्"
 
 
 [Load More](javaऽcriptःvoid(0))
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+पूर्वं द्वितीयप्राप्यत्वेनोक्तो वायुरातिवाहिक एव न मुख्यः । कुतः तल्लिङ्गात् । पूर्वप्राप्यत्ववायुशब्दात् । अर्चिषः स इति रपतद्धर्मादेरित्यर्थः ।
+</details>
+
+## ॐ उभयव्यामोहात्तत्सिद्धेः ॐ
+
+## **सूत्रभाष्यम्**
+
+॥ ॐ उभयव्यामोहात्तत्सिद्धेः ॐ॥ ५॥
+
+‘स वायुमागच्छति' इति प्रथममुच्यते । ‘उत्क्रान्तो विद्वान् परमभिगच्छन् विद्युतमेवान्तत उपगच्छति द्यौर्वाव विद्युत् तत्पतिं वायुमुपगम्य   
+तेनैव ब्रह्म गच्छति' इत्यन्तेपि वायुगमनश्रुतेः । पूर्वोक्त आतिवाहिकपरो वेति व्यामोहे उत्तरे दिवस्पतिरिति विशेषणात् पूर्वत्रातिवाहिकस्यैव   
+सिद्धेः । ब्रह्मतर्के च-  
+उत्क्रान्तस्तु शरीरात् स्वात् गच्छत्यर्चिषमेव तु । ततो हि वायोः पुत्रं च योसौ नाम्नातिवाहिकः ।।  
+ततोहः पूर्वपक्षं चाप्युदक्संवत्सरं तथा । तटितं वरुणं चैव प्रजापं सूर्यमेव च ।।  
+सोमं वैश्वानरं चेन्द्रं ध्रुवं देवीं दिवं तथा । ततो वायुं परं प्राप्य तेनैति पुरुषोत्तमम् ।। इति ।।5।।  
+।। इति आतिवाहिकाधिकरणम् ।।4।।
+
+<details><summary>Subba Rau (English)</summary>
+
+**Though there may be doubt arising [as to who (which Vayu) is reached at first from the statements that Vayu is reached in an early stage as well as in a later stage, the earlier Vayu is the Ativahika Vayu and the later is the Chief], on account of this being established by the specific attribute to the later one.**
+
+In the beginning the reaching of Vayu (stage) is spoken of thus; "He goes to Vayu" (Bri. VII.-10-1); and also at the end it is spoken of thus in the Sruti: "The departed wise on his passage to the perfect Lord finally goes only to Vidyut. Vidyut is indeed Dyaus (Bharati). Then he goes to her lord Vayu and only by him he reaches Brahman."
+
+The doubt arising thus, whether Vayu mentioned in the beginning is the Ativahika or Vayu mentioned at the end or whether the Ativahika is the Chief (Vayu), the specific attribute (the Lord of Vidyut) given to Vayu mentioned later on forces the conclusion that the earlier Vayu is only the Ativahika, (and not the chief Vayu). Accordingly the Brahma Tarka says; "He that has departed from his body first goes to Light only, then to the son of (the chief) Vayu who is Ativahika by name, then to the Day, to the bright (first) half of the month, to the Northern progress, to the Year, to Lightning, to Varuna, to Prajapati, to the Sun, to the Moon, to Vaisvanara, to Indra, to Dhruva, to (the goddess) Bharati and then to the chief Vayu in due order, and by him (Vayu) he reaches (is led to the presence of) the Lord of lords."
+</details>
+
+<details><summary>त्रिविक्रमपण्डिताचार्यः (तत्त्वप्रदीपः)</summary>
+
+उभयव्यामोहात्तत्सिद्धेः ॥
+
+स वायुमागच्छतीति प्रथममुच्यते । उत्क्रान्तो विद्वान्परमभिगच्छन्विद्युतमेवान्तत उपगच्छति द्यौर्वाव विद्युत्तत्पतिं वायुमुपगम्य तेनैव ब्रह्म गच्छतीत्यन्तेऽपि वायुगमनश्रुतेः पूर्वोक्त आतिवाहिकः परो वेति व्यामोहे उत्तरे दिवस्पतिरिति विशेषणात्पूर्वत्राऽतिवाहिकस्यैव सिद्धेः ॥
+
+ब्रह्मतर्के च-- उत्क्रान्तस्तु शरीरात्स्वाद्गच्छत्यर्चिषमेव तु । ततो हि वायोः पुत्रं च योऽसौ नाम्नाऽऽतिवाहिकः ॥
+
+ततोऽहः पूर्वपक्षं चाप्युदक्यसंवत्सरं तथा ।
+तटितं वरुणं चैव प्रजापं सूर्यमेव च ॥
+
+सोमं वैश्वानरं चेन्द्रं ध्रुवं देवीं दिवं तथा ।
+ततो वायुं परं प्राप्य तेनैति पुरुषोत्तममिति ॥
+
+॥ इत्यातिवाहिकाधिकरणम् ॥ ४ ॥
+
+"संवत्सरात्तटितमगच्छति तटितः प्रजापतिलोकमि "ति गौपवनश्रुतौ । तत्रानुक्तित उक्तेर्बलवत्त्वादुभयश्रुत्यनुग्रहयोगाच्च संवत्सरादित्ययोरन्तराले प्रजापतेर्गम्यत्वमविचारेणैव सिद्धम् । तयोश्च श्रुत्योरेकैकस्यामेकैकस्य गम्यत्वोक्तेः कतरस्य प्राथम्यमिति विचार्यते । वरुणस्येति प्राप्तम्। "विद्युद्वै विद्युत्य वृष्टिमनुप्रविशती "ति श्रुतेः । वृष्टेश्च जलात्मकत्वेन वरुणसम्बन्धित्वात् तटितस्तल्लोकस्थत्वोपपत्तेः पृथग्गम्यत्वाभावादित्यत आह--तत्र तटितो वरुणं गच्छतीत्यादि । अयमर्थः । संवत्सरलोकात्तटिल्लोकं गच्छति तस्माद्वरुणलोकं , तटिल्लोकेन वरुणलोकस्य तदुपरिस्थत्वेन सम्बद्धत्वश्रुतेः ॥ ॥ छ ॥
+
+इति तटिदधिकरणम् ननु द्यौर्वाव विद्युत्तत्पतिं वायुमुपगम्य तेनैव परमभिगच्छती "ति श्रुतेरुपरि च
+</details>
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+सप्तम्यर्थे पञ्चमी । उभयव्यामोहात् पूर्वोक्तवायुरातिवाहिको मुख्यो वा उत्तरोक्तवायुरातिवाहिको मुख्यो वेति सन्देहे । तत्सिद्धेः तेन सिवस्पतित्वविशेषणेन तस्य उत्तरोक्तस्य वायोर्मुख्यत्वसिद्धः नानिर्णय इत्यर्थः ।
+
+॥ ५ ॥ वैद्युताधिकरणम् ॥
+</details>

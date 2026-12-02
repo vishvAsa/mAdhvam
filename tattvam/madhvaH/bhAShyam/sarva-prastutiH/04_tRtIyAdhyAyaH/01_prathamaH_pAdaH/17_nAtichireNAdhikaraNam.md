@@ -17,6 +17,15 @@ title = "१७ नातिचिरेणाधिकरणम्"
 
 मातुः शरीरमाप्नोति पर्यटन्यत्र तत्र च’ इति च नारदीये ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**(He enters a body), not very long after (starting from Svarga), (as it is) distinctly stated.**
+
+"Among them (those performing Karman), those who have performed good works soon obtain some good birth here (in this world)." (Ch. V. 10.7). From this definite (specific) statement, it is settled that not long after starting, he returns to a body. "He who has begun to descend will enter the mother's body (womb) before a year passes since starting, (though) wandering through different places." (Naradeeya Purana).
+
+"Those who return to this world after enjoying the good fruit of their works in Svarga are born here as rice and barley, herbs and trees, seasamum and beans." (Ch. V. 10. 6). From this text it appears that sacrifices and other duties are after all productive of only evil consequences. To remove this objection the Sutrakara says:
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 एवं तर्ह्याकाशादिषु बहुस्थानेषु प्रविश्य गमनादियता कालेन जायत इति विशेषा-श्रवणादतिचिरमप्येवं सञ्चरणमेव स्यादित्यत आह– नातिचिरेण विशेषात् ॥ तत् तेषां मध्ये, इह लोके संसारे, अभ्याशो ह यद् यथा योन्यापत्तौ कालतः सन्निकर्षो भवति तथा योनिमापद्यन्त इति विशेषश्रवणान्नातिचिरेणेमं लोकमाप्नोति ।
@@ -64,3 +73,11 @@ title = "१७ नातिचिरेणाधिकरणम्"
 पान्थ इति ॥ मार्गजनेत्यर्थः ॥ मध्येमार्गमिति ॥ मार्गस्य मध्य इत्यर्थः । पारे मध्ये षष्ठ्या वा । पारे मध्येशब्दौ षष्ठ्या वा समस्येते सोऽव्ययीभावः । पारेगङ्गायाः पारेगङ्गं मध्येगङ्गाया मध्ये गङ्गमित्युदाहरणम् । ननु भाष्ये सदाप्येवं स्यादित्यनुक्त्वा कल्पान्तमिति किमर्थमुक्तमित्यत आह ॥ कल्पावसान इति ॥ तथा च यावद्देवतापदं तावदेव तत्स्वाभाव्यापत्तिनिमित्तसुखमिति किमर्थ-मुक्तमिति भावः ॥ ॐ नातिचिरेण विशेषात् ॐ ॥ गर्भादिप्राप्तिरतिचिरेणातिबहुकालेन न भवति किन्त्वचिरेणैव । कुतः ? विशेषात् । तद्य इहेति विशेषश्रवणादित्यर्थः ॥ आगमनस्यैवेति ॥ न तु बहुस्थानगमनस्यापीत्येवकारार्थः । पर्यटन्यत्र तत्र चेति बहुस्थानगमनपूर्वकमचिरेणैव गमनस्योक्ते-रिति भावः ॥ आपेक्षिकेति ॥ तस्योत्तरकल्पापेक्षयेत्यर्थः ॥ इष्टत्वविरोध इति ॥ तत्र तत्रेत्युक्तरीत्येत्यर्थः ॥ कारणेति ॥ अदृष्टविशेषेत्यर्थः ॥ इष्टत्वस्यैव प्रयोजकत्वं न कारणस्येत्यङ्गीकारेऽतिप्रसङ्गमाह ॥ अन्यथेति ॥ दुःखाभावस्य सर्वेषामिष्टत्वादिति भावः ।
 
 ॥ इति नातिचिरेणाधिकरणम् ॥ १७ ॥
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+स्वगरन्निर्गतः कर्मी नातिचिरेण अचिरेणैव । भूमावागत्य ब्राह्मणादियोनिं प्राप्नोति । न चिरेण । कुतः विशेषात् "तस्य इहेति’ (छां.५-१०-७) विशेषवचनादित्यर्थः ।
+
+॥ १८ ॥ अन्याधिकरणम् ॥
+</details>
+

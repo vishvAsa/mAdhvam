@@ -15,6 +15,13 @@ title = "०६ कार्याधिकरणम्"
 
 यद्यपि ब्रह्मदृष्टिः स्याद्ब्रह्मलोकमवाप्नुयात्’ इत्यध्यात्मवचनात्तस्यैव गत्युपपत्तेः ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**Badari thinks that Vayu leads him (soul) to the effected Brahman (Chaturmukha), as the possibility of going to him (is seen from statements).**
+
+From the text, "He leads these to Brahman" Badari understands that Vayu leads them to the effected Brahman; for he thinks it reasonable that they reach only the effected Brahman, on the strength of such statements as the following in the Adhyatma: "Except the gods who can ever attain to the highest Brahman even if he have seen Brahman? (On the other hand) he is fit to attain to the world of Brahma."
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 एवं तावद्यथोक्तमार्गेण गतानां ब्रह्मविदां ब्रह्मगमनमस्तीत्युक्तम् । किं तद्गम्यमित्यधुना निरूप्यते । किं कार्यमवरं ब्रह्माथ कारणं परमिति ? तत्रैवं बादरिर्मन्यते । न तेषां सर्वेषां तदा परमेव प्राप्यं किन्तु कैश्चित्कार्यमेव गम्यमिति ॥
@@ -71,11 +78,23 @@ title = "०६ कार्याधिकरणम्"
 
 ॐ विशेषितत्वाच्च ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+कार्यं उत्पत्तिमच्चर्तुमुखाख्यं ब्रह्म । वायुर्गमयतीति स इति श्रुत्यर्थ इति बादरिराचार्यो मन्यते । कुतः अस्य चतुर्मुखस्यैव । गत्युपपत्तेः प्राप्यत्वोपपत्तेरित्यर्थः ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॐ विशेषितत्वाच्च ॐ ॥ ८ ॥
 
 ‘यदि ह वाव परमभिपश्यति प्राप्नोति ब्रह्माणं चतुर्मुखं प्राप्नोति ब्रह्माणं चतुर्मुखम्’ इति कौषारवश्रुतौ ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**And on account of that being specified.**
+
+"Though he may see the highest Lord, he reaches Brahma the four-faced, he reaches Brahma the four-faced." Thus it is specified in the Kausharava Sruti.
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -105,11 +124,30 @@ title = "०६ कार्याधिकरणम्"
 
 ॐ सामीप्यात्तु तद्व्यपदेशः ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+यदीति (कौषारव) श्रुतौ प्राप्तव्यब्रह्मणश्चर्तुर्मुखपदेन विशेषितत्वाच्चोक्तं युक्तमित्यर्थः ।
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : एवं मार्गं विचार्य गम्यमत्र निरूप्यते । कार्यगुत्पत्तिमत् । ब्रह्मेत्यन्वेति । "स एनान् ब्रह्मे" ति श्रुतौ कार्यं ब्रह्म चतुर्मुखाख्यमेव वायुर्नयतीति बादरिरमन्यते । ब्रह्मशब्दस्येशे मुख्यत्वात्कथमेवमित्यत उक्तम् । अस्येति । "तथापि प्रकृतेर्बंधो ब्रह्मणा सह भिवत" इत्युक्त्या चतुर्मुखमुक्तिपर्यंतं बंधस्य संततत्वेन ततोऽर्वागस्यैव कार्यस्यैव गत्युपपत्तिरित्यर्थः । बद्धत्वेन परप्राप्त्ययोगरूपयुक्तिबलाद् ब्रह्मश्रुतेरमुख्यार्थत्वमिति भावः ॥ विशेषश्रुतिबलाच्चामुख्यार्थत्वमित्याह । तंत्र : "यदि ह वा व परमभिपश्यति प्राप्नोति ब्रह्माणं चतुर्मुखमि" ति श्रुतौ चतुर्मुखत्वेन ब्रह्मणो विशेषितत्वाच्च कार्यमेव ब्रह्मपदार्थ इत्यर्थः ॥ "ब्रह्मविदाप्नोति परमि"ति ज्ञानिनः परप्राप्युक्तेः कथं कार्यमित्यत आह । तंत्र : तुरेव । ज्ञानिनः परप्राप्तिव्यपदेशः परप्राप्तेः कालतः सामीप्यादेव हेतोर्न तु कार्यस्याप्राप्यत्वान् परस्य प्रथमप्राप्यत्वादित्यर्थः । तद्व्यपदेशस्त्विइत्यन्वितः सन् "ब्रह्मविदि" ति श्रुतिगतिसूचनार्थो वा तुशब्दः ॥ सामीप्यादिति कोऽर्थः । लयाद्वार्गुत लय एव वा । नाऽऽसह्यः । बद्धत्वरूपप्रागुक्तयुक्तिसाम्यात् । नांत्यः । मानाभावादित्यत आह ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ सामीप्यात्तु तद्व्यपदेशः ॐ ॥ ९ ॥
 
 ‘ब्रह्मविदाप्नोति परम्’ इति तद्व्यपदेशस्तु समीपत एव परमपि प्राप्नोतीत्येतदर्थमेव ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**But the statement declaring (the attainment to Brahman) proceeds only from proximity to that.**
+
+But such statements as "He who knows Brahman reaches the highest Brahman (Tait. II-1)" only intend that ere long he would certainly reach the highest Brahman; (while in the first instance the departed reaches only the effected Brahman).
+
+(If so), when?
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -185,6 +223,11 @@ title = "०६ कार्याधिकरणम्"
 
 ॐ स्मृतेश्च ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+यतस्तद्वयपदेशः "ब्रह्मवित्’ इति (तै.२-१) परब्रह्मप्राप्तिश्रुतिः । सामीप्यात् चतुर्मुखं प्राप्याचिरेण परं प्राप्नोतीति कालसामीप्यादेव । तदनुसृत्यैव प्रवर्तते । अतो न तद्विरोध इत्यर्थः ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ स्मृतेश्च ॐ ॥ ११ ॥
@@ -192,6 +235,13 @@ title = "०६ कार्याधिकरणम्"
 ‘ब्रह्मणा सह ते सर्वे सम्प्राप्ते प्रतिसञ्चरे ।
 
 परस्यान्ते परात्मानः प्रविशन्ति परं पदम्’ ॥ इति ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**Also (as seen) from Smriti.**
+
+The Smriti says: "At the end of Brahma's age of hundred years, when the dissolution of all effect takes place, they all (having in the mean time been plunged in deep meditation) go to the highest Brahman, together with Brahma."
+</details>
 
 ### ***तत्त्वप्रकाशिका***
 
@@ -225,11 +275,23 @@ title = "०६ कार्याधिकरणम्"
 
 ॐ परं जैमिनिर्मुख्यत्वात् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+ब्रहम्णेति स्मृतेर्विद्यमानत्वाच्च ज्ञानी चतुर्मुखेन सह परं प्रापनोतीति सिध्यतीत्यर्थः ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ परं जैमिनिर्मुख्यत्वात् ॐ ॥ १२ ॥
 
 ब्रह्मशब्दस्य तत्रैव मुख्यत्वात्परमेव ब्रह्म गमयतीति जैमिनिर्मन्यते ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**Gaimini opines (that the soul is led to) the highest; for (the word Brahman in the text) primarily denotes Him.**
+
+As the word Brahman is primarily attached to Brahman only, it should be held that Vayu leads the soul to the highest Brahman only. Thus Gaimini thinks.
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -263,11 +325,27 @@ title = "०६ कार्याधिकरणम्"
 
 ॐ दर्शनाच्च ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+ज्ञानी परं ब्रह्मैव प्राप्नोति । न तु कार्यब्रह्म । कुतः मुख्यत्वात् ब्रह्मशब्दस्य परब्रह्मण्येव मुख्यत्वादिति जैमिनिराचार्यो मन्यत इत्यर्थः ।
+१३) ॐ दर्शनाच्च ॐ ॥
+ज्ञानी परं ब्रह्मैव गच्छति । कुतः तेन श्रवणादिभिः परब्रह्मण एव दृष्यत्वादित्यर्थः ।
+१४ ॐ न च कार्ये प्रतिपत्त्यभिसन्धिः ॐ ॥
+इतोऽपि ज्ञानिनः कार्यब्रह्मप्राप्तिरनुपन्ना । कुत; चो यतः । कायरे ब्रह्मणि विषये ज्ञानिनः प्रतिपत्त्यभिसन्धिः । प्रतिपविः उपास्ति; । अभिसन्धिः प्रप्नुवानीतीच्छा नास्ति । अत इत्यथर्ः ॥
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॥ १३ ॥
 
 दृष्टत्वाच्च परब्रह्मणः ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**And on account of the sight (of Brahman having been attained by the souls).**
+
+Further (Gaimini says) since Para Brahman is seen (by them, i.e., the souls), (it is but reasonable that they go to the highest Brahman).
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -314,6 +392,13 @@ title = "०६ कार्याधिकरणम्"
 ‘यदुपास्ते पुमाञ्जीवन्यत्प्राप्तुमभिवाञ्छति ।
 
 यच्च पश्यति तृप्तः संस्तत्प्राप्नोति मृतेरनु’ इति पाद्मे ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**Further (they had) neither the sight of, nor the purpose of going to, the effected Brahman.**
+
+Further Gaimini argues: "There was neither the sight of Brahma (the effected Brahman), nor the purpose such as "May I reach the effected Brahman." And the Padmapurana says, "Whatever the individual meditates on during life and wishes to reach and sees with perfect satisfaction, that he attains to after death."
+</details>
 
 ### ***तत्त्वप्रकाशिका***
 
@@ -370,6 +455,15 @@ title = "०६ कार्याधिकरणम्"
 ब्रह्मणा सह सम्प्राप्ते संहारे परमं पदम्’ इति गारुडवचनात् ।
 
 उभयत्रोक्तदोषाच्चाप्रतीकालम्बनान्परं नयति । ‘स यथाकामो भवति तत्क्रतुर्भवति यत्क्रतु-र्भवति तत्कर्म कुरुते यत्कर्म कुरुते तदभिसम्पद्यते’ इति श्रुतेश्च । अत्र कर्मोपासनमेव । अन्यान्कार्यं नयतीति भगवन्मतम् ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**Badarayana states that the text means that Vayu leads the Apratikalambanas to the highest Lord and the rest to the effected Brahman; for (otherwise, i.e., if either of the aforesaid views be absolutely taken, the objections stated would stand (unanswered); and (on account of the scriptural passage containing the word) 'Tatkratu' (declaring the Lord's love of order).**
+
+"The body is called the symbol and those who obtain sight of Brahman only within it, but at no time of the pervading Brahman, are called Pratikalambanas (those that are fit to see Brahman only within the symbol). Those that do not require (the medium of) symbols are only a hundred of the gods, a hundred of the Rishis, a hundred of the Kings, a hundred of the Gandharvas. And these are invested with special offices, and are capable of seeing Brahman everywhere; and the rest are never for it. But by endeavouring after what one is not eligible for, even that which is previously attained would be lost. Those that do not depend upon the symbol for perception (sight) directly go to Brahman; the rest having obtained the sight within their own body go to the world of Brahma; and during dissolution they go to the highest Brahman, only along with Brahma." From this passage in the Garudapurana and from the force of the objections to taking absolutely either of the views (advanced by Badari and Gaimini, it is clear that the text under question evidently means that Vayu, the Lord of Vidyut) leads Apratikalambanas (the gods) to Brahman directly.
+
+(Further it cannot be said that the released may go to either as they choose; for the Lord is a lover of order). Accordingly Sruti says; "What he (the Lord) wills, the soul too desires; what the soul thinks to do, he resolves to do; what he sets his mind upon, he works for; thence he directly attains to it." (Bri. VI. 4.5). Here the work is the work of meditation. That Vayu leads the others, (i.e., whose sight of Brahman is confined to their symbol or body) to the effected Brahman, is the opinion of the glorious Vyasa.
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -448,3 +542,97 @@ title = "०६ कार्याधिकरणम्"
 
 
 [Load More](javaऽcriptःvoid(0))
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+वायुरप्रतीकालम्बनान् व्याप्तोपासकानधिकारिणः नयति परं ब्रह्म गमयति । अन्यान् प्रतीकालम्बनान् प्रतीकशब्दितदेहान्त उपासकान् कार्यब्रह्म नयतीति ""स एनान्’ इति (छां.४-१५-६) श्रुत्यर्थ इति बादराणाचार्यो मन्यते । कुतः उभयथा च दोषात् । एनां व्यवस्थामनङ्गीकृत्य सर्वेषां एकैकप्राप्त्यङ्गीकारे कार्यब्रह्मपरब्रह्मप्राप्त्यङ्गीकारे कार्यब्रह्मपरब्रह्मप्राप्तिपक्षद्वयोक्तदोषप्राप्तेः । ननु यत्प्राप्तुमभिवाञ्छिति तत्प्राप्नोतीति (पाद्म) वचनात्तत्तदिच्छामात्रेण तत्तत्प्राप्तिसम्भवान्नोक्तव्यवस्थाङ्गीकार्येत्यत आह । तत्क्रतुश्चेति । अनेन स यथा कामो भवति तत्क्रतुः भवतीत्यादि (बृ.६-४-५) श्रुतिः गृह्यते । चशब्दो यत इत्यथरे । यतः स यथेति श्रुतिः तत्तत्प्राप्तीच्छामात्रेण तत्तत्प्राप्तिं प्रतिषिध्य तज्ज्ञानोपासनापरोक्षैरेव तत्प्राप्तिं वक्ति । अतस्तत्तदिच्छामात्रेणैव न तत्प्राप्तिः यज्यते इत्यर्थः ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : प्रतीकं देहः उपलक्षणमेतत् । तत्रैव देहादावेव ब्रह्म पश्यंतः प्रतीकालंबना- स्तदन्ये अप्रतीकालंबनाः व्यामतया ब्रह्म पश्यंत इत्यर्थः । तान्परं नयति न तु सर्वान् अन्यानेव च कार्यमिति श्रुत्यर्थ इति बादरायणो मन्यते । कुतः । उभयथा च दोषात् । कांश्चित्कार्यं कांश्चित्परमित्यनंगीकृत्य सर्वान् कार्यमेव नयति न परम् । परमेव न कार्यमित्यंगीकारे दोषसत्वादित्यर्थः । आवे ब्रह्मशब्दस्य तत्रा मुख्यत्वं तद्दर्शनं तत्रैवोपास्यादिसत्त्वमिति परप्राप्तिपक्षे यत्साधकमुक्तं तदयुक्तं स्यात् । अन्त्ये कार्यस्यैव गम्यत्वोपपत्ति "ब्रह्माणं चतुर्मुखमि"ति "विशेषितत्वमि"त्यादि यत्कार्यप्राप्तिपक्षे साधकमुक्तं तदयुक्तं स्यादिति भावः । उभयप्राप्तिपक्षे दोषद्वयापातद्दृत्येतत्टीकायामेव परिहृतम् । "यत्प्राप्तुमभिवांछति तत्प्राप्नोति"ति वचनादिच्छानुसारेण किं तयोः प्राप्तिरित्यत उक्तं तत्क्रतुश्चेति । श्रुतिग्रहणमेतत् । "स यथाकामो भवति तत्क्रतुर्भवति यत्क्रतुर्भवति तत्कर्म कुरुते यत्कर्म कुरुते तदभिसंपद्यते" इति श्रुत्यर्थतोऽतो नेच्छानुसारेण तत्प्राप्तिः किं तु केनचिंत्क्रमेणेत्यर्थः । अत्र श्रुतौ यत्प्राप्तीच्छा तद्ज्ञानोपासनापरोक्षेरेव तत्प्राप्तेरुक्त्वादिति भावः । कांश्चिदिति वाच्ये अप्रतीकेत्याद्युक्तिः क्रमेपि न सौकर्यक्रमेणोभयप्राप्तिः "सप्रतीकाश्चतुर्मुखमप्रतीका: परमुहैते
+</details>
+
+## ॐ कार्यात्यये तदध्यक्षेण सहातः परमभिधानात् ॐ
+
+## **सूत्रभाष्यम्**
+
+॥ ॐ कार्यात्यये तदध्यक्षेण सहातः परमभिधानात् ॐ॥ १०॥
+
+‘ते ह ब्रह्माणमभिसम्पद्य यदैतद्विलीयतेथ सह ब्रह्मणा परमभिगच्छन्ति' इति सौपर्णश्रुतेर्महाप्रलये तदध्यक्षेण ब्रह्मणा सह गच्छन्ति ।।10।।
+
+<details><summary>Subba Rau (English)</summary>
+
+**On the dissolution of all the effected (world), along with the Lord of that (effected world) and from him the soul reaches Para (i.e., Brahman) that is higher than the Four-faced, (as seen) from declaration (to that effect).**
+
+From the Sauparna Sruti, "They indeed reach Brahma, and, as soon as this (effected world) passes away, go along with Brahma to the highest Lord," it is clearly seen that at the final dissolution of the world the souls along with Brahma the lord of the effected world go to Him.
+</details>
+
+<details><summary>त्रिविक्रमपण्डिताचार्यः (तत्त्वप्रदीपः)</summary>
+
+कार्यात्यये तदध्यक्षेण सहातः परमभिधानात् ॥
+
+ते ह ब्रह्माणमभिसम्पद्य यदैतद्विलीयतेऽथ सह ब्रह्मणा परमभि गच्छतीति सौपर्णश्रुतेर्महाप्रलये तदध्यक्षेण ब्रह्मणा सह गच्छति ॥
+
+’ दिवस्पतिरि ’ ति विशेषणं च तस्यैव स्यात् । "द्यौर्वाव विद्युत्तत्पतिं वायुमुपगम्य तेनैव ब्रह्म गच्छती "ति श्रुतेः । विद्युत्पतिना वायुनैवेति न श्रीरपि पृथग्गन्तव्येत्यर्थः ॥ छ ॥
+
+इति वैद्युताधिकरणम् कार्यं बादरिरस्य गत्युपपत्तेः ॥ एवं तावद्यथोक्तमार्गेण गतानां ब्रह्मविदां ब्रह्मगमनमस्तीत्युक्तम् । किं तद्गम्यमित्यधुना निरुप्यते । किं कार्यमवरं ब्रह्माथ कारणं परमिति ? तत्रैवं बादरिर्मन्यते । न तेषां सर्वेषां तदा परमेव प्राप्यं किन्तु कैश्चित्कार्यमेव गम्यमिति ॥ छ ॥
+
+तर्हि वायुमेव प्राप्य तिष्ठन्तु ते नोचेत्परं ब्रह्मेति च नाऽशङकनीयमित्याह--विशेषितत्वाच्च ॥ "यदि ह वाव परमभिपश्यति प्राप्नोति ब्रह्माणं चतुर्मुखमि "त्यादिविशेषितत्वाच्च । अतः परब्रह्मदर्शिनः कथमवरब्रह्मणि स्थितिरिति च संशयोऽनुपपन्नः , प्रमाणप्रसिद्धेः ॥ ॥ छ ॥
+
+तर्हि ब्रह्मविदां सामान्यतः परप्राप्तिकथनं कथमित्यत आह--सामीप्यात्तु तद्व्यपदेशः ॥
+
+समीपत १ इति कालतः ॥ ॥ छ ॥
+</details>
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+कायरत्यये महाप्रलये । तदध्यक्षेण सह कार्यस्वामिना चतुर्मुखेन सह । अतः चतुर्मुखात् । परं उत्तमं ब्रह्म । ज्ञानी गच्छति । अभिधानात् तथा श्रुतेरित्यर्थः ।
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : कार्याणामत्यये नाशरूपप्रलये तद्ध्यक्षेण कार्याणां स्वामिना चतुर्मुखेन सह अतः चतुर्मुखात्परं ब्रह्म ज्ञानी गच्छति । कुतः । "ते हि ब्रह्माणमभिप्य यदैतद्विलीयंतेऽथ सह ब्रह्मणा परमभिगच्छंती" ति श्रुतौ तथाभिधानादित्यर्थः । कार्येत्याबुक्तिलेयस्तरूपोक्त्यर्था । तद्ध्यक्षेणेत्युक्तिरीशनियोगात्तस्य कार्याधिकृतत्वेन तदपगमे तस्यापीशाप्राप्तिर्भवतीति सूचयितुम् ॥ इतश्चैवमित्याह । तंत्र : "ब्रह्मणा सह ते सर्वे संप्राप्ते प्रतिसंचरे । परस्यांते परात्मानः प्रविशंति परं पदमि"ति स्मृतेश्च "कार्यात्यय" इत्युक्त एवार्थो ज्ञायत इत्यर्थः ॥ प्राप्ये पक्षांतरमाह । तंत्र : "स एनान् ब्रह्मे" ति श्रुतौ परं ब्रह्म वायुर्गमयति न कार्यमित्यर्थ इति जैमिनिमन्यते । कुतः । ब्रह्मशब्दस्य तत्र मुख्यत्वादित्यर्थः ॥ मुख्यत्वे तदनुपपत्तिः प्रागुक्तेत्यत आह । तंत्र : परस्येत्यनुवर्त्यम् । श्रवणादिसाधनैरपरोक्षतया परस्यैव ब्रह्मणो दर्शनाच्चास्य तदभावायुक्त एवात्र मुख्यार्थस्वीकार इत्यर्थः ॥ इतश्चैवमित्याह । तंत्र : प्रतिपत्तिरुपास्तित्सहितोऽभिसंधिरिच्छा प्रतिपत्त्यभिसंधिः । कार्ये ब्रह्मणि प्रतिपत्तिः कार्यं प्रापुवानीत्यभिसंधिश्च नास्ति यतोऽतश्च परमेव प्राप्यं न कार्यमित्यर्थः । हेतुसमुच्चये चः ॥ एवं बादरिजैमिनिमतभेदोक्त्या विरुद्धवद्प्रतीयमानानां कार्यपरगतिविषयश्रुतिस्मृतीनां विरोधं परिहरन् विषयभागसत्तां सूचयित्वोभयत्र च गंवृणां सहेतुकं विभागज्ञापनाय स्वमतमाह ।
+</details>
+
+## ॐ विशेषं च दर्शयति ॐ
+
+## **सूत्रभाष्यम्**
+
+॥ ॐ विशेषं च दर्शयति ॐ॥ १६॥
+
+‘अन्तप्रकाशा बहिःप्रकाशाः सर्वप्रकाशाः । देवा वाव सर्वप्रकाशाः ऋषयोन्तःप्रकाशाः मानुषाः एव बहिःप्रकाशाः' इति चतुर्वेदशिखायाम् ।।16।।  
+।। इति कार्याधिकरणम् ।।6।।  
+इति श्रीमदानन्दतीर्थभगवत्पादाचार्यविरचिते ब्रह्मसूत्रभाष्ये चतुर्थाध्यायस्य तृतीयः पादः ।।  
+******************************
+
+<details><summary>Subba Rau (English)</summary>
+
+**And the Sruti shows the distinction (among the wise) or the eligible.**
+
+The difference among the wise is declared in the Chaturveda Sikha thus: "The wise are of three classes, those to whom Brahman shines (reveals Himself) within, those to whom Brahman shines without and those to whom Brahman shines everywhere. The gods indeed are those who see Brahman everywhere; the Rishis within their self; and men only are those who see Brahman without their self (in symbols, etc.)." Hence Badarayana's interpretation of the text, "He leads them to Brahman" becomes acceptable.
+</details>
+
+<details><summary>त्रिविक्रमपण्डिताचार्यः (तत्त्वप्रदीपः)</summary>
+
+विशेषं च दर्शयति ॥
+
+अन्तःप्रकाशा बहिःप्रकाशाः सर्वप्रकाशाः । देवा वाव सर्वप्रकाशा ऋषयोऽन्तः प्रकाशा मानुषा एव बहिःप्रकाशा इति चतुर्वेदशिखायाम् ॥
+
+॥ इति कार्यप्राप्त्यधिकरणम् ॥ ६ ॥
+
+इति श्रीमदानन्दतीर्थभगवत्पादविरचिते श्रीमद्ब्रह्मसूत्रभाष्ये चतुर्थाध्याये तृतीयः पादः ॥ ४ ॥ ३ ॥
+
+साधनमुक्तं "ऋते देवान्परं ब्रह्म कः पुमान्प्राप्नुयात्क्वचिदि "त्यादेः तस्यैव गम्यत्वोपपत्तिः , "प्राप्नोति ब्रह्माणं चतुर्मुखमि "ति विशेषणं च , तदेव दूषणं स्यात् । तद्विरोधात्कैश्चित्परस्य गम्यत्वानङ्गीकारे ब्रह्मशब्दस्य तत्रैव मुख्यतो वृत्तिः , दृष्टिश्च , परब्रह्मणोऽन्यत्र विशेषोपास्त्यभावः, प्राप्त्यभिसन्ध्यभावश्च , यत्साधनमुक्तं तदेव दूषणं भवति । सर्वेषां कार्यप्राप्तौ जैमिन्युक्तदोषात्परप्राप्तौ बादर्युक्तदोषाच्च विभागे सिद्धेऽयं सुविवेकः । अप्रतीकालम्बनान्परं नयति भगवान्विद्युत्पतिः प्रतीकालम्बनान्कार्यं नयतीत्युभयतोऽपि स एव नेतेत्यर्थः । अतः प्रतीकालम्बनानां कार्यब्रह्मणि प्रतिपत्त्यभिसन्धिविशेषौ कार्याविति लभ्यते । तत्र कञ्चित्कालं स्थितिर्यथा स्याद्यद्राहित्यात्तत्प्राप्त्यभाव उपन्यस्तः । उक्तं हि प्राप्यमात्राणामप्यनुस्मर्तव्यत्वम् । "ऋते देवान्परं ब्रह्म कः पुमान्प्राप्नुयात्क्वचिदि "--त्युदाहरन्बादरिश्च न सर्वेषां कार्यब्रह्मप्राप्तिं मन्यत इति गम्यते । ’ क्रतुः ’ निश्चयज्ञानम् ॥ ॥ छ ॥
+
+इति कार्यप्राप्त्यधिकरणम् इति तत्वदीपिकायां चतुर्थाध्यायस्य तृतीयः पादः
+</details>
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+चो यतः अन्तः प्रकाशा इति (चतुर्वेदशि) श्रुति; केचनाप्रतीकालम्बनाः केचन प्रतीकालम्बना इति विशेषं भेदं दर्शयति प्रतिपादयति । तस्माच्चोक्तं युक्तमित्यर्थः ॥
+
+इति श्रीजगन्नाथयतिकृतायां सूत्रदीपिकायां चतुर्थाध्यायस्य तृतीयः पादः ।
+
+॥ सम्पद्याधिकरणम् ॥
+</details>

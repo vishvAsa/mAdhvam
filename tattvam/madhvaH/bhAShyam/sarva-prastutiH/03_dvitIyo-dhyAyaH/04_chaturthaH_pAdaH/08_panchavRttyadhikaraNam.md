@@ -15,6 +15,15 @@ title = "०८ पञ्चवृत्त्यधिकरणम्"
 
 ॥ इति पञ्चवृत्त्यधिकरणम् ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**The Chief of breaths is, like the mind, said to have five forms (five-fold function as well as five functionaries).**
+
+The Kaundinya Sruti says: "Now this body lives (lit. proceeds) by the author of five-fold function; Prana is indeed (the author of) five functions (forms); as Prana, Apana, Vyana, Udana, Samana, and from them indeed these (five functionaries) five servants are produced ; from Prana indeed Prana ; from Apana, Apana ; from Vyana, Vyana ; from Udana, Udana ; and from Samana too, Samana. Just as the mind is spoken of in five aspects as Manas, Budhi, Ahankara, Chitta and Chetana, (sensation, perception, self-consciousness, memory, and comprehension or judgment), and from these five functions five servants (or organs) spring ; from Manas springs Manas ; from Budhi, Budhi ; from Ahankara, Ahankara ; from Chitta, Chitta ; and from Chetana too, Chetana ; so (are the five Pranas)."
+
+“It is Prana that is underneath ; Prana is overhead ; Prana is in the middle ; Prana is on all sides ; Prana indeed is all this (i.e., is the cause of all this).” Thus pervasion seems to be predicated of Prana (the Chief). “Just because Prana stands pervading all the world, the whole world is sustained (in position) ; otherwise, (i.e., if he did not pervade it), who (else) could support it ?” Thus a reason also is given in the Vayuprokta. But the Sautrayana Sruti says : “By the minute one this is created, by the minute one this is upheld, into the minute one it becomes absorbed ; Prana indeed is the minute one and by the Pranas indeed all this, (creation, etc.), proceeds.” Hence the Sutrakara says :
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 ‘यद्वै प्राणिति स प्राणः यदपानिति सोऽपान’ इत्यादिश्रुतिः । ‘ऊर्ध्वं प्राणमुन्नमयत्यपानं प्रत्यगस्यति’ इति च । व्यानो वीर्यवत्कर्महेतुः, उदान उत्क्रान्तिहेतुः, समानः सर्वाङ्गेषु रसनायकः ।
@@ -98,3 +107,11 @@ title = "०८ पञ्चवृत्त्यधिकरणम्"
 प्राणादीति ॥ प्राणापानादीत्यर्थः ॥ मुख्यप्राणप्रसङ्गेति ॥ तेषां वक्ष्यमाणरीत्या तत्सम्बन्धित्वादिति भावः ॥ शेष इति ॥ क्रमेणेति शेषः ॥ कर्मकारित्वादिति ॥ तेषां कर्माणि च ‘प्राणापानाविडयां च पिङ्गलायां च वर्ततः । व्यानः सन्धिषु सर्वत्र उदानो ब्रह्मनाडिगः । सर्वत्रैव समानस्तु समं चरति सर्वश’’ इति भारतवचनाज्ज्ञेयानि । प्राणाज्ञया कर्मकारित्वे श्रुतिमाह ॥ तथा च श्रुतिरिति ॥ एष मुख्यप्राण इतरान् प्राणानपानादीन् पृथक् स्वस्वकार्यकरणायोक्तस्थानेषु सन्निधत्ते संस्थापयतीत्यर्थः ॥ व्यक्तसद्गुणत्वादिति ॥ व्यक्ताः सन्तो गुणा वक्ष्यमाणश्रुत्युक्ता येषां ते तथा तेषां भावस्तत्त्वं तस्मादित्यर्थः । व्यक्तसद्गुणत्वे श्रुतिमाह ॥ पायूपस्थेति ॥ अपानमपानः पायूपस्थे गुदगुह्येन्द्रिययोर्मलादेरपनयनेन गुणेनापाननामा सन् प्रतिष्ठते मुखनासिकाभ्यां सह चक्षुः श्रोत्रे मुखनासिका चक्षुः श्रोत्रेषु प्राणश्वासादिप्रणयनात् प्राणनामा स्वयमवतिष्ठते । समानस्तु मध्ये प्राणापानयोर्मध्ये नाभिदेशे प्रतितिष्ठति हि यस्मादेषः समानः हुतं भुक्तमन्नं समं यथा स्यात्तथा शरीरावयवं प्रतिनयति अतः समाननामा तस्मादन्नसमीकरणादेताः सप्तज्ञानेन्द्रियवृत्तयो भवन्ति । अस्मिन् शरीरे द्वासप्ततिसहस्रसङ्ख्याका नाड्यः सन्ति । आसु नाडीषु व्यानश्चरति अथोदान एकया नाड्या सुषुम्नयोर्ध्वगतिश्चरति सर्वत्र चरन् जीवकृतपुण्येन निमित्तेन पुण्यफलं स्वर्गादिकं नयति पापेन निमित्तेन पापफलं निरयादि नयति बहिः पृथिव्यां याधारिका व्यानाख्या देवता सैषा पुरुषस्यापानन्देहे विद्यमानमपानवायुमवष्टभ्य धृत्वान्तराशरीरान्तर्वर्तत इत्यर्थः । उभयं दासत्वं स्वरूपं विकल्पो द्वैरूप्यम् । मुख्यप्राणः पञ्चवृत्तिः प्राणादिपञ्चस्वरूपवानुपलक्षणमेतत् प्राणादि पञ्चदासवांश्च कुतः मनोवद् यथामनोमनआदीन्द्रियरूपवत् तज्जन्यमनआदिवृत्तिपञ्चकवच्च तथा मुख्यप्राणोऽपि वर्गद्वयवानिति अथ पञ्चवृत्त्येति श्रुतौ व्यपदिश्यते यतोऽत इत्यर्थ एतद्वर्गद्वयवत्वम् ॥ चेतसो व्याप्तिरिति ॥ ‘बहुस्मरणशक्तिरित्यर्थः । बहुस्मरणशक्तिश्च चेतनेत्यभिधीयत’ इत्युक्तेस् तत्रैव श्रुतिमाह ॥ अशेषेति ॥ अतिबह्वित्यर्थः । ननु पायूपस्थेऽपानमिति सद्गुणत्वप्रतिपादक-श्रुतेर्मुख्यप्राणस्वरूपविषयत्वाङ्गीकारेण वोपपत्तौ सद्गुणद्वैविध्यकल्पनं किमर्थमित्यत आह ॥ दासानुपक्रम्येति ॥ इतरान् प्राणान् पृथक् पृथगेव सन्निधत्त इति दासानुपक्रम्य तदनन्तरमेवापान-मित्यादिना सद्गुणोक्तेरित्यर्थः ।
 
 ॥ इति पञ्चवृत्यधिकरणम् ॥
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+मनोवत् मनस इव । यथा मनस; मनोबुध्यहंकारचित्तचेतनाख्यपञ्चप्रारोपेतत्वं तथा मुख्यप्राणोऽपि पञ्चवृत्तिः प्राणापानादिपञ्चरूपवान् । कुतः यस्माथ् अथ पञ्चवृत्त्येति (कौण्डिण्य) श्रुतौ तथा व्यपदिश्यते प्रतिपाद्यते । तस्मादित्यर्थः ॥
+
+। अण्वधिकरणम् ॥
+</details>
+

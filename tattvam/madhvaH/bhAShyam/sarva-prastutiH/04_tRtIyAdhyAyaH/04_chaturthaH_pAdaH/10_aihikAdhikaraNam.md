@@ -29,6 +29,13 @@ title = "१० ऐहिकाधिकरणम्"
 
 एषा सेवेति सम्प्रोक्ता यथा तद्दर्शनं भवेत्’ इति बृहत्संहितायाम् ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**The seeing (or revelation) of Brahman may occur during the very life in which the means are completely accomplished if there be no obstruction; for that is seen from the Sruti.**
+
+The hearing (study), etc. conveyed by the following text are laid down as the means of direct knowledge: "Verily Atman is to be seen, to be heard, to be thought and to be meditated on;" and that, perception or sight, may rise in this very life when hearing, etc., are accomplished, provided there is no obstruction of the Karma that has begun to bear its fruits. This is seen from the Sauparna Sruti: "Having studied scripture for the knowledge of Atman, and having thought and meditated on Him, it is possible that the sight of the Supreme is obtained in this very life, provided that the Prarabdhakarma does not stand as obstruction; if it does, only having fallen upon some other life, he shall, by pursuing the same means (to the necessary extent), see the Lord." The Brihat Samhita has the following: "Undoubtedly endeavours must be made to that extent to which they are necessary for breaking open the prison of sins brought on by the bodily existence which has no beginning; for everybody must travel the whole distance (which separates him from the destination) before he can reach it; and the perception of the Lord would only rise when the exertion is complete either in this or in another life. By exertion here is meant the study of Scripture, confirming what is studied by reasoning and deep meditation, as well as devotion to the Supreme Lord and to the preceptor and the worship, &c. of Hari; (only) by such endeavours the sight of the Lord is obtained."
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 एवमुक्तसामर्थ्यं भगवद्दर्शनमैहिकफलं वदिष्यंस्तत्स्वयं च श्रवणादेः फलं सदैहिकमेवेति साधयति– ऐहिकमप्रस्तुतप्रतिबन्धे तद्दर्शनात् ॥ अमृतत्वकामया मैत्रेय्या विषयव्यावृत्तचित्तया परिपृष्टः परितुष्टो याज्ञवल्क््यस्तां प्रति ‘आत्मा वा ओ द्रष्टव्य’ इत्याह । अमृतत्वमिष्यते चेद्भवत्या परमात्मा द्रष्टव्य इत्यर्थः । दर्शनं केन स्यादित्यकाङ्क्षायां तदर्थं श्रवणादि विधत्त श्रोतव्य इत्यादिना । तच्च दृष्टफलं प्रारब्धकर्मणोऽप्रतिबन्धकत्वे । उक्तार्थे प्रमाणमाह– ‘श्रुत्वे’त्यादि ॥
@@ -83,3 +90,16 @@ title = "१० ऐहिकाधिकरणम्"
 ॐ ऐहिकमप्रस्तुतप्रतिबन्धे तद्दर्शनात् ॐ ॥ अप्रस्तुतप्रतिबन्धे प्रस्तुतेन प्रारब्धकर्मणा प्रतिबन्धाभावे ज्ञानमैहिकम् इह जन्मन्येव भवति, न चेज्जन्मान्तरे भवति, कुतस् तद्दर्शनात् तस्योक्तार्थस्य श्रुत्वाऽत्मानमिति श्रुतौ दर्शनादित्यर्थः । उक्तदोषः कारणाभावरूपः ।
 
 ॥ इति ऐहिकाधिकरणम् ॥ १० ॥
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+अप्रस्तुतप्रतिबन्धप्रस्तुतप्रतिबन्धशब्दोक्तप्रारब्धकर्माभावे । अपरोक्षज्ञानमैहिकं श्रवणादीनां सम्पूर्तिजन्मन्येव भवति । प्रतिबन्धे तु जन्मान्तरे भवति । कुतः तद्दर्शनात् "श्रुत्वा’ इति (सौपर्ण) श्रुतौ तथा प्रतिपादनादित्यर्थः ।
+
+॥ ११ ॥ मुक्तिफलाधिकरणम् ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : अत्र अपरोक्षसंगतपरोक्षज्ञानस्यातिगोप्यत्वं साध्यते । अनाविष्कुर्वन् सभाचत्वरादिष्वाविष्कारमकुर्वन् । उपदेशमित्यनुवर्त्य कुर्यादिति शेषः । कुतः । अन्वयात् उपपत्तेरित्यर्थः । आविष्कारेऽयोग्यानामपि ज्ञानप्राप्त्याऽनर्थप्राप्तिरूपयुक्तेरित्यर्थः । अन्वयादित्युक्तिरन्वीयते साध्येन संबध्यत इति युक्त्यर्थोमित्यं वक्तुमिति । १८४ ऐहिकाधिकरणम् तंत्र : अत्र ज्ञानस्य प्रतिबंधाभावे साधनसंपूर्तिजन्मन्येवोदयः साध्यते । इह जन्मनि भवमैहिकम् । ज्ञानमित्यस्ति । अप्रस्तुतप्रतिबन्धे प्रारब्धप्रतिबन्धामात्रे ज्ञानमैहिकं इह जन्मन्येव भवति न चेज्जन्मांतर इत्यर्थः । कुतः । तद्दर्शनात् । "श्रुत्वाऽऽत्मानं मतिपूर्वं ह्यापास्येहैव दृष्टिमि" ति श्रुतावुक्तार्थस्य दर्शनादित्यर्थः । १८५ मुक्तिफलाधिकरणम् तंत्र : अत्र ज्ञानस्य स्वोत्पत्तिजन्मांतरमेवाप्रतिबंधे मुक्त्यार्जकत्वं साध्यते । एवं ज्ञान इव मुक्तिफले अनियमः अप्रतिबंधे तद्देहानंतरमेव न चेद्देहांतरावसाने इत्येव । न तु ज्ञानोत्पत्तिजन्मांतरमेवेति नियम इत्यर्थः । ज्ञानोत्पत्तिजन्मनि मुक्त्यभावे कदापि नेति कुतो न कल्प्यते । प्रतिबंधकल्पना कुतः । तदवस्थाऽवधृतेः तस्मिन् ब्रह्माणि
+</details>
+

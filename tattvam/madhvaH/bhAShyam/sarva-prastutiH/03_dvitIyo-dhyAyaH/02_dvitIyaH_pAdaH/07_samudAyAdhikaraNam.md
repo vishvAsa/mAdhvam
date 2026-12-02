@@ -13,6 +13,13 @@ title = "०७ समुदायाधिकरणम्"
 
 समुदायस्यैकहेतुकत्वं न युज्यते । उभयहेतुकेऽप्यन्योऽन्याश्रयात्तदप्राप्तिः । अन्यथा सर्वदा समुदायसत्त्वं स्यात् ।
 
+<details><summary>Subba Rau (English)</summary>
+
+**Either when the aggregates are said to be caused by aggregates or when they are said to be caused by individual atoms, it (aggregation) would be impossible.**
+
+A single atom cannot, of course, make an aggregate. If it (an aggregate) be said to be the effect of atoms acting upon each other (or the effect of another aggregate), then, the fallacy of mutual dependence would result; consequently the formation of the aggregate would remain unexplained; or aggregates should always exist.
+</details>
+
 ### **सत्तर्कदीपावली**
 
 परमाण्वारम्भवादवत्परमाणुपुञ्जवादोऽप्यनुपपन्नः । तथा हि । परमाणुपुञ्जशब्दादिभेदः समुदाय-स्तावदेकपरमाणुहेतुकश्चेत्प््रालये समुदायस्याप्यविच्छेदः स्यात् । बहुपरमाणुहेतुकश्चेद्बहुसमुदाययो-र्भेदोऽङ्गीकृतः स्यात् । न च तथा सति बहुत्वैकत्वे समुदायस्य समुदायिभूतानां बहुत्वमिति समुदायहेतुकत्वं बहुत्वं किं न स्यादिति । अन्योन्याश्रयतया परमाणुपुञ्जवादोऽपास्तः स्यात् । तदाह ॥ परमाणुपुञ्जेत्यादिना ॥
@@ -67,11 +74,35 @@ title = "०७ समुदायाधिकरणम्"
 
 ॐ इतरेतरप्रत्ययत्वादिति चेन्नोत्पत्तिमात्रनिमित्तत्वात् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+यतः समुदाये परमाणुसमुदायेऽनेकत्वसंख्यारूपे मिलितानेकपरमाणुनिमित्तक्रेऽङ्गीकृते सत्यपि विरलानेकहेतुके
+
+वाऽङ्गीकृते सति । कुतः अन्योन्याश्रयादिदोषादिति शेषः । तदुपपादितं टीकायाम् । अतः परमाणुपुञ्च एव घटावयवीति बौद्धपक्षोऽपि न क्षम इत्यर्थः ॥
+
+१९) रꣳ इतरेतरप्रत्ययत्वादिति चेन्नोत्पत्तिमात्रनिमित्तत्वात् ॐ ॥
+ननु परमाणुपञ्चस्य सदा सत्त्वेऽपि नास्मत्पक्षे प्रलयानुपपत्तिः । कुतः तद्वयवहारादेरितरेतरप्रत्ययत्वात् । इदमिदं चेति परमाणुपरस्परापेक्षाबुद्धिनित्तिकत्वात् । तथा च तादृशबुद्धयभावकाले समुदायव्यवहारादेरसत्त्वात्प्रलयोपपत्तिरिति चेन्न । कुतः उत्पत्तिमात्रनिमित्तत्वात्परमाणूनां स्वसमुदायोत्पत्तिमात्रनिमित्तत्वात्न तेभ्योऽपेक्षाबुद्धयादेरप्युत्पत्तिः सम्भवतीति मात्रशब्दार्थः । तथा च तन्नित्तिकव्यवहारादिः क्षणिकमते न कदापि सम्भवतीत्यर्थः ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र: एवं हैतुकानित्यस्य पाषण्डिषु परमाणुपुञ्जवादिनो वैभाषिकसौत्रान्तिकयोर्मतं मत्र नये निरस्यते ॥ उभयेत्यनेकोपलक्षणम् । अपरिहेतुकत्वपक्षनिरासमूचकः । कालकर्मादिनिमित्तेन क्षणिकोऽणुहेतुकः समुदायो भवति । न त्ववयवी कश्चिदस्तीति मते समुदायः किमेकाणुहेतुकः उतानेकाणुहेतुकः । एकस्मात्समुदाय इत्यस्य व्याहत्यादेरयोऽयुक्तः । अन्त्येऽपि उभयहेतुके मिलितानेकहेतुके समुदाये अङ्गीक्रियते सति तदप्राप्तिः समुदायस्याप्राप्तिः अनुपपत्तिरित्यर्थः । अणूनां मेलने सति समुदायेऽनिमित्ते मेलनमित्यर्थः । न्योन्याश्रयादित्यर्थः । विरलानेकहेतुकत्वे तु तादृशानूनां सदा सत्त्वात्समुदायेऽपि सदा स्यादिति न्यायोगादिति भावः । समुदायेऽनेकहेतुकेऽपीति वाच्ये उभयेत्युक्तिर्भावयवायस्य मेलनस्य तदुभयमिति समुदितानेकत्वरूपमिलितत्वरूपप्रकलाभाव । "संख्यायाः अवयवे तयप्" "द्वित्रिभ्यां तयपायज्वा" "उभादुदात्तो नित्यमि" इति स्मृतेः । यद्वोभ- पूर्वनाशान्न कार्ये संस्काराधायकत्वं तेनात्मादिक्षणिकत्ववादे व्याप्त्यानुसंधातुरेकस्याभावेऽपि पूर्वपूर्वात्मसंस्कारयोगिनामुत्तरात्मनामुत्पत्त्या तर्काद्यिव्यवहारो युक्त इति न युक्तमित्यर्थान्तरमुक्तम् ॥ प्रतिक्षणोत्पत्तिरेव नेत्याह ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ इतरेतरप्रत्ययत्वादिति चेन्नोत्पत्तिमात्रनिमित्तत्वात् ॐ ॥ १९ ॥
 
 सर्वदा विद्यमानोऽपि समुदायः परस्परापेक्षया व्यवह्रियत इति चेन्न । एकं कार्यमुत्पाद्य तस्य विनष्टत्वात्परस्परप्रत्ययस्तदपेक्षया व्यवहार इति न युज्यते । कारणे सति कार्यं भवत्येवेति हि तस्य नियमः ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**If it be said that the period of dissolution is possible in the Vaiseshika system when the perception is interrupted of the relative parts, which is the cause of the cognition of, and communication with regard to, the aggregates, we say 'no,' for the atoms (the members of an aggregate) can only be the cause of aggregates.**
+
+The Vaiseshika may state that the aggregate though permanently existing can be thought of or spoken of as cause and effect on the perception of the parts mutually related in the group; hence it is possible in his system to account for a period of dissolution or Pralaya. (But this position cannot be maintained according to that system. For a whole body of separate atoms ceases to exist when it has produced a single effect. Consequently it is not consistent in the system to admit that an individual cognises the atoms as such and proceeds to perceive their mutual relation and then speaks of it as an aggregate).
+
+Moreover, in that system, it cannot be admitted that the aggregates in which atoms inhere are permanent; for according to their invariable principle, that the cause existing, the effect must be produced, the permanent aggregates should in their turn be producing innumerable effects in a short time.
+</details>
 
 ### **सत्तर्कदीपावली**
 
@@ -127,6 +158,13 @@ title = "०७ समुदायाधिकरणम्"
 
 कार्योत्पत्तावेव कारणस्य विनाशाच्च न विशेषकार्योत्पत्तिः ।
 
+<details><summary>Subba Rau (English)</summary>
+
+**And because the effect being produced, the cause ceases to exist. (Otherwise the first principles of the system would be contradicted).**
+
+As the cause ceases to exist when it has produced its effect, it cannot be said to produce special effects again; (for the energy and essence of the cause are used up in the production of the correlative effect; or when the body of not-inhering atoms has produced its effect, viz., the aggregate of inhering atoms, the same cause, viz., the not-inhering atoms cannot again become the cause of other effects).
+</details>
+
 ### **सत्तर्कदीपावली**
 
 एतदेव विवृणोति । उत्तरेत्यादिना ।
@@ -181,11 +219,25 @@ title = "०७ समुदायाधिकरणम्"
 
 ॐ असति प्रतिज्ञोपरोधो यौगपद्यमन्यथा ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+चोऽवधारणष समुच्चये च । नेत्यनुवर्तते । सामर्थ्यादिति शेषः । तथा च न केवलं क्षणिकमते समुदायव्यवहारानुपपत्तिः । किन्तु विशेषकार्योत्पत्तिश्च न युक्ता । कुतः उत्तरोत्पादे च कारणस्य सदृशकार्यजननसामर्थ्यात् तेन कारणं प्रथमं स्वसदृऽशमुत्पाद्य पश्चाद्विसदृशर्कायर्मुत्पद्यताम् । को दोष इत्यतोऽप्याह । उत्तर इति । तथा च उत्तरस्य स्वसदृशकार्योत्पादे उत्पत्तौ सत्यामेव । पूर्वनिरोधात् पूर्वस्य कारणस्य नाशात् । पुनर्विसदृशकार्यजनकत्वासम्भव इत्यर्थः ॥
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ असति प्रतिज्ञोपरोधो यौगपद्यमन्यथा ॐ ॥ २१ ॥
 
 कारणे विनष्टे कार्यमुत्पद्यते चेत्तत्कार्यमिति प्रतिज्ञाहानिः । तत्काले कारणमस्ति चेद्विनाशकारणाभावाद्यौगपद्यं सर्वकार्याणाम् ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**(To suppose that the cause having ceased to exist, the effect comes into being would be contradicting a fundamental principle; otherwise, (there would be) continuity of effect or simultaneousness (of cause and effect).**
+
+If it be said that when the cause has ceased to exist, the effect is produced, it would be a contradiction to one of the fundamental assumptions (of the system) that the cause necessarily exists while yet the effect takes place; (and it would be absurd to say that a particular is the effect of something that has ceased to be, i.e., effect has been produced by what has ceased to exist). Or if it be said that at the time when the effect is being produced the cause exists, there being no reason to suppose that the production of the effect is the destruction of the cause which has existed in the second moment along with the effect, there would result twofold absurdity. First, as the cause must exist in the third and subsequent moments there being nothing to destroy it, it must every moment be producing fresh effects which in their turn produce other effects for ever according to the fundamental principle that the cause existing the effect must be produced. Thus there would be an endless production of effects. Secondly the cause and effect existing in the same moment, may both become at once the cause of other effects, and all the causes and effects would have a simultaneous existence.
+
+(In the following Sutra, the cessation of the effects is also refuted).
+</details>
 
 ### **सत्तर्कदीपावली**
 
@@ -233,11 +285,28 @@ title = "०७ समुदायाधिकरणम्"
 
 ॐ प्रतिसङ्ख्याऽप्रतिसङ्ख्यानिरोधाप्राप्तिरविच्छेदात् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+क्षणिकमते न प्रतिक्षणं कार्योत्पत्तिर्युज्यते । कुतः असति कारणे कार्यमुत्पद्यत इत्यङ्गीकारे प्रतिज्ञोपरोधः तस्य त्कार्यत्वमिति प्रतिज्ञाय सिद्धान्तव्यवहारस्योपरोधो हानिः स्यात् । अन्यथा कारणे सति कार्यमुत्पद्यत इत्यङ्गीकारे यौगपद्यं कारणेन सह कार्याणामेकदावस्थानं प्रसज्यत इत्यर्थः ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : नेत्यस्ति । उत्तरोत्पाद इति पूर्वेति च प्रतिक्षणमिति योग्यतयाऽन्वेति । न प्रतिक्षणं कार्योत्पत्तिरुक्ता । कुतः । कि कारणे नष्टे कार्यमुत्पद्यते विद्यमाने वा । आद्ये असति पूर्वस्मिन् कारणे असति कार्योत्पत्तिरित्युक्ते तस्य कार्यमिति प्रतिज्ञाया उपरोधो हानिरित्यर्थः । अतिप्रसंगादिति भावः । अन्यथाऽसति पूर्वस्मिन्नुत्तरोत्पाद इत्यंरत्यपक्षे यौगपद्यमविच्छिन्नोत्पत्तिः । कार्याणामिति प्रकृतमन्वेति । स्यादिति शेषः । कारणस्य कार्यक्षणेऽप्यवस्थाने कारणस्य विनाशाभावेन पुनस्तस्मात्कार्योत्पत्तयः स्युरतेभ्यश्चेति सर्वकार्यजनिरविच्छिन्ना स्यादिति भावः । यद्वा यस्मिन् क्षणे कारणं तस्मिन्नेव कार्यावस्थानं तत्कार्याणां चैवमिति सर्वकार्याणां सहावस्थानरूपयौगपद्यं स्यादित्यर्थः । पराभिमतत्वादसत्पक्षस्य पूर्वनिर्देशः ॥ एवं क्षणिकवादे कार्योत्पत्तिं निरस्य विनाशं च निरस्यति ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ प्रतिसङ्ख्याऽप्रतिसङ्ख्यानिरोधाप्राप्तिरविच्छेदात् ॐ ॥ २२ ॥
 
 कारणे सति कार्यं भवत्येवेति नियमान्निस्सन्तानः ससन्तानश्च विनाशो न युज्यते ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**Both kinds of cessation or (destruction) cannot be established,—(lit. the destruction which is perceived or unperceived), for (the production of effect by the cause which exists) is not interrupted.**
+
+According to the first principle of the system that the cause existing, the effect is necessarily produced, it is not possible to admit that the annihilation of the cause takes place, which is at once final, i.e., encompasses the cause and the whole series of its effects) and not final, (i.e., leaves undestroyed some links behind it).
+</details>
 
 ### **सत्तर्कदीपावली**
 
@@ -293,11 +362,28 @@ title = "०७ समुदायाधिकरणम्"
 
 ॥ ॐ उभयथा च दोषात् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+एवं क्षणिकमते प्रतिसंख्याऽप्रतिसंख्यानिरोधाप्राप्तिः प्रतिसंख्याऽप्रतिसंख्यानिरोधयोः प्रतिक्षणविनाशसन्तानविनाशयोः अप्राप्तिः अनुपपत्तिः । कुतः अविच्छेदात् । तद्रीत्या कार्योत्पत्तावकार्याणां चाविच्छिन्नत्वादित्यर्थः ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : प्रतिसंख्या बुद्धिस्तद्भावोऽप्रतिसंख्या बुद्धिपूर्वोऽबुद्धिपूर्वो विनाशौ । प्रतिसंख्याऽप्रतिसंख्यानिरोधौ । तावेव संतानविनाशप्रतिक्षणविनाशावुच्येते । तयोरप्राप्तिरनुपपत्तिः । कुतः । अविच्छेदात् । कार्यजनीनामिति वा कार्याणामिति वा प्रकृतमन्वेति । कारणे सति कार्यं भवत्येवेति नियमाभ्युपगमात्प्रतिक्षणं कार्यमुत्पाद्य नश्यतीति वाच्ये उत्पत्तिक्षणस्यैव कार्यवियोगक्षणत्वात्कार्यवियोगकाले कारणं सदेवेति कार्यमुत्पादयेत् । तदुत्पत्यनन्तरं चैवमिति कथं त्वदंगीकृतप्रतिक्षणविनाशः स्यात् । यथा सतो हि घटस्यायंतिको नाशः । अतोऽसौ सत्वात्कार्यमुत्पाद्येदेव तत्कार्यं चैवमिति कथं त्वदंगीकृतसंतानोच्छेदः स्यादिति भावः । अर्थक्रियाकारित्वरूपसत्त्वान्यथानुपपत्त्या क्षणिकत्वं भावानामुपेयमित्यत् आह ॥ १ ज. सत्त्वान्यथानुपपत्त्याक्षणिकत्वं भावाना मुपेयमित्याह तंत्र : कारणे सति कार्यं भवत्येवेति नियमे तदनियमे चोभयथापि दोषादित्यर्थः । आद्ये कारणस्यापि यावत्कार्यभाबित्वात्सन्येतरगोश्रृंगवन्न कार्यकारणभावः । अन्त्ये तत्काले ऽर्थक्रियाऽभावेनासत्त्वापत्त्या न कदापि ततः कार्यजनिरिति भावः । जलादिहरणादियोग्यतयैव सत्त्वोपपत्तिरिति हृदयम् ॥ नन्वेतत्सत्तत्क्षणिकं यथा दीपादीत्यनुमानात्क्षणिकत्वं भावानामस्तित्यत आह । तंत्र : दीप इवाकाशे च परिमाणविशेषाभावादित्यर्थः । आकाशे परिमाणविशेषादर्शनेन तस्याक्षणिकत्वं सिद्धमिति तद्दृष्टांतेन सत्त्वहेतुनैव सर्वस्याक्षणिकत्वं सुसाध्यमिति प्रकरणसमं त्वदनुमानमिति भावः ॥ बाधितत्वेनाप्यनुमानं निराह ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ उभयथा च दोषात् ॐ ॥ २३ ॥
 
 कारणे सति कार्यं भवत्येवेति नियमे सर्वदा कार्यभावान्न कार्यकारणविशेषः । अनियमे कार्यानुत्पत्तिः ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**And because in either case there is a difficulty.**
+
+Supposing that the principle the cause existing, the effect necessarily follows, is invariable, the effect must always exist and consequently the distinction of cause and effect would cease to be. If the rule were not invariable, there might not be the production of any effect at all.
+</details>
 
 ### **सत्तर्कदीपावली**
 
@@ -339,11 +425,23 @@ title = "०७ समुदायाधिकरणम्"
 
 ॐ आकाशे चाविशेषात् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+उभयथा कारणे सति कार्यं भवत्येवेति नियमपक्षे तदभावपक्षे च । दोषसत्त्वात् कार्यकारणविशेषकार्यानुत्पत्त्याख्यदोषात् । नान्यतरपक्षावलम्बेनार्थापत्त्या क्षणिकपक्षो युक्त इत्यथर्ः ॥
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ आकाशे चाविशेषात् ॐ ॥ २४ ॥
 
 दीपादिषु विशेषदर्शनात्क्षणिकत्वेनान्यत्रापि क्षणिकत्वमनुमीयते चेदाकाशादिष्व-विशेषदर्शनादन्यत्रापि तदनुमीयेत ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**And (the contrary is proved), as in the case of space by the absence of change.**
+
+It may be said that in the same way as momentary existence is proved in the case of light, etc., from the observation of changes of volume, and the consequent difference in individuality, the evanescent character of every effect is inferred. But then the counter-argument proceeds thus; that in the same way, as no changes being observed in space, etc., the permanent character of space, etc., is proved, permanency might be inferred of other things also.
+</details>
 
 ### **सत्तर्कदीपावली**
 
@@ -396,3 +494,35 @@ title = "०७ समुदायाधिकरणम्"
 पूर्वोत्तरक्षणस्थदीपयोर्भेदे क्षणिकत्वं सेत्स्यतीत्याह ॥ यद्विरुद्धेति ॥ आकाशे परिमाण-विशेषाभावात्तस्य स्थायित्वे अन्यस्यापि तथात्वं शक्यसाधनमित्यर्थः ॥ तत्र तदनभ्युपगमा-दिति ॥ ‘आकाशो द्वौ विनाशौ च नित्यं त्रयमसंस्कृतम्’ इति तदुक्तेरिति भावः ॥ तत्रा-पीति ॥ त्वदभिमतक्षणिकत्वं तत्र नास्ति तस्य बहुक्षणवृत्तित्वादिति भावः ॥ त्वदनुमाने सिद्धेरिति ॥ उभयथा च दोषादित्यत्र प्रपञ्चप्रदीपादौ च बौद्धाङ्गीकृतार्थक्रियाकारित्वस्य दूषि-तत्वादिति भावः ॥ न नास्तीति ॥ किं त्वस्त्येव । ततश्च नास्मदुक्तहेतोस्त्वदुक्त-साधनवैकल्प्यमिति भावः ।
 
 [Load More](javaऽcriptःvoid(0))
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+चोऽप्यर्थे । दीपदृष्यन्तेन सत्त्वहेतुना जगति क्षणिकत्वसाधने आकाशदृष्यान्तेनाक्षणिकत्वस्यापि साधनापातः । ननु दृष्यान्ते साध्यवैकल्यमित्यत उक्त आकाशेऽविशेषादिति । क्षणिकत्वसाधकत्वेन परोक्तपरिमाणविशेषादर्शनादित्यर्थः । तथा च सत्प्रतिपक्षोऽयं हेतुरिति न तेन क्षणिकत्वसिद्धिरिति भावः ॥
+</details>
+
+## ॐ अनुस्मृतेश्च ॐ
+
+## **सूत्रभाष्यम्**
+
+॥ ॐ अनुस्मृतेश्च ॐ॥ २५॥
+
+तदेवेदमिति प्रत्यभिज्ञानाच्च । प्रत्यभिज्ञाया भ्रान्तित्वे विशेषदर्शनस्यापि भ्रान्तित्वम् ।।25।।  
+शून्यवादमपाकरोति-
+
+<details><summary>Subba Rau (English)</summary>
+
+**And on account of recognition.**
+
+"That very thing is this;" So does the recognition arise of everything previously cognised. (Hence if everything were different from itself in the subsequent moment, the recognition of the identity of the thing observed at two different points of time could not take place).
+
+If it should be objected that the recognition of identity is an illusion, then the opponent should be told that his notion of the change or of difference in the individual presented is also an illusion.
+
+(In the following Adhikarana) the Sutrakara refutes the theory that Sunya or non-entity is the cause.
+</details>
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+तदेवेदमिति प्रत्यभिमानाच्च तद्विरोधात् न सत्त्वहेतुना क्षणिकत्वसाधनं युक्तमित्यर्थः ॥
+
+। असदधिकरणम् ॥
+</details>

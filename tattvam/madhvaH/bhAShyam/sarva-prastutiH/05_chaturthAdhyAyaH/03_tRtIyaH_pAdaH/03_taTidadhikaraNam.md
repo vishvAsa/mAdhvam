@@ -11,6 +11,13 @@ title = "०३ तटिदधिकरणम्"
 
 ‘मासेभ्यस्संवत्सरं संवत्सराद्वरुणलोकं वरुणलोकात्प्रजापतिलोकम्’ इति कौण्डिन्यश्रुतिः । ‘संवत्सरात्तटितमागच्छति तटितः प्रजापतिलोकम्’ इति च गौपवनश्रुतिः । ‘तत्र तटितो वरुणं गच्छति । तटिता ह्यूह्यते वरुणलोकस्तटिदुपरि मुक्तामयो राजते तत्रासौ वरुणो राजा सत्यानृते विविञ्चति’ इत्युपरिसम्बद्धत्वश्रुतेः ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**Varuna is (to be reached) above Lightning; on account of the connection above.**
+
+The Kaundinya Sruti says: "He goes from the Months to the Year; from the Year to the region of Varuna; from the region of Varuna to that of Prajapati;" (while) the Gaupavana Sruti says, "He goes from the Year to Lightning; from Lightning to the region of Prajapati." (But the conclusion stated in the Sutra is distinctly seen from the following) Sruti showing the relation of the Varunaloka above to that of Lightning below. "There from Lightning he goes to Varuna; for by Lightning the world of Varuna is borne; in that world, beyond Lightning, the king Varuna shines bright free from evils (shines bright like pearls). He sits in judgement of truth and falsehood (right and wrong)."
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 ‘अह्न आपूर्यमाणपक्षम् आपूर्यमाणपक्षाद्यान् षडुदङ्ङेति मासांस्तन्मासेभ्यः संवत्सरं संवत्सरादा-दित्यम्’ इति छन्दोगश्रुतौ । ‘संवत्सराद्वरुणलोकं वरुणलोकात्प्रजापतिलोकम्’ इति कौण्डिन्यश्रुतौ । संवत्सरात्तटितमागच्छति तटितः प्रजापतिलोकमिति गौपवनश्रुतौ । तत्रानुक्तित उक्तेर्बलवत्त्वादुभय-श्रुत्यनुग्रहयोगाच्च संवत्सरादित्ययोरन्तराले प्रजापतेर्गम्यत्वमविचारेणैव सिद्धम् । तयोश्च श्रुत्योरेकैक-स्यामेकैकस्य गम्यत्वोक्तेः कतरस्य प्राथम्यमिति विचार्यते । वरुणस्येति प्राप्तम् । ‘विद्युद्वै विद्युत्य वृष्टिमनुप्रविशति’ इति श्रुतेः । वृष्टेश्च जलात्मकत्वेन वरुणसम्बन्धित्वात् तटितस्तल्लोकस्थत्वोपपत्तेः पृथग्गम्यत्वाभावादित्यत आह– तत्र तटितो वरुणं गच्छतीत्यादि । अयमर्थः । संवत्सरलोका-त्तटिल्लोकं गच्छति तस्माद्वरुणलोकं, तटिल्लोकेन वरुणलोकस्य तदुपरिस्थत्वेन सम्बद्धत्वश्रुतेः ।
@@ -54,3 +61,11 @@ title = "०३ तटिदधिकरणम्"
 तटितस् तटिल्लोकादधि उपरि वरुणः प्राप्यः कुतः सम्बन्धात् तटितश्रुतौ वरुणलोकस्य तदुपरिसम्बन्धोक्तेरित्यर्थः ॥ निर्णीत इति ॥ विवादविषयस्य निर्णीतत्वादित्यत्र विवादाभावादिति भावः ॥ अन्यथेति ॥ तटिदनन्तरं वरुणप्राप्तिं ज्ञापयितुमित्यर्थः ॥ वीतरोग इति ॥ अन्यथा सत्यानृतविवेचकत्वं न स्यादिति भावः ॥
 
 ॥ इति तटिदधिकरणम् ॥ ३ ॥
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+तटितोऽधि तटित्प्राप्त्यनन्तरं वरुणः प्राप्यः । कुतः सम्बन्धात् वरुणस्य तटित उपरि सम्बन्धादित्यर्थः ।
+
+॥ ४ ॥ आतिवाहिकाधिकरणम् ॥
+</details>
+

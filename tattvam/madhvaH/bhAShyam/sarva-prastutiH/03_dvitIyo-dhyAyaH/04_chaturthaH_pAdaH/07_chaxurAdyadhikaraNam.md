@@ -35,6 +35,13 @@ title = "०७ चक्षुराद्यधिकरणम्"
 
 ‘नान्योऽतोऽस्ति द्रष्टा’ (बृ.उ. ५-७-२३) ‘नान्यदतोऽस्ति द्रष्टा’ (बू.उ.५-८-१२) त्यादिवचनयुक्तयश्चादिशब्दोक्ताः ।
 
+<details><summary>Subba Rau (English)</summary>
+
+**Just like the eye and other things, (the Chief of breaths is also under the control, of the Supreme Lord), (as is seen) from Scripture speaking of him along with them to that effect, etc.**
+
+Like the eye and other organs the Chief of breaths also is completely under the power of the Supreme Lord and not independent; for in the Gaupavana Sruti, "All this indeed is wholly dependent upon the Supreme Being,—the Chief Prana, the breaths (organs of sense, etc.), and all beings; (and) He is the one who absolutely leads them to life and death or lifts them up (to heaven), and keeps them under His power," the Chief of breaths is spoken of along with the eye, etc., and declared as being completely under His power like them. (Smritis say):—"The Chief Prana though the author of all, rests on the support of the Supreme Lord; or how could he be different (independent)? For there cannot be two absolute Lords for the world. But the term 'Lord' may be used in his case as being immediately next (in power) to the Supreme Lord. So the wise say that in scriptural texts he is spoken of as being the Middle; (for he is between all the beings on the one side and the Supreme Lord on the other); and in the case of the Chief Prana the statement that 'he is without another Lord,' means he has no other as his ruler than the Supreme Being. For any general statement is to be understood thus in a restricted sense with deference to (i.e., is narrowed in sense by), specific statements;" "There is none other than He that sees" (Bri. V. 7. 23); "There is nothing (else) than that that sees" (Bri. V. 8. 11); these and other statements as well as arguments are referred to by the term, etc., in the aphorism.
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 अत्र संशयोत्थापकप्रथमवाक्यं प्रकरणबलात्प्राणगोचरं प्रतिपद्यते । श्रीपतित्वादीनां चासाधारणहेतूनामनुपलम्भात् । जगत्कर्तृत्वादिकं तु कथञ्चिदस्मिन्योजयन्त्य एवञ्जातीयका नैकाश्श्रुतय उदाह्रियमाणा नारायणादानन्तर्यमस्यैवेति ज्ञापयन्ति । अत एव सर्वस्यान्यस्येश्वरत्वं प्राणस्य प्रकटमनुवर्ण्य परमेश्वरद्वयप्राप्त्यनुपपत्त्याऽवान्तरेश्वरत्वं निगद्यते ।
@@ -112,3 +119,77 @@ title = "०७ चक्षुराद्यधिकरणम्"
     
 
 [Load More](javaऽcriptःvoid(0))
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+तुशब्द एवार्थे । मुख्यप्राणोऽपि चक्षुरादिवत्परमात्मधीन एव न तु स्वतन्त्रः । कुतः । तत्सहशिष्ययादिभ्यः तैश्चक्षुरादिभि; सह मुख्यवायोरपि "सर्वं ह्येवैतदिति (गौपवन) श्रुतौ पराधीनत्वोक्तेः । सर्वकर्तेत्यादिवचनोक्तयुक्तिभ्यश्चेत्यर्थः ॥
+</details>
+
+## ॐ अकरणत्वाच्च न दोषस्तथा हि दर्शयति ॐ
+
+## **सूत्रभाष्यम्**
+
+॥ ॐ अकरणत्वाच्च न दोषस्तथा हि दर्शयति ॐ॥ १२॥
+
+इतरेषां प्राणानां करणत्वान्मुख्यस्याकरणत्वात् तस्यान्येभ्य उत्तमत्वं युज्यते । माण्डव्यश्रुतिश्च- ‘तानि ह वा एतानि सर्वाणि करणान्यथ प्राण   
+एवाकरणस्तस्मान्मुख्यस्तस्मात् मुख्य इत्याचक्षते' इति ।।12।।  
+।। इति चक्षुराद्यधिकरणम् ।।7।।  
+‘सर्वे वा एते मुख्यदासाः प्राणोपानो व्यान उदानः समान इति । अथ प्राणो वाव सम्राट्' इति कौण्डिन्यश्रुतिः ।  
+‘प्राणापानादयः सर्वे मुख्यदासा यतोनिशम् । अतस्तदाज्ञया नित्यं स्वानि कर्माणि कुर्वते ।।' इति युक्तिर्वायुप्रोक्ते ।  
+‘मुख्यस्यैव स्वरूपाणि प्राणाद्याः पञ्चवायवः । स एव प्राणिनां देहे पञ्चधा वर्ततेनिशम् ।।' इति च गौपवनश्रुतिः । अतो वक्ति-
+
+<details><summary>Subba Rau (English)</summary>
+
+**(The Chief of breaths) not being an organ, there is no objection to his being superior to all the rest; for Scripture shows (him) to be such.**
+
+The other breaths being instruments (organs) and the Chief not being an instrument (organ) (working at the pleasure of the limited soul), it is fit (to admit) that he is superior to all other breaths. The Mandavya Sruti also says this; "All these now spoken of are indeed organs, but Prana is the one who is not an organ; therefore he is the Chief, therefore he is the Chief; so (the seers) say."
+
+"All these indeed are the servants of the Chief (Prana),—Prana, Apana, Vyana, Udana, (and) Samana; therefore Prana, the Chief, shines the sole ruler." Thus the Kaundinya Sruti (declares the other breaths to be the servants of the Chief); and there is a reason shown in the Vayuprokta: "As all, viz., Prana, Apana, and others, are perpetually the servants of the Chief, they are always under his command discharging their respective functions. On the other hand the Gaupavana Sruti says: "The five airs, Prana and others, are but the identical forms of the Chief himself; and it is he that dwells day and night in five forms within the body of (all) creatures." Hence the Sutrakara says:
+</details>
+
+<details><summary>त्रिविक्रमपण्डिताचार्यः (तत्त्वप्रदीपः)</summary>
+
+अकरणत्वाच्च न दोषस्तथाहि दर्शयति ॥
+
+इतरेषां प्राणानां करणत्वान्मुख्यस्याकरणत्वात्तस्यान्येभ्य उत्तमत्वं युज्यते माण्डव्यश्रुतिश्च-- तानि ह वा एतानि सर्वाणि करणान्यथ प्राण एवाकरणस्तस्मान्मुख्यस्तस्मान्मुख्य इत्याचक्षत इति॥
+
+॥ इति चक्षुराद्यधिकरणम् ॥ ७ ॥
+
+चक्षुरादिवत्तु तत्सहशिष्ट्यादिभ्यः ॥ अत्र संशयोत्थापकप्रथमवाक्यं प्रकरणबलात्प्राणगोचरं प्रतिपद्यते । श्रीपतित्वादीनां चासाधारणहेतूनामनुपलम्भात् । जगत्कर्तृत्वादिकं तु कथञ्चिदस्मिन्योजयन्त्य एवञ्जातीयका नैकाश्श्रुतय उदाह्रियमाणा नारायणादानन्तर्यमस्यैवेति ज्ञापयन्ति । अत एव सर्वस्यान्यस्येश्वरत्वं प्राणस्य प्रकटमनुवर्ण्य परमेश्वरद्वयप्राप्त्यनुपपत्त्याऽवान्तरेश्वरत्वं निगद्यते ॥
+
+"अवरा दुःखसम्बन्धाज्जीवा एव प्रकीर्तिताः ।
+नित्यनिर्दुःखरुपत्वात्परा श्रीरकलैव तु ॥
+
+दुःखासम्पीडितत्वात्तु मध्यमो वायुरुच्यते ।
+अनन्याधीनरुपत्वादसमाधिकसौख्यतः ॥
+
+तत्तन्त्रत्वाच्च सर्वस्य विष्णुः परतमो मतः ।
+अभावादन्तराऽन्यस्य त्विहैकार्थौ तरप्तमावि "ति सत्तत्वे ॥
+
+"द्वावत्मनौ हि वेदेषु द्वौ प्राणौ द्वौ च चेतनौ ।
+अज्ञानाभिभवास्पृष्टौ वायुर्नारायणश्च तौ ॥
+
+तदन्ये चेतनास्सर्वे प्राणा आत्मन एवच ।
+अज्ञानाभिभवस्पृष्टास्तस्मात्ते ह्यधमाश्श्रुताः ।
+मध्यमो वायुरेवैक उत्तमः केवलो हरिरि "ति ब्रह्माण्डे ॥ ॥ छ ॥
+
+इति चक्षुराद्यधिकरणम् सर्वे वा एते मुख्यदासाः प्राणोऽपानो व्यान उआदानः समान इति । अथ प्राणो वाव सम्राऌइति कौण्डिन्यश्रुतिः ॥
+
+प्राणापानादयः सर्वे मुख्यदासा यतोऽनिशम् ।
+अतस्तदाज्ञया नित्यं स्वानि कर्माणि कुर्वत इति युक्तिर्वायुप्रोक्ते ॥
+
+मुख्यस्यैव स्वरुपाणि प्राणाद्याः पञ्चवायवः ।
+स एव प्राणिनां देहे पञ्चधा वर्ततेऽनिशमिति च गौपवनश्रुतिः ॥
+
+अतो वक्ति--
+</details>
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+मुख्यप्राणस्य करणत्वात् । कर्तृप्रयोज्यत्वरूपकरणाभिन्नत्वात् चक्षुरादीनां तद्रूपत्वाच्च अस्मादेव वैलक्षण्यान्मुख्यस्येतरेभ्य उत्तमत्वसिद्धेः । न दोषः मुख्यप्राणस्वातन्त्यवाचिश्रतेरवान्तरेश्वरपरत्वाभावदोषो नास्ति । कस्मादेवं कल्प्यत इति चेत् । हि यस्मात् । "तानि ह वा’ (माण्डव्या) इति श्रुतिस्तथा उक्तप्रकारेण । दर्शयति ज्ञापयति । तस्मादित्यर्थः ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+व्युत्पत्तावित स्वातंत्र्यादौ न व्यवस्थाऽस्तीति सूचयति । कुतः । तत्सहशिष्टचादिभ्यः । तैश्चक्षुरादिभिः सह शिष्टिः शासनमुक्तिः "सर्वं ह्येवैतत् परमेऽवतिष्ठते प्राणश्च प्राणाश्च प्राणिनश्चे"ति प्राणैः सहावशब्देन पाठात् । नन्वु "यदाश्रयादस्य चेष्टे" इत्युक्तान्न्याश्रयत्वयुक्त्युपेता "न प्राणः किंचिदाश्रितं" इति श्रुतिः श्रुतिमात्राश्चकथमपोचत इत्यत उक्तमादिभ्य इति । "सर्वकर्तापि सन्प्राणः परमाधारतः स्थित" इति "नान्योऽतोऽस्ति द्रष्टे"त्यादि वचनादीशब्दयोयोगादिरूपयुक्तेश्चेत्यर्थः । न प्राणः किंचिदाश्रितं" इति श्रुतिरनन्येश्वरत्वाद्वांतरेश्वरत्वपरेति भावः । प्राधान्याच्चक्षुष आदित्येनोक्तिः । स्वातंत्र्ये श्रुतिबाहुल्यमस्तीति चोद्यं तु "सोध्यक्ष" इत्यत्र निरासिष्यते ॥ श्रेष्ठेशायत्तत्वे चक्षुरादिवदवांतरेश्वरत्वं च न स्यादित्यत आह । तंत्र : श्रेष्ठस्येत्यन्वेति । करणत्वं कर्तृप्रयोज्यत्वं । श्रेष्ठस्याकरणत्वाच्चक्षुरादेः करणत्वाचेति चार्थः । न दोषः तद्वदवांतरेश्वरत्वामात्रदोषो नास्ति । कुतः । हि यस्मात्तथा अकरणत्वादिना प्राणं चक्षुरादि च दर्शयति "तानि ह वा एतानि सर्वाणि करणानि अथ प्राण एवाकरण" इति श्रुतिरत इत्यर्थः । सुमेपि जीत्वे प्राणव्यापारदृष्टेस्तस्य जीवाप्रयोज्यत्वंचक्षुरादेस्तु नैवमिति भावः ।
+</details>

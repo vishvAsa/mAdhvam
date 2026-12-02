@@ -13,6 +13,17 @@ title = "१० आत्माधिकरणम्"
 
 ॥ इति आत्माधिकरणम् ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**The Lord is not (destructible, or withdrawn) as there is no (such) scriptural statement; (but He is declared otherwise); further He is eternal according to them (scriptural passages).**
+
+“He (alone) having involved all this in darkness (in the form of water assumed by the Intelligent Prakriti) remains hidden (from view); again having dissolved the darkness, He appears; (single handed) He creates all this world, withdraws it, ordains it in various ways, impels it to action, covers it (with ignorance), brings the light of experience to the soul and redeems it from the bondage (to which the soul was subjected by Himself).” From this text it is clear that the Supreme Lord is not, as other things are, withdrawn (into another thing, since there is no statement whatever in Scripture of the dissolution or withdrawal of Brahman. By the word ‘Nilina’ in the above text is meant ‘being hidden (from view),’ which is seen from the parallel text, “That (Lord) which is perfect and is everywhere, was concealed by (in) the base matter and was still resplendent in its supremacy by its boundless wisdom.” (Rv. X, 129·3).
+
+The Paingins’ Sruti says: “Hidden from view in this darkness, He distinctly sees Prakriti, Purusha and Kâla (matter, the soul and Time); but none other sees Him.” “He is the eternal of the eternal, the intelligent of the intelligent, and one that does what is desired by many,—the wise that duly see Him centered in their self obtain the eternal tranquillity of release; but none else (obtain it) (Katha, V. 13). “He is indestructible, is not contaminated by the three qualities, is all-pervading, and is the all-perfect Lord, the Supreme Being.” “He is eternal, all-pervading, the cause, the witness of the world, unassailed by the three qualities of matter, the omniscient and immutable Lord.” From these and like texts, the eternal nature of the Lord becomes clearly perceived.
+
+By the text, "He who is the eternal of the eternal" (Kath. V. 13), the indestructibility has been said of the individual soul too. There is another text which says, "All these intelligent beings proceed (from their mother's womb)"; hence there is a conflict between the texts." To reconcile them, the Sutrakara says:
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 नात्माऽश्रुतेर्नित्यत्वाच्च ताभ्यः । अन्तस्तमसि निलीन इति श्रुतेः परमात्माऽपि लीयते पृथिव्यादिवदिति न मन्तव्यम् ॥ अश्रुतत्वाद्ब्रह्मलयस्य ॥ प्रत्युत ‘तद्विलाप्य व्युत्तिष्ठते’ ‘स इदं सर्वं विसृजति’ इत्यादेरस्या एव श्रुतेरपि परमात्मा न नश्यति । नचान्यत्र ब्रह्मलयः श्रुतः ।
@@ -52,3 +63,11 @@ title = "१० आत्माधिकरणम्"
 आत्मा परमात्मा न लीयते कुतो ऽश्रुतेर् ब्रह्मलयस्याश्रवणात् ताभ्यो नित्यो नित्यानां स नित्यो निर्गुणः स नित्यो विभुरित्यादिश्रुतिभ्यस्तस्य नित्यत्वाच्चेत्यर्थः ॥ उक्तत्वादिति ॥ असम्भवस्तु सतोऽनुपपत्तेरित्यत्रेति शेषः ॥ प्रेरयतीति ॥ अतो न पुनरुक्तिरित्याशयः ॥ अपिहितत्वेति ॥ आच्छादितत्वेत्यर्थः ॥ प्रादुर्भावश्चेति ॥ ‘तपसस्तन्महिमा जायतैकम्’ इति श्रुतिविशेषेणेत्यर्थः । अपिहितार्थे प्रयुक्त इति लयादर्शनादिति भावः । श्रुत्यन्तरबलादित्य-नन्तरमर्थान्तरं परिकल्प्यत इत्यनुवर्तते परत्वं प्रति गुणशब्दोक्तब्रह्मादेरवधित्वात्तत्र चापादाने पञ्चम्या भाव्यत्वादाह ॥ गुणेभ्य इति ॥ अप्रधानेभ्य इत्यर्थः ॥ देहनित्यत्वस्येति ॥ अन्यथा स्वरूपनित्यषष्ठ्यन्तनित्यपदोक्तजीवाधिक्यालाभादिति भावः ।
 
 ॥ इति आत्माधिकरणम् ॥
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+आत्मा परमात्मा न विलीयते । अश्रुतेः तल्लयस्य क्वाप्यश्रवणात् । किञ्च ताभ्यः "स नित्यो निर्गुणः’ इत्यादिश्रुतिभ्यः नित्यत्वात् विष्णोर्नित्यत्वावगमाच्च न तस्य नाश इत्यर्थः ॥
+
+॥ ज्ञाधिकरणम् ॥
+</details>
+

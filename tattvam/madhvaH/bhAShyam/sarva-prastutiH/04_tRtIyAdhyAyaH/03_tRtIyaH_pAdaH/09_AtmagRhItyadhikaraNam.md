@@ -15,6 +15,13 @@ title = "०९ आत्मगृहीत्यधिकरणम्"
 
 नित्यत्वाच्च तथाऽऽत्मेति वेदवादिभिरीश्वर’ इति (हि) बृहत्तन्त्रे ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**By the term 'Atman,' all the four, bliss, etc., are comprehended, as appears from the subsequent sentence, just as it is the case in other texts.**
+
+Further the emphasis in the phrase 'as the Atman only' is not inconsistent with the statement made in the Sutra, "Bliss, etc., for the sake of the main purpose": for just as in the texts, "Brahman is truth, is wisdom, is perfect" (Tait. II. 1), "Brahman is pure wisdom, bliss" (Bri. V. 9.28), the adjuncts are taken to imply other attributes also. So the term 'Atman' in the text under question implies all the four attributes; for the subsequent sentence has "Indeed in Him (the Atman spoken of in the previous sentence) all these qualities meet" (Bri. III. 4-7). And it is said in the Brihat Tantra thus: "Because of His being in the experience of perfect bliss and wisdom, eternal and destitute of defects, the Lord of Lords is called Atman by those that understand and expound the Vedas."
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 कथमात्मेत्येवेत्यादिवाक्यमुक्तोपसंहारे प्रमाणं स्यात् । यावतैक एव गुणस्तस्मिन्प्रतीयत इत्यत आह– ॐ आत्मगृहीतिरितरवदुत्तरात् ॐ ॥ यथेतरेषु ‘विज्ञानमानन्दं ब्रह्म’इत्यादिषु वचनेषु नैकगुणगृहीतिस्तद्वदितरयुक्तत्वेनैवाऽऽत्मशब्दगृहीतिः । आनन्दादयो गुणा विवक्षिता एवाऽत्म-शब्देनेत्यर्थः । ‘अत्र ह्येते सर्वे एकीभवन्ति’ इत्युत्तराद्वाक्यात् । ‘प्राणन्नेव प्राणो नाम भवति वदन्वाक्पश्यंश्चक्षुः श्रृण्वञ्च्छोत्रं मन्वानो मन’ इत्युक्ता गुणा एवेति परामृश्यन्ते । अत्र ह्यात्मत्वगुण एते सर्वे गुणा एकं भवन्ति । एकमिति भेदाभावात् । भवन्तीति विशेषात् । ‘प्राण’ इत्यानन्दत्वं स्वामित्वं च ।
@@ -64,3 +71,11 @@ title = "०९ आत्मगृहीत्यधिकरणम्"
 ॐ आत्मगृहीतिरितरवदुत्तरात् ॐ ॥ आत्मशब्देनेतरगुणानां गृहीतिर्ग्रहणमस्ति कथमितरवद् यथा सत्यं ज्ञानमिति वाक्यगतसत्यादिपदानां सत्यत्वाद्यभिधायित्वं तथाऽस्यापि सच्चिदानन्दाभि-धायकत्वं कुत उत्तरात् तथाभिधायकादत्र ह्येत इत्युत्तरवाक्यादित्यर्थः ।
 
 ॥ इति आत्मगृहीत्यधिकरणम् ॥ ९ ॥
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+यतः इतरवत् "सत्यं ज्ञानम्’ इत्यादि (तै.२-१) वाक्ये सत्यादिपदैरन्येषां गुणानामिवात्मगृहीतिः आत्मैवेति वाक्येऽप्यात्मशब्देन चतुणरं गुणानां ग्रहणं सम्भवति । कुतः उत्तरात् "अत्रह्येते’ (बृ.३-४-७) इत्युत्तरवाक्याच्च । अतो न चतुर्गुणोपास्त्युक्तेस्तद्विरोध इत्यर्थः ।
+
+॥ १० ॥ अन्वयाधिकरणम् ॥
+</details>
+

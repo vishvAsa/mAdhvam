@@ -13,6 +13,15 @@ title = "१९ रेतोऽधिकरणम्"
 
 ‘ततो रेतस्सिचमेवानुप्रविशत्यथ मातरमथ प्रसूयते स कर्म कुरुत’ इति कौण्ठरव्यश्रुतेः पितरमेव प्रथमतो प्रविशति । मातृप्राप्तेः पश्चादपि भाव्यत्वात् ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**First he enters into him who performs the act of generation, then into the mother).**
+
+"Then the soul in rice, etc., along with the food first enters into the father, (who performs the act of generation), then into the mother, then he is born, he performs works." Thus from the Kauntharavya Sruti, the returning soul, it is clear, first enters the father only; for the entering, however, into the mother is to take place afterwards. (Hence the statement quoted in the beginning is to be interpreted as a general rule that the returning soul has to enter into the mother before obtaining a gross body).
+
+From the statement, "The soul returning from Svarga may enter into a (ready-made) body, in the womb (or) somewhere," it appears that he enters into the gross body when it is ready-made in the mother's womb subsequent to the act of generation on the part of the father. To remove this objection the Sutrakara says:
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 ‘य एव गृही भवति यो वा रेतस्सिञ्चति तमेवानुविशति’ति श्रुतिस् तस्य स्थास्नुषु प्रविष्टस्य स्वकर्मणा निर्मीयमाणं शरीरं भोगायतनं प्राप्स्यतस्तावद्रेतःसिक्प्रवेशार्था ‘यो यो ह्यन्नमत्ति यो वा रेतः सिञ्चति तद्भूय एव भवति’ इत्यादिकया समानप्रकरणपठितया च सह कथं युज्यत इत्यत आह ॥ ॐ रेतस्सिग्योगोऽथ ॐ ॥ स व्रीह्यादिस्थो जीवोऽन्नेन सह प्रथमतो रेतस्सिञ्च पितरमेव प्रविशति, अथ मातरम् । मातृप्राप्तेः पश्चादपि भाव्यत्वेन ‘मातुरेवोदरं व्रजेत्’ इति वचनस्य सावकाशत्वात् ।
@@ -60,3 +69,9 @@ title = "१९ रेतोऽधिकरणम्"
 नातिविरक्तिरिति ॥ अत्यायासाभावादिति भावः ॥ वचनादिति ॥ तत्रैवकारेणान्य-प्रवेशनिषेधादिति भावः । सिद्धत्वान्न विलक्षणत्वाधिकरणे । कथमित्यनुवादः ॥ किमर्थेति ॥ कोऽर्थो यस्याःसा किमर्था कीदृशार्थवतीत्यर्थः ॥ ॐ रेतःसिग्योगोऽथ ॐ ॥ कर्मिण आदौ रेतःसिग्योगः रेतःसिञ्चतीति रेतःसिक् पिता तस्य योगःसम्बन्धो भवति । अथ तस्मादनन्तरं मातृयोगो भवतीत्यर्थः ॥ प्रवेशमात्रस्येति ॥ पितुरुपयोगमङ्गीकृत्य तत्प्रवेशमात्रस्य वैय्यर्थ्यमुच्यत इत्यर्थः ॥ शरीरपरिणामायेति ॥ अनेन श्रुतिसूत्रयोःपितृग्रहणमकृत्वा रेतःसिग्ग्रहणे प्रयोजन-मुक्तमिति ध्येयम् ॥ अयोगव्यावर्तक इति ॥ तथा च व्रजेदेवेत्यन्वय इति भावः ।
 
 ॥ इति रेतोऽधिकरणम् ॥ १९ ॥
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+कर्मिणः प्रथमं रेतःसिग्योगः रेतःसिचा पित्रा योगः सम्बन्धः । तत्प्रवेश इति यावत् । अथ अनन्तरम् । मातृप्रवेशो भवति न तु प्रथमेवेत्यर्थः ।
+</details>
+

@@ -25,6 +25,13 @@ title = "३१ अनुबन्धाद्यधिकरणम्"
 
 तैस्सर्वैर्दर्शनं विष्णोः श्रवणादिकृतं भवेत्’ इति च नारायणतन्त्रे ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**(The perception of Brahman) arises also from Devotion, etc.**
+
+The direct perception of Brahman is produced not merely by study of scripture, etc., by the grace of the preceptor, but also by means of devotion, etc., (added to them). "Whatever the preceptor who is possessed of all auspicious marks, full of wisdom and devotion to the Lord (Vishnu), graciously imparts to the pupil, does not fail to bear its intended fruit. However, it is only by virtue of devotion and other qualities, which the individual soul eternally possesses as part of his essential nature, he obtains the grace of the preceptor; hence, only from his devotion, etc., that perception arises." Further it is said in the Narayana Tantra: "The devotion to the Lord Vishnu and the preceptor secures him the grace of the preceptor, as the virtues of tranquillity, etc., do; and thereby these virtues become further developed; and by all the virtues so developed as well as by hearing, etc., the sight of Vishnu is obtained."
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 अम्बुवदग्रहणादित्युक्तोऽपि भक्तेः प्रधानसाधनत्वज्ञापनार्थः साधनान्तरोपसङ्ग्रहार्थश्च पुनरारम्भः ।
@@ -92,3 +99,16 @@ title = "३१ अनुबन्धाद्यधिकरणम्"
 ॐ अनुबन्धादिभ्यः ॐ ॥ ब्रह्मज्ञानमनुबन्धादिभ्यः भक्त्यादिभ्यो भवतीत्यर्थः । प्रसाद-स्येत्यस्य पूर्वेण चोत्तरेण च सम्बन्धः ॥ तद्विनेति ॥ भक्तिं विना आदरनैरन्तर्याभ्यां चित्तवृत्त्यनुपपत्तेरित्यर्थः ॥ स्वभावभक्तेति ॥ पूतनाकंसनरकशिशुपालादिषु द्विधा । जीवाः सन्तोऽसन्तश्चेति दशमतात्पर्योक्तेरिति भावः । अभिधानं सप्तमतात्पर्योक्तम् ॥ अभिव्यक्तिरिति ॥ विद्यमानस्य पुनर्भावनायोगादिति भावः । तस्मादित्यादेरावृत्तिं मत्वाऽह ॥ अभिव्यक्तेरिति ॥
 
 ॥ इति अनुबन्धाद्यधिकरणम् ॥ ३१ ॥
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+न केवलं श्रवणादिना । नापि प्रबलगुरुप्रसादेन ब्रह्मदर्शनं भवति । किन्त्वनुबन्धशब्दितहरिगुरुभक्तिशमादिभ्यश्चेत्यर्थः ।
+
+॥ ३२ ॥ प्रज्ञान्तराधिकरणम् ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : अत्र प्रस्तुततदर्शनस्य भक्तिसाध्यत्वं साध्यते । दर्शनमित्यस्ति । अनुबंधो भाक्तिः । "अनुबंधस्तु भक्तिः स्यादि" त्युक्तेः । शमदमादिरादिपदार्थः । श्रवणादिजन्यमपि ब्रह्मदर्शनं अनुबंधादिभ्यो हरिगुरुभक्त्यादिभ्यो भवति न द्वेषादिनेत्यर्थः । भक्तीति वाच्ये अनुबंधेत्युक्तिः स्वानुसारेण बध्नात्यार्जयति हरिगुर्वादिप्रसादादिकामित्येवंरूपा भक्तिरेव न द्वेषादिरिति ज्ञापयितुम् । तेन "द्वेषाच्चैवादय" इत्युक्तिः स्वभावभक्तिविषयेति सूचितम् । अत्र दृष्टेर्भक्तिसाध्यत्वमुक्तम् । "अनुवादि" त्यत्र मोक्षस्य भक्तिसाध्यत्वमिति भेदः । तत्त्वप्रदीपे तु प्रधानसाधनत्वज्ञापनार्थः साधनांतरोपसंग्रहार्थश्च पुनरारंभ इत्युक्तम् । तंत्र : अत्र ब्रह्मदर्शनस्य तारतम्यं साध्यते । प्रज्ञांतरं प्रजाविशेषः । अविच्छिन्नपरोक्षज्ञानसंतानरूपं ध्यानं तस्य पृथक्त्ववत् तारतम्यवत्, दृष्टिश्च पृथक् नानाविधेत्यर्थः । तदुक्तम् । तत् दृष्टितारतम्यं । उक्तं "अंतर्दृष्ट्यो बहिर्दृष्ट्योऽवतारदृष्टय" इत्यादि श्रुतावित्यर्थः । तथा दृष्टिपृथक्त्वेऽपि सर्वज्ञानिनां मुक्तिरित्येतत् "दृष्ट्यैव ह्यवतारणामि"ति स्मृतावुक्तमि-
+</details>
+

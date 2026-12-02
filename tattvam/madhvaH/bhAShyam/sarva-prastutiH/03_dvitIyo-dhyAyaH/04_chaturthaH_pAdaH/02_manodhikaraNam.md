@@ -21,6 +21,17 @@ title = "०२ मनोधिकरणम्"
 
 ॥ इति मनोऽधिकरणम् ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**The Mind is not unborn, because scripture also distinctly declares its origin before other organs.**
+
+As against the text already quoted, "From that Lord the Chief of breaths is produced, the mind and all the organs of sense too" (Ath. II. 1-3), it cannot be admitted that the mind has no origin. By the particle 'also' the following statement in the Vayuprokta is indicated: "The Mind was first born, and the creation of the other senses followed; the statement as to the absence of origin in the case of the mind is with reference to the minimum development it is liable to."
+
+A certain text says, "I praise the Supreme Lord Achyuta by words eternal and non-eternal."
+
+In the Paushyayana Sruti, the following statement supported by a reasoning is made as to Speech being unborn. Hence the Sutrakara says :
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 ‘एतस्माज्जायते प्राणो मनः सर्वेन्द्रियाणि च’ इतीतरेन्द्रियेभ्यः पूर्वमुत्पत्त्युक्तेन मनसोऽ-नुत्पत्तिर्युज्यते । विशेषश्रुतिगतिरल्पोपचयोऽत्र ।
@@ -72,3 +83,13 @@ title = "०२ मनोधिकरणम्"
 इन्द्रियाणामिति ॥ मनोव्यतिरिक्तेन्द्रियाणामित्यर्थः । यदाहुर्वायुपुराणे ॥ सर्वप्रमाणेति ॥ ‘सोऽनादिना पुण्येन पापेन चानुबद्धः’ इत्यादिप्रमाणेत्यर्थः । नित्यमनुत्पत्तिमत् । मन उत्पत्तिमदेव कुतस् तेभ्यः प्राणेभ्यः प्राक् पूर्वं श्रुतेरेतस्मादिति मन उत्पत्तिश्रुतेरित्यर्थः ॥ अत एवेति ॥ उक्तरीत्या मनसोऽनादित्वेन पुंसो वियोगाभावान् न ह्यमनाः पुमांस्तिष्ठतीत्युक्तयुक्तिविरोधो नेत्यर्थः ॥ न च विशेष्येति ॥ अन्येन्द्रियाण्यनित्यकोटौ निक्षिप्य विशेष्यमनसो नित्यत्वोक्तिविरोध इत्यर्थः ।
 
 ॥ इति मनोऽधिकरणम् ॥
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+तदनुत्पत्तीति स्मृतिसमुच्चये चशब्दः । तस्य मनसः । तेभ्योऽन्येन्द्रियेभ्यः प्राक्पूर्वं उत्पन्नत्वेन । श्रुतेः "मनः सर्वेन्द्रियाणि
+
+च’ (मुं.२-१-३) इति श्रवणटात् । मन उत्पत्तिमददेव न त्वनुत्पत्तिमदित्यर्थः ॥
+
+॥ तत्पूर्वकत्वाधिकरणम् ॥
+</details>
+

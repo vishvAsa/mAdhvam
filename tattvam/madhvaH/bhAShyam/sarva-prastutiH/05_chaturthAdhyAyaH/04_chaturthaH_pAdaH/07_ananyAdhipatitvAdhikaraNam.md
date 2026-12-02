@@ -23,6 +23,13 @@ title = "०७ अनन्याधिपतित्वाधिकरणम�
 
 ॥ इति अनन्याधिपतित्वाधिकरणम् ॥ ७ ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**And for this very reason, (the released) is without any other ruler, i.e., other than the higher souls and the Lord.**
+
+For the very reason that the released has real desires, (he is not under the control of any other than the Supreme Being and those released souls that are his superiors). The Varaha Purana has the following : "Of all the released the Supreme Lord Vishnu is doubtless the sole ruler,—equally of all from Brahman the four-faced down to men. Next to Narayana, from Prana to Naman (from Brahma to Usha) all are in regular order the lords of those below them; so also are the preceptors by whom right knowledge has been firmly implanted in them; and it is a fact beyond doubt that the released have no ruler over them other than the aforesaid."
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 यथा लोके परतन्त्राणां न स्वस्वामिसम्बन्धनियतिः । कदाचिदन्यनियतत्वं च दृश्यते । नैवं मुक्तानामित्याह अत एव चानन्याधिपतिः ॥ अयमस्माकमेव नियम्यः स्यादिति तेषां सत्यसङ्कल्पत्वादहमियतामेव नियम्यः स्यामिति तस्यापि सत्यसङ्कल्पत्वात् पर एव ब्रह्मादीनां मनुष्यान्तानामविशेषेणाधिपतिः । अवरेषां ब्रह्माद्युषः पर्यन्ताश्च क्रमेण । एतेभ्यो नियताधि-पतिभ्योऽन्याधिपतिमुक्तानां नास्ति । चकारादन्याधिपतित्वे प्रमाणाभावात् । न च बहूनामाधि-पत्येऽपि तन्नियम्यस्य व्यग्रतापत्तिः । तदैकमत्यस्य प्रसाधितत्वात् ॥
@@ -68,3 +75,11 @@ title = "०७ अनन्याधिपतित्वाधिकरणम�
 प्रतिहारेति ॥ द्वारपालका इत्यर्थः ॥ ॐ अत एव चानन्याधिपतिः ॐ ॥ मुक्तोऽनन्याधिपतिः स्वोत्तमेभ्योऽन्याधिपतिरहितः । कुतो ऽत एव सत्यसङ्कल्पादेवेत्यर्थः ॥
 
 ॥ इति अनन्याधिपतित्वाधिकरणम् ॥ ७ ॥
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+चशब्दो विरुद्धशङ्काव्यावतर्कः । अनन्याधिपतिः मुक्तः स्वोत्तमस्वकीयान्याधिपतियुक्तो न । कुतः अत एव सत्यसङ्कल्पत्वादेवेत्यर्थः ।
+
+॥ ८ ॥ अभावाधिकरणम् ॥
+</details>
+

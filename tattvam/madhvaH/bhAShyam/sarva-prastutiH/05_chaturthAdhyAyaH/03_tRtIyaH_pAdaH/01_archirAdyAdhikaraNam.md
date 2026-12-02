@@ -25,6 +25,15 @@ title = "०१ अर्चिराद्याधिकरणम्"
 
 ॥ इति अर्चिराद्याधिकरणम् ॥ १ ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**(The departed wise goes to Brahman by the one path only) commencing with Light, on account of that being widely known (being distinctly stated in Sruti and Smriti).**
+
+In this Pada, the route and that which is to be reached are described.
+
+"They go to Light, from Light to the Day ; from the Day to the waxing (bright) half of the month" (Ch. V. 10. 1). Thus Light is declared to be the first (that is reached)." When the wise person (soul) departs from this body, he reaches Vayu (called Pravaha)" (Bri. VII. 10.1). This text appears to say that the departed first goes to Vayu. (But) here the reaching of Light only is the first stage. The Brahma Tarka has the following: 'There are only two paths established, that which commences with Light for the passage of the wise, and that which commences with smoke for the passage of those who perform (sacrificial) acts, as conclusively known from a thoroughly sound enquiry into all the Vedas. Fire and Light are the two forms in which the deity Agni remains in the same city (region). The wise going to Brahman first reaches Fire and then Light before going to others; for the venerable one is in the same city in two forms; and Soma to be hereafter spoken of being the son of Agni, no inconsistency arises.
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 अथ यथोक्तमार्गेण शरीरादुत्क्रान्तस्य ब्रह्म जिगमिषोर्गतिर्मार्ग उच्यते । स्मरणनिमित्तत्वं हि गतेरुक्तम् । अतश्च गतिप्रकारो विचारणीय इति तद्गम्यविशेषश्च निरूप्यतेऽस्मिन्पादे । कार्यं बाद-रिरित्यादिना गम्यविचारः, तत्पर्यन्तं मार्गविचारः । अर्चिरादिना तत्प्रथितेः ॥ ‘ये चेमेऽरण्ये श्रद्धा तप इत्युपासते तेऽर्चिषमभिसम्भवन्त्यर्चिषोऽहरह्न आपूर्यमाणपक्षम्’ इत्यादिश्रुतौ ब्रह्म यास्यतां मार्ग-स्थानां सम्भावकानां देवानामर्चिर्देवस्य प्राथम्यं श्रूयते । श्रद्धया ज्ञानादिरूपं ब्रह्मोपासत इत्यर्थः । ‘यदा ह वै पुरुषोऽस्मांल्लोकात्प्रैति स वायुमागच्छति’ इत्यत्र वायोः । तत्र संशयः । किं वायोः प्रथमप्राप्यत्वमुतार्चिर्देवस्येति । वायोरिति प्राप्तम् । यदाऽस्मांल्लोकात्प्रैति तदा वायुमागच्छतीति स्पष्टं श्रूयमाणस्यान्यथाकर्तुमशक्यत्वात् । न चार्चिःप्राप्तिरुत्क्रान्त्यनन्तरमेवेति श्रूयते । न चाभिसम्भवः प्राप्तिरिति निश्चेतुं शक्यते । न च तत्रोत्क्रान्तिः श्रूयते । ‘उपासते तेऽर्चिषमभि-सम्भवन्ति’ इति हि श्रुतिः । अत्रोच्यते । अर्चिष एव प्रथमप्राप्यत्वम् । ‘सर्वे वा एत उत्क्रामन्ति तेऽर्चिषमेवाभियन्ति’ इति श्रुत्यन्तरात् । अतोऽभिसम्भवन्तीति श्रुतेश्चायमर्थो गम्यते । अहरादीनां सहपठितानां श्रुत्यन्तरे प्राप्यत्वसिद्धेश्च । ‘अर्चिषमेवाभिसंविशन्तीति’ इति चास्यामेव स्थानान्तरे श्रूयमाणत्वात् । अतोऽर्चिरादिना मार्गेणैवोत्क्रान्ता यान्ति । तदेव स्पष्टयति– ‘द्वावेव मार्गौ प्रथितावर्चिरादिर्विपश्चिताम्’ इति । न चाग्निर्ज्योतिरित्यादिवाक्यविरोध इत्याह– ‘अग्निर्ज्योतिरिति द्वेधैवार्चिषः सम्प्रतिष्ठितिः’ इत्यादिना ।
@@ -74,3 +83,11 @@ title = "०१ अर्चिराद्याधिकरणम्"
 अर्चिरेवादिर्यस्य तेन मार्गेण गच्छति कुतः, तत्प्रथितेस् तस्योक्तमार्गस्य तेऽर्चिषमिति श्रुतौ प्रसिद्धेरित्यर्थः ॥ अयोगेति ॥ स्वगन्तव्यमार्गनिर्णयादिति भावः ॥ सोमादनन्तरमिति ॥ सोमं वैश्वानरं चेन्द्रमित्युक्तेरिति भावः ॥ प्रबलश्रुत्यनुसारेणेति ॥ उदाहृतश्रुतिस्मृतिसाहित्येन तेऽर्चिष-मभिसंविशन्तीति प्रबलश्रुत्यनुसारेणेत्यर्थः ।
 
 ॥ इति अर्चिराद्याधिकरणम् ॥ १ ॥
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+उत्क्रान्तो ज्ञानी अचिर्रादिना मार्गेण गच्छति । कुतः तत्प्रथितेःप्रस्य "तेऽचिर्षमभिसम्भवन्ति’ इति (छां.५-१०-१) श्रुतौ तस्यार्थस्य प्रसिद्धत्वादित्यर्थः ।
+
+॥ २ ॥ वायुशब्दाधिकरणम् ॥
+</details>
+

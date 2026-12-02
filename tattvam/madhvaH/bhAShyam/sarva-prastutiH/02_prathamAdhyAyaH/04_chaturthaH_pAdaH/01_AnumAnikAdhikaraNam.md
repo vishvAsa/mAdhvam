@@ -21,6 +21,19 @@ title = "०१ आनुमानिकाधिकरणम्"
 
 ‘अक्षरं ब्रह्म परमम्’ इत्युक्त्वा ‘अव्यक्तोऽक्षर उच्यते’ (भ.गी.८-३,२१) इति वचनाच्च ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**If it be said that that which is inferred (to be the cause, viz., the Pradhana, etc.,) is, as some read, declared by the terms 'Avyakta,' 'Giva', etc.; this is denied; (but the terms denote Brahman only), as scripture shows; for the terms denote them, only on account of the Lord's abiding in them which are like unto the incapable body.**
+
+In this Pada, the Sutrakara shows, with special reasons, how even the words which by the scriptural acceptation, by the characteristics connoted, etc., are known to denote only other objects, are in their entirety declaring Vishnu only.
+
+In the fourth Sutra of this Adhyaya, all the words have been said to declare the qualities of Brahman only. But that position cannot be maintained. For the Pradhana which is inferred by the Sankhyas (to be the Maker) is also spoken of by some Sakhins, as in the Katha text; "The supreme person (proceeds) from Avyakta, i.e., the Pradhana)." (III. 11). This we deny. The lifeless matter having a dependent existence and as such resembling a body (for the soul that rules it), only the supreme Lord who dwells in and rules the Pradhana is to be taken by the word Avyakta in the texts concerned—(the same Lord whom, as has been said, all the words declare).
+
+The termination 'Ka' used in this aphorism denotes the 'baseness' or incapability of the Pradhana, i.e., the Pradhana or matter is considered base; for by itself it is not capable of producing anything and consequently it cannot be the absolute and intelligent cause of the world. The word Avyakta which (primarily) declares the supreme Lord alone, also denotes the other (Pradhana) for it is dependent upon Him and guided by Him, and it is consequently like unto a body of the Lord This is expressed in the Rik (X. 129. 3) thus:—That (Lord) which is perfect was concealed by the base (matter), (and was still resplendent in its supremacy by its boundless wisdom).
+
+In the Pippalada Sakha, the following is said, “He that knows the Lord Hari who is unchangeable, blissful, and not associated with (the subtle body) of the sixteen parts, who does everything unconcerned, who is perfect and the maker and protector of all, he is released from (fear, the bondage of life), when he has seen the Lord). This is also seen, from the Gita which says ‘Akshara, the Imperishable, is the Para Brahman,’ and subsequently, ‘The Akshara is called Avyakta’ (VIII. 3-21).
+</details>
+
 ### **सत्तर्कदीपावली**
 
 अधिगते सर्वाधिकासाधारणे समन्वये अतिमुख्याधिकारिविषये महासमन्वये दुर्गमेऽपि बुद्धिरप्रभवतीत्यधुना सोऽभिधीयते भगवत इति भावेन पादार्थमाह ॥ श्रुतिलिङ्गादिभिरिति ॥ न चान्यत्र प्रसिद्धानामन्नप्राणेन्द्रादिशब्दानां समन्वयः प्रथमपाद एवोक्तः, न हि विष्ण्वावपि प्रसिद्धाः । तथा च सति तृतीयपादभेदानुपपत्तिरित्यत उक्तम् ॥ श्रुतिलिङ्गादिभिरिति ॥ अत्र प्राणेन्द्रादिशब्दानां बलवच्छ्रुत्यादिभिर् विष्णौ समन्वय उक्तः । दुःखादिशब्दानां तु तैरप्यन्यत्रैव प्रसिद्धेः । प्रसिद्धश्चायं विशेषोऽन्नादिशब्देभ्यो दुःखादिशब्दानाम् । न चैतत्पादतया गोचरः कोऽपि वैदिकशब्दः दुर्गमत्वेऽपि शिष्यत इति वोत्तराधिकरण एकस्मिन्नेव स्वरवर्णपदात्मनापि सर्ववेदसमन्वयाभिधानाद् वा सामस्त्येनेति । न चैवं सति भगवतः पुनरुक्तिसम्भवो वा शङ्कनीय इत्याह ॥ विशेषहेतुभिरिति ॥ ननु येषां वेदवचसामन्यपरत्वे ब्रह्मलक्षणमतिव्यापकं स्यात्तेषामेव समन्वयोऽभिधेयो न तु सर्वेषामिति शङ्कां परिहरत्सूत्रमुपन्यस्य तदंशोक्तं पूर्वपक्षं सविषयलक्षणमुक्तं सर्वजगज्जन्मादिकारणत्वात्सम्पूर्णं ब्रह्मेति । तदुभयं चास्य मूलम् । न ह्यानुमानिकमपि गुणसर्वस्वं शास्त्रं विना विशेषेण ज्ञातुं शक्यम् ॥ अयमयं भगवद्गुण इति ॥ अतस्तद्विशेषतो विज्ञापयितुं सर्वशब्दसमन्वयश्चतुर्थसूत्र उक्तः ॥ तन्न युज्यते इति ॥ यस्मात्साङ्ख्यानुमानकल्पितमचित्प्रधानमप्यादिकार्यात्, महतः परं विविधकार्याश्रयत्वेन व्याप्त-मपि तत्तद्दोषानोक्तमिति सूक्ष्मं चेत्यादि महागुणमुच्यते । नायमव्यक्तशब्दार्थो भगवान् अव्यक्तात्पुरुषः पर इत्यस्य पुरुषादवरत्वावगमात् । पुरुषश्च अव्यक्तात्परतोऽत्र जीवो भवितुमर्हति तस्य योनिमन्ये प्रपद्यन्त इत्यादिदुःखसम्बन्धावगमात् । न च भगवान् दुःखी बद्धो अवरो वा सर्वप्रमाणविरोधात् । अतोऽत्र गुह्यं ब्रह्मेत्यादिवाक्यपर्यालोचनया अर्थाज्जीव-परयोरैक्यमागच्छतीत्यनया दिशा पूर्वपक्षकरणन्यायेन पूर्वपक्ष इति भावः । सिद्धान्तांशं व्याचष्टे ॥ नेत्यादिना ॥ जीवे हिंसाहेतुत्वात्तत्प्रेर्यमाणत्वाच्छरीररूपकमव्यक्तम् । तस्यैव भगवत एव । जीवस्य तच्छरीरत्वावगमात् । य आत्मा शरीरं यस्य तेजः शरीरमित्यादौ शरीरतद्वतोश्च एकनियम्यत्वदर्शनात् । तद्गतस्य हरेरेव अव्यक्तनाम्ना उक्तेर्न उक्तदोष इत्यर्थः । शरीरस्य रूपमिव रूपमस्येति शरीररूपम् । जडाव्यक्तं तु शरीररूपमपि सम्यक् न भवति तुच्छशब्दा-दित्येतदर्थः कप्रत्यय इत्याह ॥ कप्रत्यय इति ॥ ननु मञ्चस्थे मञ्चशब्दवदव्यक्त-गहराव्यक्तशब्दश्चौपचारिकस् तत्र स्यादित्यत आह ॥ परमात्मन एवेति ॥ तुच्छतमेतज् जडाव्यक्तिं विन्यस्तं चात्र परमात्मेत्येतदर्थत्वेन सूत्रोपात्तश्रुतिं दर्शयति ॥ तुच्छेनेति ॥ तुच्छं न भवति गुणतो तमः शब्दोक्तम् आसमन्तात् सर्वैर्गुणैर् भूमात्मकम् । आनीदवातमित्युक्तं ब्रह्म । एवमव्यक्तविन्यस्तस्य परमात्मन एवाव्यक्तशब्दः साङ्ख्यश्चेत्तत्र तस्य प्रयोगो योगश्चा-पेक्षितः । तत्र तावत्प्रयोगश्च शब्दसूचितश्रुतीतिहासयोरस्तीत्याह ॥ अव्यक्तमित्यादिना ॥
@@ -115,6 +128,18 @@ title = "०१ आनुमानिकाधिकरणम्"
 
 ॐ सूक्ष्मं तु तदर्हत्वात् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+अपिरेवार्थे । चः स्मृतिसमुच्चये । तथा च यतः आनुमानिकं सांख्यानुमानकल्पितं प्राधानाद्येव । एकेषां शाखिनां शाखासु स्थितै; "अव्यक्तात्पुरुषः’ (कठ.१-३-११) इत्यादिवाक्यगताव्यक्तादिशब्दैरुच्यते । अतो न विष्णोः सर्वशब्दवाच्यत्वं युज्यत
+
+इति चेन्न । यतः विष्णुरेवाव्यक्तादिशब्दवाच्यः । न प्रधानादिः । तत्कुतः? यतः "अव्यक्तम्’ (पिप्पलादशा) इति श्रुतिः "अव्यक्तोऽक्षणः’ (भ.गी.८-२१) इति स्मृतिश्च । दर्शयति विष्णोरेवाव्यक्तादिशब्दवाच्यत्वं प्रतिपादयति । अत इत्यथर्ः । कथं तर्ह्यन्यत्राव्यक्तादिशब्दव्यवहार इत्यत उक्तम् । शरीररूपकेत्यादि । कप्रत्ययः कुत्सने । तथा च शरीररूपकविन्यस्तगृहीते; । यथा शरीरं पुरुषतन्त्रम् । तथा परमात्मतन्त्रत्वेन निमित्तेन शरीरसमे कुत्सितत्वात् वस्तुतः अशरीरे प्रधानादौ । विन्यस्तस्य स्थितस्य परमात्मन एवाव्यक्तादिशब्दैः गृहीतेः ग्रहणात् । तथा च परमात्मसम्बन्धादेवान्यत्र प्रकृत्यादवव्यक्तादिशब्दवाच्यत्वव्यवहार इत्यर्थः ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : अत्रैश्वर्यविरोधिव्यवरत्व दुःखित्वार्थकशब्दाः समन्वीयंते । अत्राव्यक्तजीव-बद्धादिशब्दो योग्यतयाऽन्वेति । अपिरेवार्थे । आनुमानिकमिति जीवादेरुपलक्षणम् । तत्त्वित्यस्ति । "अव्यक्तात्पुरुषः परः" "जीवा एव तु दुःखिन" इत्युक्ताव्यक्तादिशब्दमानुमानिकमप्यनुमानगम्यम् । शैषिकठक् । प्रधानादिरेव केषांचिच्छाखामुपत इति चेन्न । अव्यक्तादि तसु परम मुख्यवृत्या ब्रह्मैव न प्रधानादि । कुतः । दर्शयति च । दर्शयतीति श्रुतिः चशब्देन स्मृतिः । "अव्यक्त मचलं शांत" मिति श्रुतिः "अव्यक्तोऽक्षर उच्यत" इति स्मृतिश्च तथा "अनेन जीवेनात्मने" ति श्रुतिः । "जीवो विनयिता साक्षी" ति स्मृतिश्चाव्यक्तादि ब्रह्मेति यतो दर्शयति तस्मादित्यर्थः । विष्णोरेवाव्यक्तादि शब्दवाच्यत्वे कथमन्यत्र व्यवहार इत्यत उक्तम् । शरीरोति । शरीरस्य रूपमिव रूपं यस्य तच्छरीररूपं कुत्सितं शरीररूपं शरीररूपकं प्रधानादि तत्र विन्यस्तस्य तत्र स्थितस्य विष्णोरव्यक्तादिपदेन गृहीते रित्यर्थः । विन्यस्तेत्युक्त्या अव्यक्तादिशब्दवाच्य ब्रह्मसंबंधाप्रधानादावव्यक्तादिशब्दव्यवहार इति दर्शितम् । वैपरीत्यं किं नेत्यतः शरीरेति । जीवशरीरं यथा तत्तंत्र तथा प्रधानादपि ब्रह्मतंत्र मिति । मुख्यशरीरं कुतो नेत्यतः केति । न हि कुत्सितं मुख्य शरीरं भवतीति भावः । स्थितेति वाक्ये विन्यस्तेत्युक्तिः प्रधानादिविशिष्टस्यैवाव्यक्तादिपदेन गृहीतिर्नेन केवल्येति वक्तुम् ॥ श्रौतस्मार्तप्रयोगेण्यव्यक्तादिशब्दस्य विष्णौ मुख्यत्वं कुतः इत्यत आह ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ सूक्ष्मं तु तदर्हत्वात् ॐ ॥ २ ॥
@@ -126,6 +151,13 @@ title = "०१ आनुमानिकाधिकरणम्"
 यत्तल्लोका न विदुर्लोकसारं विन्दन्त्येतत्कवयो योगनिष्ठाः ॥’
 
 इति च पिप्पलादशाखायाम् । मुख्ये च विद्यमाने नामुख्यं युक्तम् ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**(The term Avyakta means) only the subtle, for it (what is subtle) is fit to be so designated.**
+
+By the word Avyakta ‘not manifest’ is expressed only what is subtle. For only that which is subtle may (naturally) be not manifest. The Brahman being most subtle in its character, is rightly spoken of (as not manifest) and the (absolute) subtlety is perfectly true of Him alone. It is said in the Pippalada Sakha, “That most subtle thing which ought to be known is the eternal nature of Vishnu, the wise say, “that which the multitude does not understand and which is the most exalted above all things of the world, the wise who are deep in meditation find.” And while the thing which the word primarily denotes is presented, it is not justifiable to take that which is denoted (by the word) in the secondary sense.
+</details>
 
 ### **सत्तर्कदीपावली**
 
@@ -183,6 +215,11 @@ title = "०१ आनुमानिकाधिकरणम्"
 
 ॐ तदधीनत्वादर्थवत् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+यतः सूक्ष्मं तु सूक्ष्ममेवाव्यक्तशब्दवाच्यम् । कुतः? तदर्हत्वात् तस्य सूक्ष्मस्य अव्यक्तशब्दप्रवृत्तिनिमित्तयोग्यत्वात् । तत्र च सूक्ष्मत्वं विष्णोरेव । अतस्तस्वाव्यक्तशब्दवाच्यत्वमित्यर्थः ॥
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ तदधीनत्वादर्थवत् ॐ ॥ ३ ॥
@@ -192,6 +229,13 @@ title = "०१ आनुमानिकाधिकरणम्"
 ‘यदधीनो गुणो यस्य तद्गुणी सोऽभिधीयते ।
 
 यथा जीवः परात्मेति यथा राजा जयीत्यपि’ इति च स्कान्दे ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**(On the other hand), other things (also) can be secondarily denoted by the names of the Supreme Being), for their attributes connoted by the names are under his control.**
+
+The qualities of being subtle, etc., being under His control, become fully significant, only when these qualities of being subtle, great, low, etc., are understood to point to Brahman. Accordingly the Skānda says, "He who is the cause of a certain excellence or quality in another, is himself said to possess that excellence or quality, just as the Supreme Lord is spoken of as the soul, for the very essence (existence) of the soul depends upon the Lord, and as the king is said to be victorious when the soldier has won a victory for him, (because, but for the king, the soldier could not have proceded to achieve the victory).
+</details>
 
 ### **सत्तर्कदीपावली**
 
@@ -251,11 +295,23 @@ title = "०१ आनुमानिकाधिकरणम्"
 
 ॐ ज्ञेयत्वावचनाच्च ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+दर्शयति चेत्यत्रत्यश्चशब्दोऽनुवर्तते । परमात्मन्येव परावदुःखिबद्धत्वादिवाचिशब्दजातम् । अर्थवत् प्रवृत्तिनिमित्तरूपार्थवत् । न व्यर्थम् । कुतः? तदधीनत्वात् तेषां प्रधानादिगतपरावरत्वादिधर्माणां भगवदधीनत्वात् । तथा चान्यगतप्रवृत्तिनिमित्तस्वामित्वेन निमित्तेनापि भगवति परावरादिशब्दप्रयोगो युक्त एवेत्यर्थः ॥
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ ज्ञेयत्वावचनाच्च ॐ ॥ ४ ॥
 
 अन्यस्य न वाच्यत्वं युज्यते ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**And because the (other things) are not required by scripture to be known (to be made the object of knowledge, for the purpose of obtaining release).**
+
+Consequently other things cannot be reasonably accepted as declared (by the words Avyakta, &c.).
+</details>
 
 ### **सत्तर्कदीपावली**
 
@@ -297,11 +353,30 @@ title = "०१ आनुमानिकाधिकरणम्"
 
 ॐ वदतीति चेन्न प्राज्ञो हि ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+"तमेवैकं जानथ’ (मुं.२-२-५०) इति विष्णोरेव मोक्षार्थं ज्ञेयत्ववचनात् । अन्येषां तदवचनात् । प्रत्युत विमुञ्चथेति हेयत्ववचनात् । अत्रत्याव्यक्तादि शब्दैर्विष्णुरेव वाच्य इत्यर्थः ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : तुरेव । सूक्ष्ममेव वस्त्वव्यक्तशब्दमित्यर्थः । अव्यक्तत्वस्यैव तच्छब्दनिमित्तत्वा-त्कथमेतदित्यत उक्तम् । तदर्हत्वात् । तदिति तंत्रम् । तस्य सूक्ष्मस्य तस्य प्रकृताव्यक्तत्वस्यार्हत्वादित्यर्थः । सूक्ष्मस्यैवाव्यक्तशब्दप्रवृत्तिनिमित्ताव्यक्ताहत्वात्तदव्यक्तशब्दवाच्यं ब्रह्मैव । "यत्तत्सूक्ष्मं परमं वेदितव्य" मित्यादेस्सूक्ष्मतममित्यव्यक्तशब्दमुख्यार्थ इति भावः । जीवादिपदनिमित्तप्राणधारकत्वादेरुपलक्षणमेतत् ॥ ननु विष्णोरव्यक्तादिशब्दमुख्यार्थत्वेपीह परत्वावधित्वार्थकपंचम्याक्षिप्तावरत्वदुःखित्वादेश्चायोगेन पंचम्यादेर्न्यर्थतापत्तेर्नाव्यक्तादिशब्दं ब्रह्येत्यत आह । तंत्र : अव्यरत्वाक्षेपकावधित्वादिवाच्चिपंचम्यादि शब्दजातमित्यन्वेति । अर्थवत्परब्रह्म-ण्यर्थवत् न व्यर्थम् । कुतः । तदधीनत्वात् । अवरत्वदुःखित्वादि तन्निमित्तधर्मणां तस्य विन्यस्तपदेन प्रकृतस्य ब्रह्मणोऽधीनत्वादित्यर्थः । ब्रह्मणस्वरत्वादेर्भावेपि अन्यगतावरत्वा-दित्तदधीनत्वात्र तद्वाचिशब्दो राशि जयिशब्दवदिति भावः ॥ इतश्च मुख्यतोऽव्यक्तादि-शब्दं ब्रह्मेत्याह । तंत्र : अव्यक्तजीवादिशब्दमुख्यार्थो ब्रह्मैव । नानुमानिकादिः । "तमेवैकं जानथात्मा-नमि" ति ब्रह्मण एव मुमुक्षुज्ञेयत्ववचनात् आनुमानिकादेर्ज्ञेयत्वावचनाच्चेत्यर्थः । ब्रह्म तदन्ययोर्मुमुक्षुज्ञेयत्वोक्त्यनुक्तिभ्यां मोक्षार्थत्वेदानी प्रत्याक्यं तत्पर्यस्यार्थ-"दावंते च मध्ये चे" त्यादिना सिद्धेः । इतः प्रामुख्यप्रवृत्त्यर्थाव्यक्तादिशब्दमुख्यार्थो ब्रह्मैवेति भावः ॥ उक्तमाक्षिप्याह ।
+
+तंत्र : ज्ञेयत्ववचनमन्यस्यापि सिद्धम् । यतो "महतः परं ध्रुवं निचाय्य तं मृत्यु मुखाप्रमुच्यत" इति महत्परत्वलिंगेन प्रधानस्यापि मुमुक्षुज्ञेयत्वं वदति श्रुतिरिति चेन्न । प्राज्ञो हि यस्माद्प्राज्ञो विष्णुरत्रोच्यत इत्यर्थः । सर्वतः परे महत्परत्वं युक्तमिति भावः ॥ विष्णुग्रहणे किं कारणमत आह । तंत्र : "सोऽध्वनः पारमाप्नोति तद्विष्णोः परमं पद मि" ति प्रकरणोक्तार्थोपासकस्य विष्णुपदप्राप्त्युक्त्या निर्णीतप्रकरणाप्राज्ञस्तत्रोच्यत इत्यन्वयः ॥ इतश्च प्राज्ञ एव निवाय्यवाक्योक्त इत्याह । तंत्र : आवच्चशब्दो मुक्तिसमुच्चये । न केवलं प्रकरणादिति । अन्यः प्रश्नोपन्यासस-मुच्चये । प्राज्ञ इत्यꣳस्ति । बुद्धिस्थत्वादेरदुप्त्रनिषदीत्यन्वेति ॥ "एवं वातिमन्युस्त्वां दद्यशिज्ञान-स्त्युमुखान्प्रमुक्तमि" ति "स्वर्ग्यमग्नि नाचिकेतः प्रजानति" ति "देवैरत्रापि विचि-
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ वदतीति चेन्न प्राज्ञो हि ॐ ॥ ५ ॥
 
 ‘महतः परं ध्रुवं निचाय्य तं मृत्युमुखात्प्रमुच्यत’ (क.उ.१-३-१५) इति ज्ञेयत्वं वदतीति चेन्न । प्राज्ञः परमात्मा हि तत्रोच्यते । ‘अणोरणीयान्महतो महीयान्’ (क.उ.१-२-२०) इति तस्यैव हि महतो महत्वम् । सर्वस्मात्परस्य महतोऽपि परत्वं युज्यते ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**If it be said that scripture speaks of other things; we say, 'no'; for it is the omniscient Lord (that is spoken of by all the terms).**
+
+From the text, "Having known that which is unchangeable and higher than the 'Mahat,' he (the soul) becomes rescued from the jaws of death (Samsara)" (Kath. III. 15), it may be argued that the 'Avyakta' (the Pradhana) is required to be known. But this cannot be; for in that text, (only) the Supreme Lord called the Omniscient is spoken of. And according to the text, "He who is subtler than the subtle, greater than the great" (Kath. 2-20), the state of being greater than the great can indeed be predicated only of Him; and it is right to hold that, He who is greater than all, is greater than 'Mahat.'
+</details>
 
 ### **सत्तर्कदीपावली**
 
@@ -341,11 +416,23 @@ title = "०१ आनुमानिकाधिकरणम्"
 
 ॐ प्रकरणात् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+ननु अनाद्यनन्तमिति काठकवाक्यम् । वदति प्रधानं प्रतिपाद्यते । इतीति तस्यापि ज्ञेयत्वमस्तीतिचेन्न । कुतः? हि यतः । प्राज्ञः प्राज्ञशब्दित; परमात्मैव तत्र प्रतिपाद्यते न प्रधानम् । अतो न तस्य ज्ञेयत्वं मन्तव्यमित्यर्थः ॥
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ प्रकरणात् ॐ ॥ ६ ॥
 
 ‘सोऽध्वनः पारमाप्नोति तद्विष्णोः परमं पदम्’ (क.उ. १-३-९) इति तस्य ह्येतत्प्रकरणम् ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**From the topic of the passage, (it is Brahman only that is subtle, etc.)**
+
+For the text, 'He who understands that all including himself is dependent upon the Lord, reaches the end of life's journey and the final resting place which is the exalted kingdom of Vishnu, shows that this passage refers to Him.
+</details>
 
 ### **सत्तर्कदीपावली**
 
@@ -389,6 +476,11 @@ title = "०१ आनुमानिकाधिकरणम्"
 
 ॐ त्रयाणामेव चैवमुपन्यासः प्रश्नश्च ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+वैष्णवरूपाणां त्रयाणां प्रकरणबलाच्च प्राज्ञ एवात्र प्रतिपाद्य इत्यर्थः ॥
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ त्रयाणामेव चैवमुपन्यासः प्रश्नश्च ॐ ॥ ७ ॥
@@ -396,6 +488,15 @@ title = "०१ आनुमानिकाधिकरणम्"
 त्रयाणामेव पितृसौमनस्यस्वर्ग्याग्निपरमात्मनां प्रश्न उपन्यासश्च ।
 
 ‘अविज्ञातप्रार्थनं च प्रश्न इत्यभिधीयत’ ॥ इति वचनान्न विरोधः ॥ ७ ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**And (because of the whole Upanishad dealing) with the explanation of, as well as the question on, the same three topics.**
+
+For the Kâthaka Upanishad treats only of the three boons prayed for by Nachiketas, viz., reconciliation to his father, the sacred fire leading to svarga, and the nature of the Supreme Lord (to be reached when released from the body), and (Yama's) answers regarding the same three points of enquiry.
+
+A request 'to know what is not (already) known is also called a question. From this explanation given in Smriti, there is no difficulty caused by the use (in this aphorism) of the word 'question.'
+</details>
 
 ### **सत्तर्कदीपावली**
 
@@ -471,11 +572,23 @@ title = "०१ आनुमानिकाधिकरणम्"
 
 ॐ महद्वच्च ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+युक्तिसमुच्चये चो यत इत्यथरे च । एवशब्दः प्रकारत्रैविध्यपरामर्शकः । तथा च यतः एवं त्रयाणामेव पितृसौमनस्यस्वर्ग्याग्निपरमात्मरूपाणां त्रयाणामेव । तद्विषयक एव प्रश्नः नचिकेतऋषिणा यमं प्रति कृतः । तेषामेवोपन्यासः प्रतिवचनं चात्र प्रकरणष दृश्यते । अतो नात्र प्रधाने प्रतिपाद्यमित्यर्थः ॥
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ महद्वच्च ॐ ॥ ८ ॥
 
 यथा महच्छब्दो महत्तत्वे प्रसिद्धोऽपि परममहत्त्वात्परमात्मन एव मुख्य एव-मितरेऽपि ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**And like the word 'Mahat' (the great.)**
+
+Just as the word 'Mahat' (the great) though generally accepted to denote the 'Mahat Tatva' (a material principle) is still applicable to the Supreme Lord only (in its comprehensive sense), so also other words 'the great' in absolute.
+</details>
 
 ### **सत्तर्कदीपावली**
 
@@ -522,3 +635,54 @@ title = "०१ आनुमानिकाधिकरणम्"
 
 
 [Load More](javaऽcriptःvoid(0))
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+चः दार्ष्यान्तिकसमुच्चये । "महान्तं विभुमात्मानम्’ (कठ.१-२-२२) इत्यादिवाक्यगतमहच्छब्दस्य यथा विष्णुपरत्वमेव न महत्तत्त्वपरत्वं तद्वदव्यक्तादिशब्दस्यापीत्यर्थः ॥
+</details>
+
+## ॐ चमसवदविशेषात् ॐ
+
+## **सूत्रभाष्यम्**
+
+॥ ॐ चमसवदविशेषात् ॐ॥ ९॥
+
+यथा चमसशब्दोन्यत्र प्रसिद्धोपि ‘इदं तच्छिर एष ह्यर्वाग्बलिश्चमस ऊर्ध्वबुध्नः' इति श्रुतेः शिरोवाचकः एवमव्यक्तादिशब्दाः सर्वेन्यत्र प्रसिद्धा   
+अपि ‘नामानि सर्वाणि यमाविशन्ति तं वै विष्णुं परममुदाहरन्ति' इत्यादि श्रुतेः परमात्माभिधायका एव । अविशेषाच्छ्रुतेः ॥9॥  
+॥ इति आनुमानिकाधिकरणम् ॥1॥  
+‘वसन्ते वसन्ते ज्योतिषा यजेत' इत्यादि कर्माभिधायकस्य क्रमादिविरोधान्न युज्यत इत्यत आह-
+
+<details><summary>Subba Rau (English)</summary>
+
+**And like the word 'Chamasa' (a wooden sacrificial bowl); there being no speciality attaching to the scriptural texts.**
+
+Though the word 'Chamasa' has a well-known application to the other thing (the bowl), from the scriptural passage, "This is its head, for the bowl is like the head with its mouth below and the bottom (bulging out) above," (Bri. IV. 2-3) the word has come to denote the head. Likewise, 'Avyakta' 'the subtle' and all other terms though they by common acceptation apply to things other than Brahman, are really declaring the Supreme Lord according to the principle laid down in the text, "They, say that it is Vishnu alone whom all names comprehensively denote." For this Sruti is as authoritative as the other.
+
+"In every spring, let him sacrifice by 'Jyotishtoma.'" In such texts, the words which are the names of sacrificial acts (and their accessories) cannot be properly understood to denote Brahman (as laid down in the 4th Sutra); for otherwise there would arise the difficulty of having no sacred duties or no means of knowing these. To explain this difficulty, the Sutrakara says:
+</details>
+
+<details><summary>त्रिविक्रमपण्डिताचार्यः (तत्त्वप्रदीपः)</summary>
+
+चमसवदविशेषात् ॥
+
+यथा चमसशब्दोऽन्यत्र प्रसिद्धोऽपीदं तच्छिर एष ह्यर्वाग्बिलश्चमस ऊर्ध्वबुध्न इति श्रुतेः शिरोवाचक एवमव्यक्तादिशब्दाः सर्वेऽन्यत्र प्रसिद्धा अपि नामानि सर्वाणि यमाविशन्ति तं वै विष्णुं परममुदाहरन्तीत्यादिश्रुतेः परमात्माभिधायका एव । अविशेषाच्छृतेः ॥
+
+॥ इत्यानुमानिकाधिकरणम् ॥
+
+चमसवदविशेषात् ॥ उपचारचमसत्वमेव शिरसो न मुख्यत इति चेन्न ।
+श्रोतस्य चमसशब्दस्याबाधितविषयस्य मुख्यार्थपरित्यागे कारणाभावात् ॥ छ ॥
+
+इत्यानुमानिकाधिकरणम् वसन्ते वसन्ते ज्योतिषा यजेतेत्यादिकर्माभिधायकस्य क्रमादिविरोधान्न युज्यत इत्यत आह-
+</details>
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+चमसवत् यथा यज्ञपात्रे प्रसिद्धस्यापि चमसशब्दस्य "इदं तच्छिरः’ (बृ.४-२-३) इति श्रुतिबलेन शिरोवाचकता तद्वदव्यक्तादिशब्दस्य प्रधानादौ प्रसिद्धत्वेऽपि विष्णुवाचकत्वमेव । कुतः? "नामानि’ इति श्रुतेः । ननु तथापि कुतो विष्णुवाचकत्वम्? इत्यत उक्तम् । अविशेषादिति । "नामानि सर्वाणि’ इति श्रुतेः "इदं’ इति श्रुत्या विशेषाभावादित्यर्थः ॥
+
+॥ ज्योतिरुपक्रमाधिकणम् ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+किम्चित किले " त्येवं प्रकारेण त्रयाणां पितृसौमनस्यस्त्रर्याइग्न ब्रह्मणामेओपन्यासो यतोऽ तश्च प्राज्ञ एव तत्रोच्यत इत्यर्थः । त्रयाणामेवेति कुत इत्यत उक्तम् । प्रश्नश्चेति "सुमना यथा स्याद्गीतमन्युरि " ति "स त्वमग्नि स्वर्यमध्येषि मृत्यो प्रब्रूहि तमि " ति "येयं प्रेते विचिकित्सा मनुष्य " इति चैतत्त्रितयविषय एव प्रश्नश्च यतोऽत उपन्यासत्रयविषय इत्यर्थः । आद्यश्चो हेतौ । अंत्यः समुच्चय इत्येके । प्रश्नस्याऽऽदिवेपि प्रतिवचनस्थनिचाध्यवाक्यस्य प्रधानपरत्वशंकनात्तनिरसितुमुपन्यासस्यादावुक्तिः । त्रयाणामेव चेत्येव पूर्वविवामित्युक्तिख्यमध्ये प्रधानस्य न निवेश इति दर्शयितुं त्रिप्रकारोक्त्यर्था । उपन्यासस्योक्तत्रयविषयत्वासिध्यै प्रश्नोक्तिः ॥ ननु प्रवृत्तिनिमित्तसत्वेपि प्रयोगप्राचुर्यभावान्मुख्यतो नाव्यक्तादिशब्दं ब्रह्मेत्यत आह । सूत्रम् : ११४. ॥ ॐ महद्वच्च ॐ ॥ (१, ४, १), ८ तंत्र : च शब्दादव्यक्तादिशब्दं ब्रह्मैवेति समुचीयते । महद्वत् महच्छब्दं ब्रह्म यथा तथेत्यर्थः । महच्छब्दो महत्त्वे प्रयोगप्राचुर्यवत्वेन ब्रह्मणि तद्वदेनोपि "महांतं विभुमात्मानमि" त्यादौ यथा महत्वरूपतत्प्रवृत्तिनिमित्तसत्वान्मुख्यस्तथाऽव्यक्तादिशब्दोऽन्यत्र प्रसिध्दा ब्रह्मणि तदभावेऽपि निमित्तातिशयान्मुख्य इति भावः ॥ महच्छब्देपि विप्रतिपन्नं प्रति दृष्टांतांतरमाह । सूत्रम् : ११५. ॥ ॐ चमसवदविशेषात् ॐ ॥ (१, ४, १), ९
+</details>

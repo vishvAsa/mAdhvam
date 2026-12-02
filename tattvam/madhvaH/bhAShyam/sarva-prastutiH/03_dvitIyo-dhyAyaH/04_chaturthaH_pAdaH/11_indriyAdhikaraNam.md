@@ -25,6 +25,13 @@ title = "११ इन्द्रियाधिकरणम्"
 
 तेषां नियामकः प्राणः स्थित एवाखिलप्रभुः’ इति बृहत्संहितायाम् ।
 
+<details><summary>Subba Rau (English)</summary>
+
+**They (the breaths) other than the Chief are the organs, from the scriptural statement to that effect.**
+
+The Chief Prana being excepted, they only (the remaining twelve breaths are the organs; for the Pautrayana Sruti says, “Only twelve are said to be the organs, but the chief Prana is not an organ. For the Chief Prana is the absolute master and guide of the organs that run towards (their) objects." And in the Brihat Samhita the same is said; "The ear and other senses (five) speech and other organs (five) together with Mind and Thought, all form only twelve organs. They are called Indria (or senses) because they pass on to the object; and the all-powerful Prana, standing on from his own place, is guiding all (the senses and organs).
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 एवमस्य प्राणस्य भविष्यद्ब्रह्मणः श्रुतिस्मृतिप्रसिद्धं त्रिवृत्कुर्वतः परमादनन्तस्रष्टृत्वमनुसन्दर्श्य त्रिवृत्कृतैर्भूतैरारभ्यमाणं शरीरमधिकृत्य विचार्यते । भूतसृष्टिं जीवस्वरूपं चोक्त्वा तस्य भोग-साधनानां प्राणानां स्वरूपं निगद्य तदाधारभूतं मुख्यप्राणं चानुवर्ण्य तैर्भूतैस्त्रिवृत्कृतैरारभ्यं तस्य सप्राणस्य भोगायतनं शरीररूपं निरूपयतीति श्लिष्यते । यस्मादुत्क्रान्तस्य संसारिणो गत्यादि-निरूपणा समीपे करिष्यते । ‘यत्रास्य पुरुषस्य मृतस्याग्निं वागप्येति, वातं प्राणश्चक्षुरादित्यं मनश्चन्द्रं दिशः श्रोत्रं पृथिवी शरीरमाकाशमात्मा’ इति बृहदारण्यके । मांसादि भौमं यथाशब्दमितरयोश्च । मांसादीत्यादिशब्देन मन आदि । ‘अन्नमशितं त्रेधा विधीयते । तस्य यः स्थविष्ठो धातुस्तत्पुरीषं भवति, यो मध्यमस्तन्मांसं, योऽणिमस्तन्मनः । आपः पीतास्त्रेधा विधीयन्ते । तासां यः स्थविष्ठो धातुस्तन्मूत्रं भवति, यो मध्यमस्तल्लोहितं, योऽणिष्ठः स प्राणः । तेजोऽशितं त्रेधा विधीयते । तस्य यः स्थविष्ठो धातुस्तदस्थि भवति, यो मध्यमस्तन्मज्जा, योऽणिष्ठः सा वागन्नमयं हि सोम्य मन आपोमयः प्राणस्तेजोमयी वाक्’ इत्यादि शब्दानुकूल्येनाप्तेजसोश्च कार्यमस्मिन्नेव शरीरे लोहितास्थ्यादि ग्राह्यम् । अथवा मांसादिभौममित्युक्तमित्येतावता भौममेवेति नाशङ्कनीयम् । किन्तु अप्तेजसोश्च कार्यं यथाशब्दमङ्गीकर्तव्यम् । यद्वा वाथो विमिश्रमित्यादि श्रुतेः । विमिश्रं शरीरादि मांसादि वा । मिश्रत्वाद्भूतानीत्याचक्षते । सम्भूतत्वात् । एवं ग्रहणे ‘यत्कठिनं सा पृथिवी’ इत्याद्युक्तिविरोध इत्यत आह– पञ्चभूतात्मकं सर्वमित्यादि ॥ मांसादि सर्वमप्येकैकशः पञ्चभूतात्मकम् । तथाऽपि तत्र प्राधान्यविवक्षया भौमं मांसमित्यादि व्यवहारः ।
@@ -78,11 +85,23 @@ title = "११ इन्द्रियाधिकरणम्"
 
 ॐ भेदश्रुतेः ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+श्रेष्ठात् मुख्यप्राणात् अन्यत्र ये प्राणाः । त एवेन्द्रियाणि न तु मुख्यप्राणोऽपि । कुतः तद्वयपदेशात् द्वैदशैवेन्द्रियाणीति (पौत्रायण) श्रुतौ तथोक्तत्वादित्यर्थः ॥
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ भेदश्रुतेः ॐ ॥ १९ ॥
 
 ‘स्थित एव हीदं मुख्यप्राणः करोति कारयति बलति बालयति धत्ते धारयति प्रभुं वा एनमाहुरथेन्द्रियाणि न स्थितानि न कुर्वन्ति न कारयन्ति न बलन्ति न बालयन्ति न दधते न धारयन्ति तानि ह वा एतान्यबलानि तस्मादाहुरिन्द्रियाणि करणानि’ इति पौत्रायणश्रुतेः ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**On account of scripture declaring distinction.**
+
+For (the distinction between the Chief Prana and the Pranas who are organs, is (clearly drawn) in the Pautrayana Sruti thus: "Truly standing unmoved from where he is, the Chief Prana does all this, causes all this to be done, acts with strength, bestows strength on all this, supports all this and enables this to support; so they call him the powerful Lord. Now the organs of sense; they are not steady; they do nothing; they cause nothing to be done; they are not strong, cannot bestow strength (on other things); they do not support or enable others to support; hence these are really the weak and therefore they say that the senses are instruments."
+</details>
 
 ### ***तत्त्वप्रकाशिका***
 
@@ -109,3 +128,68 @@ title = "११ इन्द्रियाधिकरणम्"
 द्वादशप्राणानां मुख्यप्राणस्य च भेदश्रुतेर्विशेषश्रवणात्त एवेन्द्रियाणीत्यर्थः ॥ सर्वकर्तृ-कारयितृत्वेति ॥ कर्तृत्वेन कारयितृत्वेन चेत्यर्थः ।
 
 [Load More](javaऽcriptःvoid(0))
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+मुख्यप्राणस्य सर्वकर्तृत्वकारयितृत्वरूपभेदकधर्मस्यान्येषां तदभावस्य "स्थित एव हीति’ (पौत्रायण) श्रुतौ श्रुतत्वात् न तस्य चक्षुराद्यविशेष इत्यर्थः ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : तस्य प्राणवतो जीवस्य । च शब्देन प्राणानां तत्संबंधस्य चेति समुच्चीयते । तयोरप्यि "प्राणवदि" ति सन्निधापितत्वात् जीवप्राणतत्संबंधानां नित्यत्वादित्यर्थः । जीवकरणसंबंधस्य चिरकालीनत्वाज्जीवकरणत्वश्रुतिरूपचरितार्थेति "ब्रह्मणो वा एतानि करणानी" ति श्रुत्यविरोध इति भावः । संबंधनित्यत्वोक्त्यैव पूर्वौ जीवप्राणयोरपि तदुक्तिः-ऽतत्संबंधनित्यत्वार्था । संबंधिनोरभावे तदयोगात् । तंत्र : अत्र १श्रेष्ठस्येंद्रियानिंद्रियत्वश्रुत्यविरोध उच्यते । "त" इति प्राक्चशब्दोक्ताः प्राणा उच्यन्ते । श्रेष्ठादन्यत्र । मुख्यप्राणादन्ये ते प्राणा इंद्रियाणि न श्रेष्ठः । कुतः । तद्व्यपदेशात् । तस्य श्रेष्ठादन्येषामिंद्रियत्वस्य "द्वादशैवेंद्रियाण्याहुर्मुख्यप्राणस्त्वनिंद्रियमि" ति व्यपदेशादित्यर्थः । श्रेष्ठोऽनिंद्रियमिति वाच्ये श्रेष्ठादन्यत्रेत्याबुक्तिः श्रेष्ठादन्येषामिंद्रियत्वं श्रेष्ठस्यत्वनिंद्रियत्वं "प्राणा वा इंद्रियाणी" ति सामान्यश्रुतिः । श्रेष्ठादन्यप्राणविषयेति सूचयितुम् । अत ए "वान्यत्रे" ति समभ्युक्तिः ॥ एवं च श्रेष्ठोऽनिंद्रियं चेचक्षुरादिरपि तन्न स्यादीशवशत्वाविशेषादित्यत आह । तंत्र : भेदो विशेषः । "त" इति "श्रेष्ठादि" ति च पदं विपरिणम्याऽन्वेति । तेषां द्वादशप्राणानां श्रेष्ठस्य च भेदश्रुतेः त एवेंद्रियाणीत्यर्थः । "स्थित एव हीदं मुख्यप्राणः करोति कारयती" ति श्रुतौ श्रेष्ठस्य सर्वकर्तृकारयितृत्वेनेशसाम्यस्यान्येषां तद्भावस्योक्तेरिति भावः । प्राणानां श्रेष्ठस्य च केवल श्रुत्या भेदमुक्त्वा प्रत्यक्षश्रुतिभ्यां च तमाह ।
+</details>
+
+## ॐ वैलक्षण्याच्च ॐ
+
+## **सूत्रभाष्यम्**
+
+॥ ॐ वैलक्षण्याच्च ॐ॥ २०॥
+
+पुरुषापेक्षया प्रवृत्तिरिन्द्रियाणां दृश्यते न मुख्यस्य । ‘प्राणाग्नय एवैतस्मिन् पुरे जाग्रति' इति च श्रुतेः ।।20।।  
+इति इन्द्रियाधिकरणम् ।।20।।  
+‘विरिञ्चो वा इदं सर्वं विरेचयति विदधाति ब्रह्मा वाव विरिञ्च एतस्माद्धीमे रूपनामनी' इति गौपवनश्रुतिः ।   
+‘यस्माद्विरेचयेत् सर्वं विरिञ्चस्तेन भण्यते । एको हि कर्ता जगतो ब्रह्मैव च चतुर्मुखः ।।' इति च युक्तिबर्राह्मे ।  
+‘अथ कस्मादुच्यते परम इति परमाद्ध्येते नामरूपे व्याक्रियेते तस्मादेनमाहुः परम इति । अथ कस्मादुच्यते ब्रह्मेति बृहत्वात् बृंहणत्वाच्च'   
+इत्याग्निवेश्यश्रुतिः । अत आह-
+
+<details><summary>Subba Rau (English)</summary>
+
+**Also on account of distinctive characteristics:**
+
+The going forth (activity) of the senses is observed to depend upon the will of the soul; but not that of the Chief Prana. "In this body during sleep, only the Pranas (the five forms of the Chief), which are the five fires, keep waking" (Pr. IV. 3). Also from this Sruti, (it is plain that during sleep, when all the organs are closed and inactive, only the Chief Prana in his essential five forms is working).
+
+"Virincha indeed evolves this world (out of himself) and appoints it in different ways; Brahma the four-faced indeed is Virincha; from him the two things, name and form take their origin;" so says the Gaupavana Sruti, And a reason (too) is adduced in the Brâhma-Purana, "Virincha is so called, for he brings every thing (into existence) out of himself; Brahma the four-faced only is the sole maker of the world;" but the Agni-Vesya Sruti says, "Then why is He (Vishnu) called the Supreme? Verily from the Supreme (Vishnu), these, name and form, issue forth; therefore they call Him the Supreme; then why is He called Brahman? Because He is perfect and full of excellences as the creator of the world of names and forms, etc." To remove this contradiction between the texts referring to the author of name and form, the Sutrakara says:
+</details>
+
+<details><summary>त्रिविक्रमपण्डिताचार्यः (तत्त्वप्रदीपः)</summary>
+
+वैलक्षण्याच्च ॥
+
+पुरुषापेक्षया प्रवृत्तिरिन्द्रियाणां दृश्यते न मुख्यस्य ।
+प्राणाग्नय एवैतस्मिन्पुरे जाग्रतीति च श्रुतिः ॥
+
+॥ इतीन्द्रियाधिकरणम् ॥ ११ ॥
+
+मनोबुद्धी त्वेकादशद्वादशे इति । द्विवचनप्रयोगात् । उभयोः सम्भूय द्वादशत्व एकादशाभावप्रसङ्गः । दशत्वपर्यवसितत्वादितरेन्द्रियाणाम् । ज्ञानेन्द्रियाणां सप्तत्वं च मनोबुद्ध्योर्द्वित्व एव युज्यते । त इन्द्रियाणि तद्व्यपदेशादन्यत्र श्रेष्ठात् । अयमिह संग्रहः । मुख्यप्राणस्यानिन्द्रियत्वमितरेषामिन्द्रियत्वं तदधीनत्वं तेषां द्वादशत्वं चेति । अतश्चैतत्सिद्धं , करणत्वेनैषां जीवाधीनत्वमिन्द्रियाणां सर्वात्मना च मुख्यतो ब्रह्माधीनत्वमिति ॥ ॥ छ ॥
+
+इतीन्द्रियाधिकरणम् विरिञ्चो वा हदं सर्वं विरेचयति विदधाति ब्रह्मा वाव विरिञ्च एतस्माद्धीमे रुपनामनी इति गौपवनश्रुतिः ॥
+
+यस्माद्विरेचयेत्सर्वं विरिञ्चस्तेन भण्यते ।
+एको हि कर्ता जगतो ब्रह्मैव च चतुर्मुख इति च युक्तिर्ब्राह्मे ॥
+
+अथ कस्मादुच्यते परम इति परमाद्ध्यते नामरुपे व्यक्रियेते तस्मादेनमाहुः परम इति । अथ कस्मादुच्यते ब्रह्मेति बृहत्त्वाद्बृंहणाच्चेत्याग्निवेश्यश्रुतिः ॥
+
+अत आह--
+</details>
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+मुख्यप्राणस्य तदितरप्राणानाञ्च केवलेश्वराधीनत्वेश्वरजीवोभयाधीनत्वरूपवैलक्षण्यसत्त्वाच्च न तस्येन्द्रियत्वं किन्तु चक्षुरादीनामेवेत्यर्थः ॥
+
+॥ संज्ञाधिकरणम् ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : प्राणानां श्रेष्ठस्य च जीवप्रयत्नाधीनत्वतदनधीनत्वरूपवैलक्षण्यात्क्रमात्प्रत्यक्षश्रुतिभ्यां सिद्धात्तयेंद्रियाणीत्यर्थः । प्राणानां प्रवृत्तेर्जीप्रत्येव भावेन सुप्तावभावेन जीवायत्तत्वं प्रत्यक्षसिद्धम् । श्रेष्ठस्य तु "प्राणान्नय एवास्मिन् पुरे जाग्रती" इति श्रुत्या चशब्द सूचितया सिद्धमिति ध्येयम् ।
+</details>

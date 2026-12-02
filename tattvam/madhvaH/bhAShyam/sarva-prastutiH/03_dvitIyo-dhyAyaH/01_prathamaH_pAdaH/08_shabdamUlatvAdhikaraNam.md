@@ -17,6 +17,15 @@ title = "०८ शब्दमूलत्वाधिकरणम्"
 
 पुरुषोत्तमतन्त्रे ।
 
+<details><summary>Subba Rau (English)</summary>
+
+**But the same objection cannot be (urged) against the Lord because of the distinct declaration of Scripture, and because the Lord is an existence proved by (the self-evident) Scripture only.**
+
+The objection just urged against the individual soul cannot be taken to exist in the case of the Lord (being the maker). For scriptural passages do declare Him such, as Paingins' Sruti do, "He who is incompatible, yet not incompatible, who is the thinker, yet not the thinker, who is without speech, yet the speaker; who is action, yet without action,—He is the perfect and Supreme Lord."
+
+As the Lord is known only by means of Scripture which derives its authority from itself, the contradiction of reasoning (limited to things received by the senses) cannot apply to what is primarily known through Scripture. Accordingly it is said in the Purushottama Tantra: "In no case reasoning is capable of undoing what is established by scripture only. Hence reasoning is but of some help where occasionally statements themselves appear conflicting."
+</details>
+
 ### ***सत्तर्कदीपावली***
 
 तर्को न्यायरूपः वाक्ययोः परस्परविरोधपरिहारेण विषयव्यवस्थापनाया उपयुक्तो न स्वतन्त्रः परवस्तुनिप्रवर्तते । तदेतदाह ॥ श्रुतिरित्यादिना ॥
@@ -65,6 +74,11 @@ title = "०८ शब्दमूलत्वाधिकरणम्"
 
 ॐ आत्मनि चैवं विचित्राश्च हि ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+ईश्वरकर्तृत्वपक्षे तु कृत्स्नप्रसक्तिरित्यादिना जीवकर्तृत्वपक्षोक्तयुक्तिविरोधदोषो नास्ति । कुतः श्रुतेस्तु "योऽसौ विरुद्ध’ (पैङ्गि) इति श्रुतेरेव । नन्वेतावता कथं युक्तिविरोधशान्तिरित्यत उक्तम् । शब्दमूलत्वादिति । ईश्वरतद्धर्माणां शब्दैकप्रमाणवत्वे युक्त्यविषयत्वात् न तत्र युक्तिविरोधः प्रवर्तते । जीवे तु न तथा । तस्य प्रमाणान्तरेणापि गम्यत्वादित्यर्थः ॥
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ आत्मनि चैवं विचित्राश्च हि ॐ ॥ २९ ॥
@@ -76,6 +90,13 @@ title = "०८ शब्दमूलत्वाधिकरणम्"
 एको वशी सर्वभूतान्तरात्मा सर्वान्देवानेक एवानुविष्ट’ ॥
 
 इति श्वेताश्वतरश्रुतिः ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**And in the Lord only are such (inconceivably) great and various (powers).**
+
+Only the Supreme Lord, and no other (i.e., soul) has such extraordinary and inconceivable powers (which make what is impossible elsewhere possible in Him). This is clearly declared in the following texts, "The eternal Lord is possessed of wonderful powers; and like powers cannot be found in others." "He is the one who keeps everything under his control, and who is the ruler dwelling within all beings." "He is the one that has alike entered into all the gods to guide them (Svetasvatara).
+</details>
 
 ### ***सत्तर्कदीपावली***
 
@@ -123,6 +144,11 @@ title = "०८ शब्दमूलत्वाधिकरणम्"
 
 ॐ स्वपक्षदोषाच्च ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+आद्यश्चशब्दोऽवधारणे । द्वितीयः समुच्चये । हिशब्दः प्रसिद्धौ । तथा च हिशब्दात् । आत्मनि ईश्वर एव । एवं सकलयुक्तिविरोधनिरासकाः विचित्राः अचिन्त्याः "विचित्रशक्ति;’ इति श्रुतिप्रसिद्धाः शक्तयः सन्ति न जीवे । तस्माच्च जीवपक्ष एव युक्तिविरोधः नेश्वरपक्ष इत्यर्थः ॥
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ स्वपक्षदोषाच्च ॐ ॥ ३० ॥
@@ -132,6 +158,13 @@ title = "०८ शब्दमूलत्वाधिकरणम्"
 न दोषः परमे कश्चिद्गुणा एव निरन्तरा’ ।
 
 इति वचनाज्जीवपक्ष एव दोषो न परपक्षे । ‘अथ यस्स दोषः साञ्जनः सजनिः स जीवोऽथ यः स निर्दोषो निष्कलः सगुणः परः परमात्मा’ इति काषायणश्रुतिः ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**And because of the (aforesaid) objections holding true, on the side of the individual soul, (the conflict of reasoning is important.**
+
+As stated in the text, "Even those that are defects in the other (the soul, etc.), are when found in the Lord, concluded to be excellences. For nothing could be a defect in the Lord, as He is absolutely perfect in excellences only." The Kashayana Sruti says, "Now he is the soul who has defects, who is tainted and born. But He is the Supreme Lord who is destitute of defects and parts, but full of excellences and absolutely perfect.
+</details>
 
 ### ***सत्तर्कदीपावली***
 
@@ -175,6 +208,11 @@ title = "०८ शब्दमूलत्वाधिकरणम्"
 
 ॐ सर्वोपेता च तद्दर्शनात् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+चोऽवधारणे । तथा च "ये दोषाः’ इति श्रुतौ जीवपक्षे युक्तिविरोधस्य दोषस्यैवोक्तेः नासावदोषतां नेतव्यः । किन्तु ईश्वरपक्ष एव अदोषतां इत्यर्थः ॥
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ सर्वोपेता च तद्दर्शनात् ॐ ॥ ३१ ॥
@@ -184,6 +222,13 @@ title = "०८ शब्दमूलत्वाधिकरणम्"
 नित्यानन्दा नित्यरूपाऽजरा च या शाश्वताऽत्मेति च यां वदन्ति’ ॥
 
 इति च चतुर्वेदशिखायाम् । अतो न केवलं विचित्रशक्तिः, किन्तु सर्वशक्तिरेव ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**And that in which all powers meet is (the supreme Deity), from scripture to that effect**
+
+"That is the Highest Deity in whom all powers meet, whom the wise declare to be possessed of eternal powers, who the wise say, is of eternal bliss, of eternal form, devoid of old age and of immutable essence." So says the Chaturveda Sikha. Hence the Lord is not only possessed of inconceivable powers but also of all powers.
+</details>
 
 ### ***सत्तर्कदीपावली***
 
@@ -234,3 +279,71 @@ title = "०८ शब्दमूलत्वाधिकरणम्"
 आत्माख्यदेवता सर्वाभिः शक्तिभिरुपेता । तथाच ज्ञापका सर्वैर्युक्तेति श्रुतेरित्यर्थः । आत्मनीतिप्रकृतत्वात्सर्वोपेत इति पुल्लिङ्गनिर्देशः स्यादित्यत आह ॥ श्रुत्यनुसारेणेति ॥
 
 [Load More](javaऽcriptःvoid(0))
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+यतः परमात्माख्यदेवता नकेवलं सामान्यतो विचित्रशक्तिमती । किन्तु सर्वोपेता सर्वविषयसार्वकालिकशक्तिमती च । कुतः तद्दर्शनात् "सर्वैर्युक्ता’ इति (चतु.शि० तथा श्रुतेः । अतो नेश्वरे युक्तिविरोधः शंकनीय इत्यर्थः ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : आचश्चोऽत्रधारणे । अंत्यः समुच्चये । आत्मनि च ईश्वर एव एवं त्रिधा युक्तिविरोधनिरासकाः विचित्राः अघटितघटकाः शक्तयः संति । न जीवे । "विचित्रशक्तिः पुरुषः पुराणो न चान्येषां शक्तयस्तादृशाः स्युरि" त्यादि हि शब्दसूचितश्रुति-सिद्धा इत्यर्थः । अतश्च न युक्तिविरोध इति योज्यम् । "आधिकं चैव" इत्यत्र श्रमादि-दोषनिरासायाखिलश्रोतृत्वाच्चातिशये मानोक्तिरिह तु कृत्स्नप्रसक्त्यादिदोषनिरासकविचित्र-शक्तिसत्त्व इति भेदः ॥ ननु जीवेपीशवच्चेतनत्वादिना कृत्स्नप्रसक्त्यादियुक्तिविरोधोऽ विरोधतां नीयताभित्याह । तंत्र : चोऽत्रधारणे । जीवपक्षे कृत्स्नप्रसक्त्यादिदोषादेव युक्तिविरोधो नात्तिरोधतां नेतव्यः । ईश्वरौतत्त्वशब्दैकगम्यत्वाविचित्रशक्तिमत्त्वानामावरोधताकल्पकानामभावादिति भावः ॥ नन्वीशेपि विचित्रशक्तिर्यदा आविर्भा भवति यदा च नश्यति तदा विरोध एवेत्यत आह । तंत्र : च: समुच्चये । देवेति श्रुतिबलाल्भ्यते । सर्वशब्दो लक्षणया सर्वविप्रयुक्त सार्वकालिकशक्तिमरः । तथा च सर्वाभिस्ताद्दशशक्तिभिरुपेता चात्माख्यदेवता न केवलं सामान्यतः शक्तिमतीति चार्थः । तद्दर्शनात् ताद्दशशक्तिमत्त्वावेदका "त्सवैर्युक्ता शक्तिभिर्देवता सा परेति यां प्राहुरजस्रशक्ति" मिति श्रुतिवाक्यादिरर्थः । आत्मनीत्युपक्रमा-द्वपेत इति वाच्ये उपेतेत्युक्तिः श्रुतिविशेषसूचनाय ॥ ईशकर्तृत्वमाक्षिप्याऽऽह ।
+</details>
+
+## ॐ विकरणत्वान्नेतिचेत्तदुक्तम् ॐ
+
+## **सूत्रभाष्यम्**
+
+॥ ॐ विकरणत्वान्नेतिचेत्तदुक्तम् ॐ॥ ३२॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**If it be said that the Lord cannot be the creator, on account of the absence of organs, we reply that this is explained (in the text).**
+
+It is not right to suppose that it is impossible for the Lord to be the creator of the world, owing to the absence of organs such as the eye, ear, etc.
+
+The possibility of powers in the Lord is explained by the following Srutis and the like. "Without (physical) hands and feet, He is swift and grasping (everything); He sees without the (physical) eyes; He hears without ears; He knows all that can be known, but there is none that knows Him. Him the wise call the most exalted person." (Sv. III. 19). "He is neither subject to the influence of Prakriti nor possessed of the (physical) organs; nor is there one that is equal to Him, nor one that surpasses Him; His might is declared by scripture to be perfect and various and His essential nature to consist of perfect wisdom, strength and activity." (Sv. VI. 8).
+
+Though this objection has been in a general way cleared in a previous Adhikarana, still with a view to maintain the doctrine by special arguments, the doubt was again put forward (for elucidation).
+
+A doubt arises as to the statement that the Lord creates the world; that if He has a purpose for His creation, etc., then He is imperfect by that which he has to gain by such a creation. To remove this objection the Sutrakara says:
+</details>
+
+<details><summary>त्रिविक्रमपण्डिताचार्यः (तत्त्वप्रदीपः)</summary>
+
+विकरणत्वान्नेति चेत्तदुक्तम् ॥
+
+नच करणाभावादनुपपत्तिरिति युक्तम् ।
+अपाणिपादो जवनो गृहीता पश्यत्यचक्षुः स शृणोत्यकर्णः ।
+स वेत्ति वेद्यं नच तस्यास्ति वेत्ता तमाहुरग्र्यं पुरुषं महान्तम् ॥
+
+न तस्य कार्यं करणं च विद्यते न तत्समश्चाभ्यधिकश्च दृश्यते ।
+पराऽस्य शक्तिर्विविधैव श्रूयते स्वाभाविकी ज्ञानबलक्रिया चेत्यादिश्रुतिभ्यः ॥
+
+सर्वोपेता चेति सामान्यपरिहारेऽपि विशेषयुक्त्यर्थं पुनराशङ्का ॥
+
+॥ इति शब्दमूलत्वाधिकरणम् ॥ ८ ॥
+
+ये दोषा इतरत्र तेऽपि गुणाः परमेश्वरे भवन्ति । न हि तत्र दोषः । जीवेशयोः सदोषत्वनिर्दोषत्वश्रुतिविरोधदोषश्च तत्पक्षे । दुःखाल्पज्ञतादिना सदोषः साञ्चनः पुण्यपापादिसङ्गी ॥ ॥ छ ॥
+
+सर्वोपेता च तद्दर्शनात् ॥ नच कतिपया विचित्राः शक्तय एव केवलं परस्य सर्वाः शक्तयस्सन्त्येव नित्याश्च ता इत्यभिप्रायः ॥ ॥ छ ॥
+
+विकरणत्वान्नेति चेत्तदुक्तम् ॥ नच चक्षुरादिकरणाभावाद्दर्शनादिशक्त्यनुपपत्तिरिति युक्तम् । अपाणिपाद इत्यादि श्रुतेः । अप्राकृतपाण्यादित्वादपाण्यादिर्भण्यते । जवनो गृहीतेति तत्तदर्थक्रियावत्त्वकथनाद्विलक्षणानामभिन्नानां चिद्रूपाणां तेषां सद्भावोऽभ्युपेतः । सर्वशक्तित्वसाधनेनैवाकरणत्वादिविरोधोऽपि परिहृतः । तथाऽपि विशेषप्रमाणोपन्यासार्थं पुनराशङ्का ॥ ॥ छ ॥
+
+इति शब्दमूलत्वाधिकरणम् ननु सृष्ट्यादावीश्वरस्य प्रयोजनमस्ति वा न वा आद्ये कल्पे यस्य प्रयोजनस्य प्राप्तये सृष्ट्यादिस्तत्पूर्वं तदूनत्वान्न १ पूर्णता । अपूर्णस्य चानीश्वरत्वादसृष्टिः । अन्योऽपि नोपादेयः । प्रयोजनार्थं हि लोके सृष्ट्यादि । नहि प्रयोजनमनुद्दिश्य बुद्धिमन्तः प्रवर्तन्ते । अतस्तदूनत्वान्निष्फलत्वान्न पूर्णता तस्य सृष्ट्यादिप्रवृत्तेः । अतो व्यर्थाया अनारम्भ एव स्यादित्यत आह--न प्रयोजनत्त्वात् ॥ न भविष्यत्प्रयोजनवत्त्वेन सृष्टिः । प्राप्तप्रयोजनत्त्वात् ॥ ॥ छ ॥
+
+किन्तु - लोकवत्तु लीलाकैवल्यम् ॥ लीलामात्रत्वं सृष्ट्यादेर्नाण्वपि प्रयोजनमीश्वरस्य ।
+एष स्वभावः आ समन्तादिष्टः स्वभावः ।
+देवस्यैष स्वभावोऽयमाप्तकामस्य का स्पृहेति च श्रुतिः ॥
+
+॥ इति नप्रयोजनाधिकरणम् ॥ ९ ॥
+
+सर्वकर्तृत्वे वैषम्यनैर्घृण्ये तस्येत्यतो वक्ति--
+</details>
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+नेत्यावर्तते । विकरणत्वात् "अपाणिपादो’ (श्वे.३-१९) इति ईश्वरस्य हस्तादीन्द्रियशून्यत्वावगमात् । नेति चेत् ईश्वरस्य कर्तृत्वं न युक्तमिति चेन्न । कुतः यस्मात् तदुक्तं तस्मिन्न तस्येत्याद्यागमेन तत्करणराहित्यस्य प्राकृतेन्द्रियविषयत्वमुक्तं तस्मादित्यर्थः ॥
+
+॥ न प्रयोजनाधिकरणम् ॥
+</details>

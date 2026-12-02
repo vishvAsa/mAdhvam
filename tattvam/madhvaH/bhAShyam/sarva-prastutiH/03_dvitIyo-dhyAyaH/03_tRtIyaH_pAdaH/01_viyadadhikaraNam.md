@@ -21,6 +21,15 @@ title = "०१ वियदधिकरणम्"
 
 श्रीत्रिविक्रमपण्डिताचार्यविरचिता
 
+<details><summary>Subba Rau (English)</summary>
+
+**Ether is not (that which does not originate), on account of the absence of scriptural statement.**
+
+In this Pada, the Sutrakara reconciles (apparent) conflict between statements of scripture, in respect of the soul, the Supreme Being, the Adhibhutas (the great elements) and the Adhidevas (the presiding deities).
+
+Ether is not without origin; for there is no scriptural statement to the effect that it is not created.
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 जीवपरमात्माधिभूताधिदैवेषु श्रुतीनां परस्परविरोधमपाकरोत्यनेन पादेन । अधिभूतेषु महाभूते-ष्वाकाशादिषु । ‘इमानि च पञ्च महाभूतानि पृथिवी वायुराकाश आपो ज्योतींषि’ इति हि श्रुतिः । अधिदैवेषु तदभिमानिषु । अथवाऽधिभूतेष्विति भूततत्सम्बन्धिविवक्षया । अधिदैवेष्विति तदभिमानितत्सम्बन्धिविवक्षया । एतदुक्तं भवति । समन्वयस्य स्मृतियुक्तिविरोधः परिहृतः प्रथमपादे । द्वितीये प्रमाणत्वेन कैश्चिदभिमतानां मतान्तराणां भ्रान्तिमूलकत्वापादनेन तदविरोध उक्तः । भूतेषु तत्कारणेषु चाव्यक्तादिषु भूताभिमानिषु देवेषु तत्कारणेषु चाव्यक्तादिदेवेषु परमात्मनि जीवे चोत्पत्त्यादिविषयाणां श्रुतीनां मिथोऽप्यविरोधं प्रकाशयत्यनेन पादेन । क्रमविपर्यासस्तु द्वन्द्वेऽल्पाक्षरपदप्राथम्यार्थम् । न चायमविरोधः समन्वयानुपयोगीति मन्तव्यम् । मिथोऽप्यनपाकृते विरोधे तेनैव दौर्बल्यमिति स प्रशिथिलतामापद्येत । विरोधनिरासमुखेन च प्रतिपाद्यन्त एव खलु परमात्मन एवोत्पत्तिविलयादयः सर्वस्य ।
@@ -111,6 +120,11 @@ title = "०१ वियदधिकरणम्"
 
 ॐ अस्ति तु ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+वियत् आकाशमनुत्पत्तिमन्न किन्त्वीशादुत्पत्तिमदेव । कुतः । अश्रुतेः वियदनुत्पत्तौ श्रुत्यभावादितर्य्थः ॥
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ अस्ति तु ॐ ॥ २ ॥
@@ -118,6 +132,13 @@ title = "०१ वियदधिकरणम्"
 अस्त्येव चोत्पत्तिश्रुतिः –
 
 ‘आत्मन आकाशः सम्भूतः’ (तै.उ.२-१) इत्यादि ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**But there is (a scriptural statement of the origin of ether).**
+
+On the other hand, there are actually scriptural statements describing the origin (of ether); such as, "From the Lord sprang ether." (Tait. II. 1).
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -155,11 +176,23 @@ title = "०१ वियदधिकरणम्"
 
 ॐ गौण्यसम्भवात् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+आकाशोत्पत्तौ "आत्मन आकाशः सम्भूत;’ इति (तै.२-१) श्रुतिरस्त्येवेत्यर्थः ॥
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ गौण्यसम्भवात् ॐ ॥ ३ ॥
 
 ‘अनादिर्वा अयमाकाशः शून्योऽलौकिक’ इत्यादिश्रुतिर्गौणी । अन्यथोत्पत्ति-श्रुतिबाहुल्यासम्भवात् ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**(The Scriptural statement concerning the non-origination of ether) has a secondary sense, on account of the impossibility (otherwise of properly interpreting the scriptural statements concerning origination).**
+
+"Ether is subtle (matter, offering no resistence), transcends senses." This and other Srutis (speaking of ether as eternal) are to be taken in a secondary sense. For otherwise, it would be impossible to give full significance to the scriptural statements concerning origination, which have to fulfil several purposes.
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -213,11 +246,23 @@ title = "०१ वियदधिकरणम्"
 
 ॐ शब्दाच्च ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+"अनादिर्वाऽयमाकाशः’ इति श्रुतिर्गौणी अमुख्यानादित्वपरा । कुतः । असम्भवात् तस्याः मुख्यार्थत्वे बहुलोत्पत्तिश्रुत्ययोगादित्यर्थः ॥
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ शब्दाच्च ॐ ॥ ४ ॥
 
 ‘अथ ह वाव नित्यानि पुरुषः प्रकृतिरात्मा काल इति । अथ यान्यनित्यानि प्राणः श्रद्धा भूतानि भौतिकानीति । यानि ह वा उत्पत्तिमन्ति तान्यनित्यानि । यानि ह वा अनुत्पत्तिमन्ति तानि नित्यानि । न ह्येतानि कदाचनोत्पद्यन्ते न लीयन्ते पुरुषः प्रकृतिरात्मा काल इति । अथैतान्युत्पत्तिमन्ति चानुत्पत्तिमन्ति च प्राणः श्रद्धाऽऽकाश इति भागशो ह्युत्पद्यन्त’ इति भाल्लवेयश्रुतेः ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**And on account of the word (of Scripture).**
+
+(The origination (creation) of ether is to be admitted, and the statement that it is without a beginning is to be taken in a qualified sense); for the Bhâllaveya Sruti says, " Now the eternal are the well-known things, the soul, Prakriti and the Lord and Time. Next, those that are not eternal, are 'Prana' and 'Sraddha,' the elements, the products of elements; indeed what originate are non-eternal and what are not originated are indeed eternal. For, these (the following) are never originated and do not perish,—the Soul, Prakriti, the Lord and Time. Again these are both originated and not-originated,—Prana, Sraddha and Ether; for they are partially originated."
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -275,6 +320,11 @@ title = "०१ वियदधिकरणम्"
 
 ॐ स्याच्चैकस्य ब्रह्मशब्दवत् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+"अथ ह वाव नित्यानि’ इति श्रुतिबलाच्चानादित्वश्रुतिर्गौणार्थेत्यर्थः ॥
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ स्याच्चैकस्य ब्रह्मशब्दवत् ॐ ॥ ५ ॥
@@ -284,6 +334,13 @@ title = "०१ वियदधिकरणम्"
 ‘अथ कस्मादुच्यते परं ब्रह्मेति बृहति बृंहयति च’ (अथर्वशिरः)
 
 इति श्रुतेः परे ब्रह्मणि मुख्योऽपि गौणत्वेन विरिञ्चादिष्वपि वर्तते । अत एवाब्रह्मत्वं च तेषाम् । एवमन्यत्राप्यनुत्पत्तिमच्छब्दः ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**This (origination and non-origination together) can be (predicated of the same) like the word Brahman.**
+
+It is possible that origination and non-origination apply to the same thing with reference to the primary and secondary sense, just as the word Brahman is used " Why then is the Supreme Being called Brahman? . . . . . Because it is perfect in itself and makes others perfect." (Atharva Siras Sruti.) Though the word Brahman is (there) primarily applicable to the highest Brahman, it is also used to denote Viriucha and others in a qualified sense; and on this account, they are not really Brahman, i.e., they are not perfect; similarly in the case of ether, etc., the term not-originated is used.
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -329,11 +386,25 @@ title = "०१ वियदधिकरणम्"
 
 ॐ प्रतिज्ञाहानिरव्यतिरेकाच्छब्देभ्यः ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+चोऽवधाणे । ब्रह्मशब्दवत् यथा एकस्यैव ब्रह्मशब्दस्य विष्णौ मुख्यत्वं जीवेत्वमुख्यताऽस्ति । तथा एकस्यैव नित्यत्वबोधकशब्दस्य ब्रह्मणि मुख्यार्थता स्यात् भवेदित्यर्थः ॥
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ प्रतिज्ञाहानिरव्यतिरेकाच्छब्देभ्यः ॐ ॥ ६ ॥
 
 ब्रह्मणोऽन्यस्य नित्यत्वे ‘स इदं सर्वमसृजत’(तै.उ.२-६) इत्यादि प्रतिज्ञाहानिः । आकाशस्यापि सर्वस्मादव्यतिरेकात् । आत्मा वा इदमेक एवाग्र आसीत्’ (ऐ.उ.१-१) ‘सदेव सोम्येदमग्र आसीदेकमेवाद्वितीयम्’ (छां.उ.६-२-१) ‘इदं वा अग्रे नैव किञ्चनादि’(तै.आ.२-२-९)त्यादिश्रुतिभ्यः ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**Otherwise, the promissory statement would fail; and ether must be held to have originated, since it is not excluded from all, according to the words (Srutis).**
+
+If what is different from Brahman be held to be absolutely eternal (not originated), then the promissory statements such as, "He created all this," (Tait. II. 6), would be contradicted. For even ether is not something that is not included in the 'all.'
+
+"Indeed the Lord alone was at the beginning of this (world) [A.A. I 1.] Sat only, O gentle one (O thou deserving of Soma) was before this (creation). It was but one without a second [Ch. VI. 2 1]. 'At the beginning of this (world) there was nothing indeed.' [T. B. II. 2. 9]." From these texts, it is clear that Brahman alone is absolutely eternal (not originated).
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -408,3 +479,78 @@ title = "०१ वियदधिकरणम्"
 कारणेति ॥ पूर्णरूपप्रवृत्तिनिमित्तभावाभावरूपेत्यर्थः ॥ ॐ प्रतिज्ञाहानिरव्यतिरेकाच्छब्देभ्यः ॐ ॥ आकाशेऽप्यनुत्पत्तिवाचिशब्दस्य मुख्यत्वे इदं सर्वमसृजत’ इति प्रतिज्ञाविरोधः स्यात् कुतोऽव्यतिरेकादाकाशस्य सर्वमध्यपतितत्वादित्यर्थः । आत्मा वेत्यादि स्पष्टं सादित्वप्रतिपादक-शब्देभ्य इत्यर्थः । ननु गौण्यसम्भवादित्यत्रासम्भवादित्यनेनैव श्रुतिबाहुल्यस्य लाभाच्छब्देभ्य इत्येतत्पुनरुक्तमित्यत आह ॥ अनेनेति ॥ असम्भवप्रतियोगिनः श्रुतिबाहुल्यस्य शब्देभ्य इत्यनेनोक्ते तद्विवरणरूपत्वमिति भावः । इदमित्यनुवादः ।
 
 [Load More](javaऽcriptःvoid(0))
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+आकाशस्य मुख्यानुत्यत्त्युक्तौ प्रतिज्ञाहानिः "स इदं सर्वमसृजत’ (तै.२-६) इति विष्णोः स्रष्यृत्वप्रतिज्ञाहानिः स्यात् । कुतः अव्यतिरेकात् आकाशस्य सर्वशब्दार्थानतिरिक्तत्वात् । किञ्च यतः शब्देभ्यः "आत्मा वा इदम्’ (ऐ.१-१) इत्यादिस्पष्यश्रुतिभ्यश्च ब्रह्मण एव मुख्यानुत्पत्तिः । न त्वन्यस्येत्यवसीयते अत उक्तं युक्तमित्यर्थः ॥
+</details>
+
+## ॐ यावद्विकारं तु विभागो लोकवत् ॐ
+
+## **सूत्रभाष्यम्**
+
+॥ ॐ यावद्विकारं तु विभागो लोकवत् ॐ॥ ७॥
+
+विभक्तत्वाच्च विकारित्वं युक्तम् । विकारिण एव हि विभक्ता लोके दृश्यन्ते ।   
+एकोविभक्तः परमः पुरुषो विष्णुरुच्यते । प्रकृतिः पुरुषः कालस्त्रय एते विभागतः ॥  
+चतुर्थस्तु महान् प्रोक्तः पञ्चमाहङ्कृतिर्मता । तद्विभागेन जायन्त आकाशाद्याः पृथक् पृथक् ॥  
+यो विभागो विकारः सः सोविकार परो हरिः । अविभागात् परानन्दो नित्यो नित्यगुणात्मकः ॥  
+विभागो ह्यल्पशक्तिः स्यान्न तदस्ति जनार्दने ॥ इति बृहत्संहितायाम् ॥  
+॥ इति वियदधिकरणम् ॥1॥  
+‘अथ ह नित्यश्चानित्याश्च तेजोबन्नान्याकाश इति तान्यनित्यानि वायुर्वाव नित्यो वायुना हि सर्वाणि भूतानि नेनीयन्ते' ‘अथ ह चेतनाश्चाचेतनाश्च   
+तेजोबन्नान्याकाश इति तान्यचेतनानि वायुर्वाव चेतनो वायुना हि सर्वाणि भूतानि विज्ञायन्ते'   
+‘कुविदङ्ग नमसा ये वृधासः पुरा देवा अनवद्यास आसन् । ते वायवे मनवे बाधितायावासयन्नुषसं सूर्येण ॥'   
+‘सा वा एषा देवतानादिर्योयं पवते' इति ‘यस्या नादिर्न मध्यं नान्तो नोदयो न निम्लोचः' इत्यादिश्रुतिभ्यो वायोरनुत्पत्तिरित्यतो ब्रवीति-
+
+<details><summary>Subba Rau (English)</summary>
+
+**And whatever undergoes modification is the divisible (limited in power) as observed in the world.**
+
+Besides the Scriptural statements, owing to the divisibility, ether is fit to be considered as originated. For in the world, only originated things are found to be divisible, that is, limited in power, space and time. "The one undivided Being, highest of the high, perfect in excellences, is declared to be Vishnu. Prakriti, the soul, Time; these three are spoken of as divided (i.e., limited and originated). The fourth is said to be the 'Mahat' and the fifth is 'Ahankara.' Of these, ether, etc., separately came into existence, as parts. That which consists of parts is a modification (creation); and He is the unmodified who is the Lord Hari. Owing to absence of parts, the Lord consists of perfect bliss, is eternal and of eternal attributes. That which is a part is indeed of little power; and in the Lord (redeemer) that limit to power does not exist." (Brihatsamhita).
+
+"Now follows the explanation of those (well-known things) that have no beginning and those that have a beginning; fire, water, earth and ether are those that have a beginning; Vayu indeed is that which has no beginning. For by Vayu all beings are properly guided (in their activities)." "Now the intelligent and the non-intelligent; fire, water, earth and ether are those that are the non-intelligent; Vayu is verily the intelligent; for by Vayu are all beings comprehended. "Dear one, these Gods together with the sun, who of old by their worship of Vayu became perfect in knowledge and other qualities and free from defects have now somewhere in a secluded spot turned their mind to the same Vayu full of wisdom, who is sought for shelter by souls distressed in life." (Rv. VII. 91. 1). "That indeed is this eternal deity, who is observed by us to purify everything." "(He) who has no beginning, no middle, no end; for he does not appear and disappear." From such texts it appears that Vayu has no origin, (i.e., is not created).
+
+To set aside this contradiction, the Sutrakara says:
+</details>
+
+<details><summary>त्रिविक्रमपण्डिताचार्यः (तत्त्वप्रदीपः)</summary>
+
+यावद्विकारं तु विभागो लोकवत् ॥
+
+विभक्तत्वाच्च विकारित्वं युक्तम् ।
+विकारिण एव हि विभक्ता लोके दृश्यन्ते ॥
+
+एकोऽविभक्तः परमः पुरुषो विष्णुरुच्यते ।
+प्रकृतिः पुरुषः कालस्त्रय एते विभागतः ॥
+
+चतुर्थस्तु महान्प्रोक्तः पञ्चमाऽहङ्कृतिर्मता ।
+तद्विभागेन जायन्त आकाशाद्याः पृथक्पृथक् ॥
+
+यो विभागी विकारः स सोऽविकारः परो हरिः ।
+अविभागात्परानन्दो नित्यो नित्यगुणात्मकः ।
+विभागो ह्यल्पशक्तित्वं नहि तत्परमात्मन इति च बृहत्संहितायाम् ॥
+
+॥ इति वियदधिकरणम् ॥ १ ॥
+
+अथ ह नित्याश्चानित्याश्च तेजोऽबन्नान्याकाश इति तान्यनित्यानि वायुर्वाव नित्यो वायुना हि सर्वणि भूतानि नेनीयन्ते । अथ ह चेतनाश्चाचेतनाश्च तेजोबन्नान्याकाश इति तान्यचेतनानि वायुर्वाव चेतनो वायुना हि सर्वाणि भूतानि विज्ञायन्ते । कुविदङ्ग नमसा ये वृधासः पुरा देवा अनवद्यास आसन् । ते वायवे मनवे बाधितायाऽऽवासयन्नुषसं सूर्येण ॥
+
+सा वा एषा देवताऽनादिर्योऽयं पवत इति । यस्या नाऽदिर्न मध्यं नान्तो नोदयो न निम्लोच इत्यादिश्रुतिभ्यो वायोरनुत्पत्तिरित्यतो ब्रवीति-- भेदाभेदेऽप्येकशब्दो यतोऽवयविनि स्थितः । एकमेवेत्यतः प्राह नारयणमियं श्रुतिः ॥
+
+समे द्वितीयशब्दस्स्यादद्वितीयोऽसमत्वतः ।
+अधिकः कुत एव स्यादित्याह परमा श्रुतिरि "ति सामसंहितायाम् ॥
+
+"सर्वसंहारकं विष्णुं देवीं जीवांस्तथैव च ।
+कालं त्रिगुणसाम्यं च कर्माणि प्राणमिन्द्रियम् ।
+संस्कारं चैव वेदांश्च नर्ते किञ्चिल्लयेष्वभूदि "ति ब्रह्मतर्के ॥ ॥ छ ॥
+
+अनुमानाच्चैतत्सिद्ध्यतीत्याह--यावद्विकारं तु विभागो लोकवत् ॥ अल्पशक्तित्वाच्च प्रकृत्यादिनां विकारित्वं युक्तम् । प्रकृतिः पुरुषः काल इति भूश्रीदुर्गाः । परमपुरुषशब्देनाग्रोदितत्वाद्विष्णोः ॥ ॥ छ ॥
+
+इति वियदधिकरणम्
+</details>
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+यावच्छब्दोऽवधारणष । यावद्विकारमित्यव्ययम् । तुशब्दश्चशब्दार्थे । तथा च यतः यावद्विकारं विक्रियमाणमेव वस्तु । विभागः विभागशब्दिताल्पशक्तिमत् । न त्वन्यदिति नियमः सिद्धः । अतो लोकवत् लोक इव । यथा लोके घटादौ विभक्तत्वात् विकाविमङ्गीकृतं तथाकाशादेरपि विभक्तत्वहेतुना विकारित्वं सिध्यति । तत एव सादित्वमपि सिध्यतीत्यर्थः ॥
+
+॥ मातरिश्वाधिकरणम् ॥
+</details>

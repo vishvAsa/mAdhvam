@@ -33,6 +33,17 @@ title = "०१ तदन्तराधिकरणम्"
 
 श्री त्रिविक्रमपण्डिताचार्यविरचिता
 
+<details><summary>Subba Rau (English)</summary>
+
+**The soul departs (till final release) always enveloped in the elements, so that he goes to a different body, as appears from the question and explanation.**
+
+This Adhyaya is devoted to the enquiry as to (the indispensability of) adopting means (for release). In the first Pada the elucidation of the question how the departing souls go from, and come back (into, this world) etc., a knowledge of which is calculated to draw the soul away from attachment (to worldly objects).
+
+Truly the bondage of life (Samsâra) consists in the soul's being imprisoned in the elements. In the Vârâha it is said, "Samsara (or mundane bondage) consists of the gross environment of the elements; therefore salvation consists in being released from them;" and that of course will occur at death. For it is said in the Bharata, "Death is said to be only the separation of elements; and birth is only the coming together of elements, as observed by the learned." Then of what use are the means? To remove this objection, the Sutrakara says:
+
+The soul (when separated from a gross body) goes invariably enveloped in elements (in part) so that it may obtain a fresh (gross) body. (Hence at death, absolute separation of the elements from the soul does not occur). This appears from the question and explanation occurring in Scripture as, "Do you know why in the fifth libation water is called man?" (The reply of Praváhana is) "For this reason and in this way, in the fifth libation water is called man." (Ch. V. 3-9).
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 साधनविचारोऽयमध्यायः । अयमुपक्रम्यमाणोऽध्यायो मोक्षसाधनविचारात्मकः । वेदसमन्वय-सिद्वः सर्वकर्ता समानाभ्यधिकरहितो नारायण इति प्रतिपादितम् । तत्प्राप्तिश्च मोक्षो विवक्षितः । अतस्तत्साधनं विचार्यतेऽस्मिन्नध्याये । नन्वेवमादित एवाऽदरतः साधनमीमांसा कर्तव्या । मोक्षप्रयोजनापेक्षिणोऽधिकारिणो मोक्षफलेऽस्मिञ्च्छास्त्रे साधनायत्तत्वात्तस्य । स्यादेतदेवं, यदि साधनानुष्ठानमात्रान्मोक्षोऽभिप्रेयते । यथा कर्ममीमांसकमन्यैः । वयं तु नारायणप्रसादादेव हि मोक्षं तत्साधनानुष्ठानं वा ब्रूमः । तथा च भगवानतःशब्दार्थं विवृण्वान आह– यतो नारायणप्रसादमृते न मोक्ष इत्यादि ।
@@ -150,3 +161,9 @@ title = "०१ तदन्तराधिकरणम्"
 जीवः मृतिकाले सम्परिष्वक्तः भूतैः सम्बद्ध एव रंहति गच्छति किमर्थं तदन्तरप्रतिपत्तौ तदन्तरस्य देहान्तरस्य प्रतिपत्तौ प्राप्त्यर्थं कुतः वेत्थ यथेति प्रश्नवाक्यात्, इति त्विति परिहार-वाक्याच्च तथावगमादित्यर्थः । प्रवाहणस्य राज्ञस् तत्पित्रा उद्दालकेन प्रवाहणेन पृष्टः श्वेतकेतुः स्वस्य परिहारासामर्थ्ये स्वपितरमागत्य तस्मै तन्न्यवेदयत्, पिता च स्वेनापि तदज्ञानात् पुत्रेण सह प्रवाहणं प्राप्य श्वेतकेतुं प्रति कृतप्रश्नपरिहारं त्वमेव कुर्विति तं प्रत्युवाच । ततः प्रवाहणः स्वकृतप्रश्नोत्तरं स्वयमेव तावुभौ प्रति जगादेति छन्दोगे पञ्चमे प्रसिद्धम् । सम्परिष्वक्त एव गच्छतीति गमनकाले सम्बन्धाभावे प्रश्नपरिहारोक्तगमनकालीनतत्सम्बन्धानुपपत्तेरिति भावः । अत्रैव स्पष्टं प्रमाणमाह ॥ भूतयुक्त इति ॥
 
 ॥ इति तदन्तराधिकरणम् ॥ १ ॥
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+बिमिश्राणि हि भूतानी" ति शब्दे भूम्यादिभूतानां स्वतो मिश्रत्वोक्त्या नैकभूतत्वं मांसशोणितादेरिति "आपो वाव मांसमि" त्यादि तर्पकत्वादियुक्त्युपेताऽऽप्यत्वादिश्रुत्यविरोध इति भावः ॥ कथं तर्हि विशिष्याऽऽप्यत्वाद्युक्तिरत आह । तंत्र : भूम्यादि भूतसंयोगवैशेष्यात्तद्वादः भौमत्वादिविशेषत्वाद इत्यर्थः । द्विरुक्तिरुक्तसर्वावधारणार्थाः । तंत्र : अत्र नये जीवस्य भूतावियोगः साध्यते । तदिति प्रागुक्तमूर्तिपरामर्शः । निमित्तसप्तमी चेयं । जीव इत्यर्थादन्वेति । प्रस्तुतत्वाद्भूतैरिति च । जीवः पूर्वदेहं हित्वा गच्छन् भूतैः संपरिष्वक्तो रंहति गच्छति । किमर्थं । तदंतरप्रतिपत्तौ देहांतरप्राप्त्यर्थं । कुतः । "वेत्थ यथा पंचम्यामाहुतावापः पुरुषवचसो भवंति" "इति तु पंचम्यामाहुतावापः पुरुषवचसो भवंति" इति प्रश्ननिरूपणाभ्यां ज्ञायत इत्यर्थः । आपः अनुपलक्षितो जीवः पंचम्यामाहुतौ योषिति पुरुषवचसः पुरुष इति नामवानित्यर्थः । गतावमात्रे आगतौ भूतसंबंधोक्त्ययोगादिति भावः । "तदंतरे" इत्युक्तिः भूतगतेः फलोक्त्यर्था । तेन तेषां देहभोगदानेन कृतार्थानां जीवेन सह गतिर्न्यर्थेति न शंक्यम् । अतएव "वांतरे" इत्युक्तिः । प्राप्तिमिति वाच्ये प्रतिपत्तावित्युक्तिः "यं देहं प्रतिपद्यते । ध्यायत्यंते तमि" ति सूचनाय । "यं यं वापि स्मरन्" इत्यादेरित्येके । "संपरी" इत्युक्तिरामुक्ति तत्परिष्वंग एवेति द्योतयितुम् । "भूतानां विनिवृत्तिस्तु मरणमि" ति स्मृतिस्तु भागविषयेत्यग्रे व्यक्तमिति भावः ।
+</details>
+

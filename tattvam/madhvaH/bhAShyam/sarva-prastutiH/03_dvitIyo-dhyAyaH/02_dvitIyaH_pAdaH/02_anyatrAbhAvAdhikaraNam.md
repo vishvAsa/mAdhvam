@@ -27,6 +27,15 @@ title = "०२ अन्यत्राभावाधिकरणम्"
 
 ‘द्रव्यं कर्म च कालश्च’ इत्यादि च । चशब्देन प्रकृतिसत्तादिप्रदत्वं चाङ्गीकृतम् ।
 
+<details><summary>Subba Rau (English)</summary>
+
+**And because the world does not rest on any other than Brahman, the Lord is not merely a favourer as (Parjanya is) in the case of grass, etc.**
+
+From the texts, "Whatever there is of the world that is seen or heard of, Narayana stands pervading it, in and out." "In Brahman alone this (world) has risen, on Brahman it stands, into Brahman it retires, Brahman alone is below, Brahman alone is above, Brahman is in the middle, Brahman is on every side; (and) Brahman indeed is all this (i.e., all this is wholly dependent upon Brahman,) (Bri IV., V.), etc., it is plain the world does not depend on any other than Brahman. The Lord cannot be said to be only a mere favourer like the cloud (Parjanya) in the case of grass, etc. "The Lord Hari who rules the worlds, again wishing to create the world of names and forms supported by Himself destitute of gross names and forms, accompanied, (out of grace), Lakshmi impelled by His (own) power—Lakshmi who, being under the control of the Lord and keeping control over the souls in bondage was about to proceed with the work of creation." From this and the following statement in the Bhagavata "Matter, action and time," etc., implied by the word, 'and,' the very existence, etc., of Prakriti are apparently in the gift of the Lord.
+
+Now the system of the Lokayata or Charvaka is refuted.
+</details>
+
 ### **सत्तर्कदीपावली**
 
 अन्यत्रेत्यादिना ॥ ब्रह्मन्निव इति ब्रह्मणीति ग्राह्यम् । अग्निव्याप्तायःपिण्डे अयमग्निरितिवद् ब्रह्मव्याप्तं जगद् ब्रह्मैवेदं सर्वमिति श्रुत्योच्यते । सर्वान्तर्यामित्वेनात्र सर्वगत्वं नारायणस्य विवक्षितं नाकाशस्येव सर्वत्र स्थितिमात्रम् । सर्वान्तर्यामित्वादीश्वरस्य प्रकृत्यादिसत्ताप्रदत्वं तत्तच्छक्त्युद्बोधकत्व-मन्यत्राभावाच्चेति सूत्रगतेन चशब्देन सूचितम् । पुराणवाक्याभ्यामित्युच्यते ‘स एव भूयो निजवीर्य-चोदितम्’ इत्यनेन प्रकृतिशक्त्युद्बोधकत्वमुच्यते । ‘द्रव्यं कर्म च कालश्च स्वभावो जीव एव च । यदनुग्रहतः सन्ति न सन्ति यदुपेक्षया’ इत्यनेन प्रकृत्यादिसत्ताप्रदत्वमुच्यते । द्रव्यशब्देन पूर्वप्रकृता प्रकृतिरुच्यते । एवं नित्यानित्यजगन्नियन्तृत्वावगमात् परमेश्वरस्य तृणादिकस्य कार्यस्य पर्जन्यवन्नानु-ग्राहकत्वमात्रमित्यर्थः ।
@@ -82,3 +91,11 @@ title = "०२ अन्यत्राभावाधिकरणम्"
 तर्हि प्रधानस्य प्राधान्यं न स्यादित्यत आह ॥ यथेति ॥ अन्यत्र ईशादन्याधारत्वे न जगतो अभावात्तत्प््रोरणां विना कस्यापि कार्यस्य सत्वाभावादिति यावत् । तं विना प्रकृत्यादि-कारणसत्वाभावाच्च तृणादीनां पर्जन्य इव नेश्वरोऽनुग्राहकमात्रं किं तु सर्वस्वतन्त्र एवेत्यर्थः ॥ सर्वपदार्थानामिति ॥ तथा च तदुदाहरणं न प्रकृतानुपयोगीति भावः । अभेदप्रतिपादकत्वभ्रमं वारयति ॥ तदधीनसत्तेति ॥ द्रव्यं प्रकृतिः ॥ चशब्देन सूचितमिति ॥ कारणसत्तादिप्रदत्वं च प्रामाणिकैरङ्गीकृतमिति चशब्देन सूचितमित्यर्थः ।
 
 ॥ इति अन्यत्राभावाधिकरणम् ॥ २ ॥
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+तृणादिवत् यथा पृथिवीजन्यतृणशदिकार्ये पर्जन्यः सहकारिमात्रं तथा प्रकृतिजन्यमहदादिकायेऽपीश्वरः अनुग्राहकः । न स्वतन्त्र इति सेश्वरसांख्यापक्षोऽपि न । कुत; अन्यत्राभावात् ईश्वरादन्यत्र तत्प्रेरणां विना जगतोऽभावादीश्वरस्य प्रकृतिसत्तादिप्रदत्वाच्चेत्यथर्ः ॥
+
+॥ अभ्युपगमाधिकरणम् ॥
+</details>
+

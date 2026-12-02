@@ -21,6 +21,13 @@ title = "०६ अधिकारिकाधिकरणम्"
 
 ‘मायाभिरुत्सिसृप्सत इन्द्र द्यामारुरुक्षतः । अव दस्यूरधूनुथा’ (ऋ.सं.८-१४-१४) इति श्रुतिश्च ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**And not even the rank of any officiating gods is to be desired, for fall is inferred therefrom, and it is not fit.**
+
+(Indeed) it is not right to desire to possess the supreme qualities, etc., of the Supreme Being. Even the rank of Brahma and others is not to be desired; then much less is the propriety of desiring what belongs to the nature of the Supreme Lord. To indicate this, the word 'even' is used in the aphorism. By the term 'and' is indicated that this is another qualification to be had by those that seek knowledge. For a person trying to climb up a great height beyond his capability is observed to fall down; in the same way the fall is (properly) inferred of him who desires the supremacy of the Lord or the rank of Brahma and others, for which he is naturally unfit. The Brahmanda purana says: "A person should not desire the rank of a god; then how could he wish (to acquire) the qualities of Hari? By entertaining such a desire, he not only falls from his original position, but he falls down from where he does not rise again"; and the following and the like also show the reasoning: "Kings and others evidently pull down those (ministers, etc.), that desire to usurp their own (power, etc.); so also the gods and Hari hurl down him that desires their place." The Sruti also says this: "O Indra (the highest Lord), thou hast hurled down the thieves who desired by vile means to attain to thy greatness and to rise to heaven (Rv. VIII. 14.14).
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 अयोग्यानां महोत्साहेऽपि न ज्ञानं स्यात्, स्याच्च महान्दोष इत्युक्तम् । न च योग्यतोत्साहेन व्यत्यसितुं शक्येति च । अथापि ज्ञानयोग्यानामेवान्योन्याधिकारप्राप्तिः स्यात् । योग्यतायां सत्यां साधनाधिक्ये फलाधिक्यनियमोक्तेरवरेषामुत्तमपदप्राप्तिर्न विरुध्यते । बीजानामिव साधनसम्पदा सस्यसम्पत्तिरित्याशङ्कायां तेषामुत्तमपदाकाङ्क्षायामेव गरीयान्दोष इत्याहातिदवीयांस्तदधिगम इति किमु कथनीयमित्यभिप्रायेण न चाऽधिकारिकमपि पतनानुमानात्तदयोगात् । उत्तमाधिकारिणां देवानां यस्य यस्मिन्नधिकारः श्रुतिस्मृतिप्रसिद्धस्तत्पदमाधिकारिकम् । चशब्दस्तु ज्ञानार्थिनां पूर्वोक्तादित्थम्भावान्तरसूचकः । अयमर्थः । ज्ञानार्थिनां ब्रह्मचर्यगुरुशुश्रूषाभक्तिश्रवणादयो हि विहिताः । तेषामेवेत्थम्भावान्तरं चशब्देन सूचितम् । ज्ञानार्थिना मुक्तेभ्योऽन्योऽपीत्थम्भावोऽपेक्षितः परब्रह्मणो देवानां चैश्वर्याद्याकाङ्क्षा नैव कार्येति । तदकाङ्क्षायां न ज्ञानमुत्पद्यते । पूर्वस्मादधः पतनं च भवति । अतोऽधःपातभीरूणामपि नैवाऽकाङ्क्षयं ब्रह्मादिपदम् । अधिकोत्तराकाङ्क्षायां चाधिकोऽधःपातो भवति । अत आह ब्रह्मादीनामपि नाऽकाङ्क्षयं किमु परस्येति । रुद्रादि-पदयोग्यैरित्यभिप्रायेण ब्रह्मादीनामित्युक्तम् । ते नैवाऽकाङ्क्षन्ति । अतस्तेषामधःपाताशङ्का दूरा-द्दवीयसी । य एत उत्पन्नज्ञानाः स्वेच्छानुवृत्या प्रायस्सुखाद्युत्कर्षवन्तो भवन्ति ये तूत्पन्नज्ञानत्वेऽपि विधिनियतास्तेषामेव ज्ञानात्प्राक् पूर्वस्मात्पतनं तत्र वैशेषिको विधिः । ये पुनः श्रुतिस्मृतिभि-र्बहुभिर्निवारिता अप्ययोग्यं पदमारुरुक्षन्ति ते नैव ज्ञानयोग्यास्तानुद्दिश्याऽह– ‘मायाभिरुत्सिसृप्सत’ इत्यादि । एवमयोग्यस्येति वचनात्तत्पदयोग्यानां तत्तदाकाङ्क्षायां नैव दोषः ॥
@@ -89,6 +96,16 @@ title = "०६ अधिकारिकाधिकरणम्"
 
 ॐ उपपूर्वमपीत्येके भावशमनवत्तदुक्तम् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+चशब्दः ज्ञानार्थिनां अयोग्याकांक्षावर्जनरूपेतिकर्तव्यतान्तरसूचक; । आधिकारिकमपि देवतापदमपीतरैर्नाकंक्ष्यम् । भगवदैश्वर्यादिकं तु सुतरामिति सूचयितुमपिशब्दः । कुतः पतनानुमानात् अयोग्येच्छात्वतः पतनस्य स्मार्तयुक्तिसिद्धत्वात् । अत एव तदयोगात् अयोग्याकांक्षाया कर्तुमयुक्तत्वादित्यर्थः ।
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : अत्र ज्ञानस्य देवादिपदानाङ्क्षाभिरेव प्राप्यत्वं साध्यते । चशब्दो ज्ञाने प्रागु"क्तोर्ध्वं रेतस्वादी"ति कर्तव्यतातो देवादिपदानाकांक्षित्वाच्चेतिकर्तव्यतांतरसूचक: । अपि: कैमुत्यसूचनार्थम् । यस्य यस्मिन्पदेऽधिकार: श्रुत्यादिसिद्धस्तद्ब्रह्मादिदेवपदमाधिकारिकं तदपि ज्ञानार्थिना नाकांक्ष्यं किम्बैमैश्वर्यं नाकांक्ष्यमिति । कुत: । तदयोगात् तदाकांक्षाया अयोगादित्यर्थ: । तदयोग: कुत: । पतनाऽनुमानात् । अयोग्यमारोढुं यतमानस्य लोके पतनोपलंभेनेहापि ब्रह्मादिपदाकांक्षावान्पतति । अयोग्यारोहप्रयत्नस्वादिति भाव: । विमतो देवादिभि: पात्यते । अशक्यतत्पदेच्छुत्वाद्राजपदेच्छुवदिति वा पतनानुमानादित्यर्थः ।  क. देवतागणस्य २ क. च. कनीयस एव....ज्यायस ज. प्रस्तुतदेवभागस्य ३ क. नियम श्रुति.... आद्ये इच्छाया यत्नविशेषत्वोपगमान्नासिद्धिः । देवपदमिति वाच्ये आधिकारिकमित्युक्तिस्तत्तदाधिकारिभिः प्राप्यं तदन्यैर्नाकांक्ष्यमिति सूचयितुम् । तेन योग्यानामपि तत्तदाकांक्षावतां ज्ञानाऽनवाप्तिरनुमाने बाधादिदोषश्च स्यादिति शंकाऽनवकाशः ॥ कैमुत्येनापि देवपदाकांक्षाऽयोगमाह ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ उपपूर्वमपीत्येके भावशमनवत्तदुक्तम् ॐ ॥ ४२ ॥
@@ -102,6 +119,13 @@ title = "०६ अधिकारिकाधिकरणम्"
 प्राजापत्यान्न चाऽऽर्षांश्च गान्धर्वादीनपि क्वचित् ॥
 
 ऋष्यादिषु विशेषे तु दोषो नैवाविशेषि(ष)तः’ इति विशेषदर्शनार्थमेक इत्युक्तम् ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**Some Sakhins say that even the place next to that of the aforesaid is not to be desired as that of those who have secured tranquillity of mind; and this is said in Sruti.**
+
+Some (Sakhins read texts to the effect) that even the rank of those that are next to the gods, viz., Gandharvas, etc., is not to be desired, just as the rank of any of the Rishis is not to be desired, that have secured tranquillity of mind by the subjugation of their passions; and this is said in the Indradyumna Sruti thus: "Now just as it is not right to desire to be any one of the Rishis or Prajapatis, so also it is not right to desire to be any one of the Gandharvas, Vidyadharas and Sidhas." And the Brihat Samhita says: "He should not desire the qualities of the gods; whence could he desire the qualities of Hari? Nor should he desire at all those of the Prajapatis, Rishis, Gandharvas and others. But this prohibition is only in the case of the particular place of particular Rishis and others. On the other hand there is no objection to desiring generally to become enlightened like a Rishi." To indicate this point of difference, the expression, "Some Sakhins" is used in the aphorism.
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -152,3 +176,50 @@ title = "०६ अधिकारिकाधिकरणम्"
 
 
 [Load More](javaऽcriptःvoid(0))
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+भावशमनवत् भावे चित्तष शमनं भगवन्निष्ठा येषां ते भावशमनाः ऋषयः तत्पदं यथा नाकांक्ष्यम् । किमुत सुतरां देवादिपदमिति सूचयितुमपिशब्दः । इत्येके शाखिनः मन्यन्ते । कुतः यतो ज्ञानार्थिनां यथेतीन्द्रद्युम्नश्रुतौ । तदुक्तं तथोक्तम् । अत इत्यर्थः ।
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : नाकांक्ष्यमित्यस्ति । आधिकारिकमित्युक्तिऊध्वम् । देवपदमित्येतदिहाप्यन्वेति । उपेति शब्दः पूर्वो यस्य तदुपपूर्वं देवपदमुपदेवपदमित्यर्थः । उपशब्दोऽयं समीपवर्तिवाची । "संख्यायाव्ययासन्ने" इत्यत्र मंजर्याः समीपसमीपिरूपद्व्यर्थत्वस्योक्तेः । देवानामुपवर्तिनः उपदेवाः गंधर्वादयस्तेषां पदमपि भावशमनवत् भावशमनपदवन्नाकांक्ष्यमित्येके वदंति । किमु देवपदं नाकांक्ष्यमित्यपेरर्थः । दृष्टांतीभूतं ऋष्यादिपदं दार्ष्टांतिकं गंधर्वादिपदं च कुतो नाकांक्ष्यम् । तदुक्तम् । तत् द्वयं नाकांक्ष्यमित्येतत् । उक्तं "यथर्षीन् प्रजापतीन् काङ्क्षेदेवं न गंधर्वानि"ति श्रुताविल्यर्थः । गंधर्वीनिति वा गंधर्वादिपदमिति वा वाच्ये उपेत्याधुक्तित्तत्समीपवर्तिनामपि पदं नाऽऽकांक्ष्यं किमु तेषामित्यपिपदसूचितकैमुत्यव्यक्त्यर्था । ऋषिवंदिति वाच्ये भाविन्याधुक्तिः भावे चित्ते चेष्टायां च शमनात् "भावशमना ऋषय" इति तत्त्वप्रदीपोक्त्या ऋषित्वरूपोक्त्यर्था । तेन ऋषित्वजातेरभावादसिष्ठादिः स्यामीच्छाया अयोगेऽपि ऋषिः स्यामिति सामान्येच्छा न विरुद्धेति सूचितमिति केचित् । अत एव देवादिपदेभ्यो मुन्यादिपदाकांक्षायां विशेषसूचनायैक इत्युक्तः । एके विशेषविवक्षतः ऋषिपदं यथा नाकांक्ष्यं तथैतदपीत्याहुरित्युक्त्या ऋषिसामान्यविवक्षवस्त्वाकांक्ष्यमित्याहुरिति लाभात् । उपदेवादिपदं तु सर्वथा नाऽऽकांक्ष्यमिति । विमतिसाम्येऽपि मुनिपदस्य दृष्टांतत्वं श्रुत्यनुसारात् ॥ तर्हि ज्ञानभक्त्यादिकगण्याकांक्षं न वेत्यत आह ।
+</details>
+
+## ॐ बहिस्तूभयथापि स्मृतेराचाराच्च ॐ
+
+## **सूत्रभाष्यम्**
+
+॥ ॐ बहिस्तूभयथापि स्मृतेराचाराच्च ॐ॥ ४३॥
+
+देवर्षिगन्धर्वादिपदेभ्योन्यत्र शुभविषय आकाङ्क्षायामनाकाङ्क्षायां च न पतनम् ।   
+देवर्षिगन्धर्वाणां पदाकाङ्क्षी पतेत् ध्रुवम् । अन्यत्र शुभमाकाङ्क्षन्न पतेदविरोधतः ।। इति स्मृतेः ।।  
+नानात्वमेव कामानां नाकामः क्व च दृश्यते । अतोविरुद्धकामः स्यादकामस्तेन भण्यते ।। इत्याचाराच्च ।।43।।  
+।। इति आधिकारिकाधिकरणम् ।।6।।
+
+<details><summary>Subba Rau (English)</summary>
+
+**But beyond that there is no objection in either case, (as seen) from Smriti and (Sruti) containing the rule of conduct.**
+
+There is no falling of the individual on account of the desire or the absence of desire for good things other than the authority and position of the gods, Gandharvas, etc. For the Smriti says: "He who desires the place of the gods and Gandharvas shall certainly fall (down); but by desiring any other thing that is good he shall not fall; for there is no prohibition to it (such a desire). The text that expresses the rule of conduct is as follows: "There is only variety in desires; and absence of desires is not to be seen anywhere (in any body). Hence one should eschew prohibited desires; then he is said to be free from desires."
+</details>
+
+<details><summary>त्रिविक्रमपण्डिताचार्यः (तत्त्वप्रदीपः)</summary>
+
+बहिस्तूभयथाऽपि स्मृतेराचाराच्च ॥
+
+देवर्षिगन्धर्वादिपदेभ्योऽन्यत्र शुभविषय आकाङ्क्षायामनाकाङ्क्षायां च न पतनम् ।
+देवर्षिगन्धर्वाणां पदाकाङ्क्षः पतेद्ध्रुवम् ।
+अन्यत्र शुभमाकाङक्षन्न पतेदविरोधत इति स्मृतेः ॥
+
+नानात्वमेव कामानां नाकामः क्व च दृश्यते ।
+अतोऽविरुद्धकामः स्यादकामस्तेन भण्यत इत्याचाराच्च ॥
+
+॥ इत्याधिकारिकाधिकरणम् ॥ ६ ॥
+</details>
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+बहिस्तु देवादिपदेभ्योऽन्यत्र । ज्ञाने भक्त्यादिविषये । उभयथाऽप्याकांक्षायां अनाकांक्षायामपि न दोषः । कुतः देवर्षिरिति स्मृतेराचाराच्च नानात्वमिति शुभाचारविधायकशब्दाच्चेत्यर्थः ।
+</details>

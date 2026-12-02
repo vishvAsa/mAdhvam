@@ -13,6 +13,13 @@ title = "१५ उभयव्यपदेशाधिकरणम्"
 
 ‘आनन्दं ब्रह्मणो विद्वान्’ (तै.उ.२-४) । ‘अथैष एव परम आनन्द’ (बृ. उ. ६-३-३३) इत्युभयव्यपदेशादहिकुण्डलवदेव युज्यते । यथाऽहिः कुण्डली कुण्डलं च । तुशब्दात्केवलश्रुतिगम्यत्वं दर्शयति ।
 
+<details><summary>Subba Rau (English)</summary>
+
+**But Brahman is both bliss and the blissful, on account of scripture declaring Him as both, even as the serpent's coils.**
+
+In such Srutis as the following, "He who knows the bliss of Brahman" (Tait. II. 4); "Now he is the perfect bliss" (Bri. VI. 3.33), the Lord being spoken of both as the blissful and bliss, both conceptions are admissible just as it is in the case of the coils of the serpent, i.e., just as the serpent is one having coils, and is also coils. By the term, 'But,' the Sutrakara points out (that Brahman and His attributes) being known only through scripture, (no contradiction or inconsistency should be supposed to arise from reasoning).
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 ज्ञानानन्दरूपं ब्रह्मेत्युक्तम् । अतो न भिन्ना ज्ञानानन्दादिगुणाः । न चेत्सम्बन्धो वाच्यः । न चासौ समस्तीष्यते वा । यद्यभिन्नास्तदा कथमानन्दित्वादिसम्बन्धव्यपदेशो दण्डीत्यादि-वदित्यत्रोच्यते ॥ उभयव्यपदेशात्त्वहिकुण्डलवत् ॥ स्वरूपत्वव्यपदेशात्तद्वत्त्वव्यपदेशाच्चाऽनन्दत्व-मानन्दित्वं च । युज्यते च । लोके तथा दृष्टत्वात् । यथाऽहिः कुण्डली कुण्डलात्मकश्चेति ।
@@ -69,11 +76,23 @@ title = "१५ उभयव्यपदेशाधिकरणम्"
 
 ॐ प्रकाशाश्रयवद्वा तेजस्त्वात् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+ब्रह्म आनन्दगुणकं तद्रूपञ्च भवति । कुतः उभयव्यपदेशात् आनन्दो ब्रह्म (तै.३-६) आनन्दं ब्रह्मणः (तै.२-४) इत्यादिश्रुतिषु गुणात्मकत्वेन गुणित्वेन च ब्रह्मणः उक्तत्वात् । तदपि कथम् । अहिकुण्डलवत् यथाऽहेः सर्पस्य । कुण्डलत्वं कुण्डलित्वञ्च । विशेषात्तथेत्यर्थः ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ प्रकाशाश्रयवद्वा तेजस्त्वात् ॐ ॥ २९ ॥
 
 यथाऽऽदित्यस्य प्रकाशत्वं प्रकाशित्वं च, एवं वा दृष्टान्तः । तेजोरूपत्वाद् ब्रह्मणः ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**Like that (the sun) which is the abode of light as well as light, Brahman's both the quality and the qualified (lustre and the lustrous), on account of His being of lustrous character.**
+
+Or the illustration may be taken thus: just as the sun is both lustre and the lustrous, so is Brahman; for Brahman (like the sun) is essentially of the luminous nature.
+</details>
 
 ### ***तत्त्वप्रकाशिका***
 
@@ -111,6 +130,11 @@ title = "१५ उभयव्यपदेशाधिकरणम्"
 
 ॐ पूर्ववद्वा ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+यथा प्रकाशाश्रयस्यादित्यस्य प्रकाशरूपत्वं तदाश्रयत्वञ्च तद्वत् ब्रह्मणोऽपि । अन्यपरित्यागेनादित्यदृष्यान्ते को हेतुरित्यत उक्तम् । तेजस्त्वादिति । ब्रह्मादित्ययोरुभयोरपि तेजोरूपत्वात् तदभिप्रायेण तद्दृष्यान्तीकरणमित्यर्थः ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ पूर्ववद्वा ॐ ॥ ३० ॥
@@ -124,6 +148,13 @@ title = "१५ उभयव्यपदेशाधिकरणम्"
 ‘आनन्देन त्वभिन्नेन व्यवहारः प्रकाशवत् ।
 
 कालवद्वा यथा कालः स्वावच्छेदकतां व्रजेत्’ इति पाद्मे (ब्राह्मे) ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**Or like prior time.**
+
+Just as the same Time when it is spoken of as prior Time becomes the measure and the measured, so also Brahman is both bliss and the blissful. This illustration is given for the satisfaction of those minds that are capable of perceiving very subtle distinctions. The illustration of the serpent's coils is meant to inform the dull-witted. This is said in the Nârâyanâdhyâtma: "Though the bliss of the Lord and of the released (souls) is identical with their essential nature, it is still spoken of as something related to them, as in the case of light or time; though bliss, is absolutely identical with Brahman, it is spoken of as a property of His, by virtue of the principle (Visesha) of viewing an identical thing in different aspects; just as the state of sleep which is nothing different from the body in sleep, is spoken of as being related to the body, as if it were a different thing, for example, in the phrases, 'the body in sleep,' 'the body sleeps;' also in the Padma: Brahman and His bliss which are identical are spoken of as the qualified and quality just as light or time (which becomes its own measure) is."
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -164,3 +195,57 @@ title = "१५ उभयव्यपदेशाधिकरणम्"
     
 
 [Load More](javaऽcriptःvoid(0))
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+यथा कालः पूर्वेणाभिन्नोऽपि पूर्वकाल इति पूर्वपदेन विशिष्यते तथा ब्रह्म आनन्देन विशिष्यत इत्यर्थः । आदरार्थं स्थूरलसूक्ष्मबुद्धिविवक्षया वा दृष्यान्तत्रयोक्तिः ।
+</details>
+
+## ॐ प्रतिषेधाच्च ॐ
+
+## **सूत्रभाष्यम्**
+
+॥ ॐ प्रतिषेधाच्च ॐ॥ ३१॥
+
+‘एकमेवाद्वितीयम्' ‘नेह नानास्ति किञ्चन' इति भेदस्य ।।31।।  
+।। इति उभयव्यपदेशाधिकरणम् (अहिकुण्डलाधिकरणम्) ।।15।।
+
+<details><summary>Subba Rau (English)</summary>
+
+**And because of the denouncement**
+
+Of separateness (between Brahman and His bliss, etc.), by Śrutis such as the following, "Brahman is but one, identical with His wisdom, bliss and other qualities and His own essential parts (manifestations, etc.), and to which there is no equal or superior" (Ch. U. VI. 2-1). "In Brahman there is not the slightest difference (as the qualified and quality)" (Kath. II. 4.11).
+</details>
+
+<details><summary>त्रिविक्रमपण्डिताचार्यः (तत्त्वप्रदीपः)</summary>
+
+प्रतिषेधाच्च ॥
+
+एकमेवाद्वितीयम् , नेह नानाऽस्ति किञ्चनेति भेदस्य ॥
+
+॥ इत्युभयव्यपदेशाधिकरणम् ॥ १५ ॥
+
+ज्ञानानन्दरूपं ब्रह्मेत्युक्तम् । अतो न भिन्ना ज्ञानानन्दादिगुणाः । नचेत्सम्बन्धो वाच्यः । नचासौ समस्तीष्यते वा । यद्यभिन्नास्तदा कथमानन्दित्वादिसम्बन्धव्यपदेशो दण्डीत्यादिवदित्यत्रोच्यते ॥ उभयव्यपदेशात्त्वहिकुण्डलवत् ॥ स्वरूपत्वव्यपदेशात्तद्वत्त्वव्यपदेशाच्चाऽनन्दत्वमानन्दित्वं च॥ युज्यते च । लोके तथा दृष्टत्वात् । यथाऽहिः कुण्डलात्मकश्चेति ॥ ॥ छ ॥
+
+पूर्ववद्वा ॥ यथैक एव कालः पूर्वकाल उत्तरकाल इत्यवच्छेदकोऽवच्छेद्यश्च भवति । पूर्व इति स्वयमेवावच्छेदकः काल इति स्वयमेवावच्छेद्यश्च । न तत्र भेदः कालस्य । कालान्तराभावात् । अतः सविशेषत्वाद्युज्यते । एवमानन्दीत्यादिकम १ वच्छेदकं ब्रह्मेत्यवच्छेद्यम्। अतः पूर्णानन्दत्वसर्वज्ञत्वसर्वैश्वर्यादिको महिमा हरेर्निर्गल एव ॥ ॥ छ ॥
+
+प्रतिषेधाच्च ॥ ’’ एकमेवाद्वितीयं ’’ ’’ नेह नानाऽस्ति किञ्चने ’’ ति स्वगतस्य गुणगुण्यादि भेदस्य प्रतिषेधाच्च । इह परमेश्वरे रूपेष्ववयवेषु धर्मेषु च । किञ्चन नाना नास्तीत्यर्थः॥ स्वगतभेदाविवक्षायामिहेति विशेषणं व्यर्थंस्यात् ॥
+
+’’ भेदेन दर्शनाद्वाऽपि भेदाभेदेन दर्शनात् ।
+विष्णोर्गुणानां रूपाणां तदङ्गानां मुखादिनाम् ।
+तथा दर्शनकालात्तु क्षिप्रमेव तमो व्रजेदि ’’ ति ब्रह्माण्डे ॥ ॥ छ ॥
+
+॥ इत्युभयव्यपदेशाधिकरणम् ॥
+</details>
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+ब्रह्मगुणानां ब्रह्मणश्च "नेह नानास्ति’ (कठ.२-४) इति भेदस्य । प्रतिषेधाच्च ब्रह्म गुणात्मकमित्यर्थः ।
+
+॥ १६ ॥ परमताधिकरणम् ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : प्रकाशेति भास्वररूपं विवक्ष्यते । प्रकाशाश्रयस्यादित्यस्य यथा प्रकाशत्वं प्रकाशित्वं तद्वद् गुणात्मकस्येशस्य गुणित्वमित्यर्थः । अन्यद्वित्वाऽऽदित्यदृष्टांते को हेतुरित्यत उक्तं तेजस्त्वादिति । तेजोरूपत्वेनाऽऽतरंगत्वादित्यर्थः । आदित्यवदिति वाच्ये एवमुक्तिर्भेदेऽपि विशेषशक्त्याऽऽश्रयाऽऽश्रयिभावोऽस्तीति सूचनाय । अयं वा दृष्टांत इति वा शब्दार्थः । एवमग्रेऽपि ॥ एतदेव दृष्टांतांतरेणाऽऽह । तंत्र : यथा काल: पूर्वेणाऽभेदेऽपि पूर्व इति विशिष्यते तथा गुणात्मकं ब्रह्म गुणीति विशिष्यत इत्यर्थः । दृष्टांतत्रयमादरार्थं वा । स्थूलसूक्ष्ममत्यपेक्षयाऽऽवृत्तीये । द्वितीयमंतरंगत्वादिति वा बोध्यम् ॥ गुणगुणिनोर्भेद एत्र कि न स्यादित्यत आह । तंत्र : भेदस्येति शेषः । "नेह नानाऽस्ति किंचन" इत्यादौ श्रुतौ किंचन गुणादि नाना भिन्नं नास्तीति गुणगुण्यादिभेदस्य प्रतिषेधाच्च न भेद इत्यर्थः । तंत्र : अत्र ईशगुणानामलौकिकत्वमुच्यते । गुणजातमिति प्रकृतमन्वेति । आनंदादि गुणजातं अतः लौकिकानंदादेः परं विलक्षणम् । कुतः । सेतून्मानेति भावप्रधानं । व्यपदेशपदं प्रत्येकमन्वेति । "एष सेतुर्विधृतिरेष आनंद" इति सेतुत्वव्यपदेशात् । यतो वाचो निवर्तंते" इत्युन्मानत्वस्य पूर्णत्वस्योक्तेः । "एतस्यैवाऽऽनदस्य अन्यानि भूतानि मात्रामुपजीवंती"ति बिंबप्रतिबिंबरूपसंबंधोक्तेः । मात्रामित्यस्य प्रतिबिंबांशामित्यर्थात् । अन्यज्ज्ञानं तु जीवानामन्यज्ञानं "परस्य चे"ति भेदोक्तेरित्यर्थः ॥ इतोऽप्योवमित्याह ।
+</details>

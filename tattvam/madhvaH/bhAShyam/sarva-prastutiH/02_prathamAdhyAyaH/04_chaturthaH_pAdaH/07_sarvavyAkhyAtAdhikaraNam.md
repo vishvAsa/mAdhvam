@@ -35,6 +35,15 @@ title = "०७ सर्वव्याख्याताधिकरणम्"
 
 ॥ प्रथमाध्यायः समाप्तः ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**Hereby all (the words) are explained, are explained (as declaring Brahman).**
+
+Hereby all the words such as Sunya, etc., also, are explained. The Mahopanishad has the following "He indeed is (called) Sunya; He indeed is Tuccha; He indeed is Abhava; He indeed is the subtle, invisible, inconceivable and unqualified." "Vishnu the Supreme Lord is called Sunya; for being most high and perfectly blissful He belittles the happiness (of the wicked); He is called Tuccha; for he brings miseries to the unrighteous and is hidden from their view; the highest Lord is called Abhava; for He is not made or fully comprehended by anybody; and He is called Nâsa for He is not consumed; and the connotation of all terms resting on Him, He becomes the meaning of all the words denoting different things; the wise that make use of them accept them as denoting other things in so far as they serve the purposes of communication." The Mahakaurma.
+
+The term 'hereby' means 'by the whole body of doctrines and principles propounded above (for interpreting all the words as declaring Brahman)' to wit, 'All things are designated under His name for the reason that they are dependent upon Him,' and so on. In the Vâraha Samhita this is said, "In a work propounding general doctrines (leading to final conclusions), at the end of each chapter, the wise sages repeat the words twice over, so that what has been said from the beginning of the chapter may receive emphasis".
+</details>
+
 ### **सत्तर्कदीपावली**
 
 ननु युक्तं परात्परमस्य पुरुषस्यापि प्रकृत्यादिविश्वगतस्य तद्भिन्नस्यापि तदाकारत्वादिहेतुना तत्तन्नाममुख्यार्थत्वं तथा शून्यादिशब्दार्थत्वं न सच्चिदानन्दाद्याकारस्येतीमं पूर्वपक्षमपा-करोतीत्याह एतेनेत्यादिना । एतेन तदधीनत्वाद्युक्तिसमुदायेन एष ह्येवेति महोपनिषदि श्रूयमाणशून्यादिशब्दाः शमूनमित्यादिना महाकौर्मे व्याख्याताः । यथाभीष्टवस्तु नष्टमदृश्यं वा तद्वतः शमूनं करोति तुदते च तं शमनुभवन्तम् । न च तद्भावयितुं योग्यं सुखाय नापि तेनोपभोग्यम् । भगवांस्तु सर्वदा सर्वत्र सर्वोत्तमत्वेन सन्नेव दुर्जनादृश्य एव न शमूनं करोतीति तुदते च तं भवितुमयोग्यश्च नैतेनानुभोग्यश्च । एवं सर्वस्य शब्दप्रवृत्तिनिमित्तस्य स्वगतस्य परगतस्य वा तदधीनत्वात् तस्यैव शून्यतुच्छाभावनाशादिशब्दानां परममुख्यार्थता । अन्येषां तदधीनेषत्प्रवृत्तिनिमित्तवत्वेन व्यवहारार्थं तत्तच्छब्दार्थतेष्यत इत्यर्थः । सूत्राल्पाक्षरत्वविरोधिनी द्विरुक्तिः किमर्थेत्यत आह ॥ अवधारणार्थमिति ॥ द्विरुक्तिरवधारणाय, विनिर्णयाय ॥ श्रीप्रभञ्जनवरददिग्विजयरामार्पणमस्तु ।
@@ -148,3 +157,15 @@ title = "०७ सर्वव्याख्याताधिकरणम्"
 **प्रथमाध्यायस्य चतुर्थः पादः समाप्तः ॥**
 
 **प्रथमाध्यायः सम्पूर्णः ॥**
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+एतेन पूर्वोक्तहेतुनैव । सर्वे शून्यादिशब्दाः । व्याख्याताः मुख्यतो भगवद्वाचिन एवेत्यर्थः । एतदव्यायादिमारभ्यान्तमुक्तस्यार्थस्य इत्थमेवेत्यववारणार्थमध्यायन्ते द्विरुक्तिः ॥
+
+इति श्रीजगन्नाथयतिकृतायां सूत्रदीपिकायां प्रथमाध्यायस्य चतुर्थः पादः ॥ १ ॥
+
+॥ इति प्रथमाध्यायः समाप्तः ॥
+॥ द्वितीयाध्यायस्य प्रथमः पादः ॥
+॥ स्मृत्यधिकरणम् ॥
+</details>
+

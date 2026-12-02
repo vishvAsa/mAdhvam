@@ -15,6 +15,13 @@ title = "०२ पराभिध्यानाधिकरणम्"
 
 तदिच्छया यतो ह्यस्य बन्धमोक्षौ प्रतिष्ठिता’विति कौर्मे ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**Only by the will of the Supreme Lord the dream vision is withdrawn; for from that Lord are the soul's bondage and release.**
+
+The Lord only is the author of withdrawing the dream creation from the view of the soul; for in His gift lies the release of the soul from bondage (as well as bondage). It is said in the Kurmapurana as follows, "It is He (the Lord) that makes the soul perceive the dream creation, etc., and hides them from his view; for on His gracious will, the bondage and release of this soul depend."
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 यदभिध्याननिबन्धनोऽनादिबन्धस्तद्विमोक्षश्चातिदुरापोऽनन्तकालीनः स्वप्नतिरोधानादिशक्तिः किं तस्य वर्णनीया? अतः स एव स्वप्नतिरस्कर्ता ।
@@ -63,3 +70,11 @@ title = "०२ पराभिध्यानाधिकरणम्"
 विशेषानुक्तिरिति ॥ स्वाप्ननाश ईशाधीन इति विशिष्यानुक्तिरित्यर्थः ॥ समानविषयेति ॥ स्वयं यद्विषय उत्पद्यते तद्विषयेत्यर्थः ॥ ॐ पराभिध्यानात्तु तिरोहितं ततो ह्यस्य बन्धविपर्ययौ ॐ ॥ परस्य परमात्मनोऽभिध्यानादिच्छायाः सकाशादेव सन्ध्यं तिरोहितं नश्यति । कुतः ? हि यस्मादस्य जीवस्य बन्धविपर्ययौ संसारमोक्षौ तत ईश्वरादेव भवतस्तस्मादेवेत्यर्थः ॥ सुप्रसिद्ध इति ॥ अनेन हिशब्दः प्रसिद्धत्वेनापि व्याख्यातः ॥ दृष्टान्तमात्रमिति ॥ प्रतिदृष्टान्तस्यापि सम्भवेन तन्मात्रस्यासाधकत्वादिति भावः ।
 
 ॥ इति पराभिध्यानाधिकरणम् ॥ २ ॥
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+यस्मात् । ततः परमात्मनः सकाशात् । अस्य जीवस्य । बन्धविपर्ययौ बन्धमोक्षौ भवतः । तस्मात्पराभिध्यानात्तु परमात्मेच्छयैव । सन्ध्यं तिरोहितं लीनं भवति । न कारणान्तरादित्यर्थः ।
+
+॥ ३ ॥ देहयोगाधिकरणम् ॥
+</details>
+

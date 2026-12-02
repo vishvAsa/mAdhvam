@@ -25,6 +25,13 @@ title = "०९ अनाविष्काराधिकरणम्"
 
 अनार्यकायानृजवे शठाय मा स्म ब्रूया ऋजवे ब्रूहि नित्यम्’ इति च ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**(Scriptural knowledge is to be imparted) without exposing it; for there is reason for it.**
+
+The duty of imparting knowledge is laid down in the Mathara Sruti thus: "He who studies this Vidya (scripture) indeed becomes fit to see Brahman; he shall freely impart it to men; as he imparts, so he becomes great;" and such knowledge, it may be thought, is to be imparted with due publicity, so that many may receive it; but such a view should not be held; for there is a reason (for its being kept from the public). In that case, (i.e., if it be imparted in public, even the ineligible may happen to receive it, which is prohibited thus: "O Lord of the Vedas, do not deliver us into the hands of those thieves that hate the blissful Lord and (consequently) are our enemies, that are only addicted to food, etc. (the gratification of their senses), that are only fit to be in the dark hell of miseries in consequence of their wicked conduct; that deny the existence of this Lord and the other thing (the world); that only acknowledge something of no description. On the other hand, O Lord of speech, always deliver us into those who by their calm devotion rejoice in the Lord, who are capable of (right) thinking, and perform duties irrespective of consequences, who bear in their heart the Ruler of the gods and who acknowledge none higher than the omnipresent Lord Vishnu" (Rv. II. 13-26). Another Sruti also says thus: "Vidya went to Brahma (Vayu) and said: Protect me, I am thy treasure, do not deliver me unto the unworthy, the perverse or the evil-spirited; but always deliver me unto him who is straightforward."
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 मातरश्रुतौ विद्यादानं कर्तव्यं श्रूयते । तच्चाधिकमधिकफलमुच्यते । यथा यथा बहूनां ब्रूयात्तथा तथाऽधिको भवतीति ह्यर्थः । अतो यथा बहवः स्वीकुर्युस् तथोपदेशेन भाव्यमित्याविष्कारेण जनसन्निधावुच्चैः कर्तव्यमिति तु न मन्तव्यम् । अनाविष्कारस्यैव युक्तत्वात् ।
@@ -142,3 +149,11 @@ title = "०९ अनाविष्काराधिकरणम्"
 अधिको ऽधिकफलवान् ॥ ॐ अनाविष्कुर्वन्नन्वयात् ॐ ॥ अनाविष्कुर्वन् आविष्कारं प्राकट्यमकुर्वन्नेवोपदिशेत् कुतो ऽन्वयाद् अन्यथाऽनर्थप्राप्तिरूपयुक्त्येत्यर्थः । पूर्वभाष्यं व्याकुर्वन्नैवोत्तरभाष्यमवतारयति ॥ यत इति ॥ सा चेति वक्तव्ये तच्चेति कथमुक्तमित्यत आह ॥ अयोग्येभ्य इति ॥ अन्धे तमसीति विशेष्याध्याहारः स्थातुं योग्या इति योग्यताया लाभः । निरामिण इत्यस्य तात्पर्यं रामविरुद्धा इति रामस्य रमणरूपस्य हरेर्जीवतादात्म्यरूपेण ज्ञाने न नीचताविद इत्यर्थः ॥ आकाङ्क्षावन्त इति ॥ ‘गृधु आकाङ्क्षायाम्’ इति धातोरिति भावः ॥ स्तेनेभ्य इति ॥ ब्रह्मस्तेनेभ्य इत्यर्थः । विव्रय इत्यस्यार्थो वरत्वे सति नियामक इति, वरत्वाद् व्रकारस्याकारलोपो यातेः कप्रत्यये यं नियामकं व्रञ्च तद्यं चेति विग्रहः । लिङ्गव्यत्ययश्छान्दस इति भावः । ओहत इत्यस्यार्थो वहन्तीति, साम्न इत्यस्य तत इति विष्णोरित्यर्थः । तितिक्षवः द्वन्द्वसहिष्णवः कारुणिका दयालवः ।
 
 ॥ इति अनाविष्काराधिकरणम् ॥ ९ ॥
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+गुरुः अनाविष्कुर्वन्सभादिषु आविष्कारमकुर्वन्नेव । शिष्येभ्यो विद्यामुपदिशेत् । कुतः अन्वयात् अयोग्यानामपि ज्ञानप्राप्त्या अतिप्रसङ्गरूपयुक्तेरित्यर्थः ।
+
+॥ १० ॥ ऐहिकाधिकरणम् ॥
+</details>
+

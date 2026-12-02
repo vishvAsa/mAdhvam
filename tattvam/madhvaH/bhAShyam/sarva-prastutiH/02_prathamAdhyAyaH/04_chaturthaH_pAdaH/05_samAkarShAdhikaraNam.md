@@ -17,6 +17,15 @@ title = "०५ समाकर्षाधिकरणम्"
 
 व्यवह्रियन्ते सततं लोकवेदानुसारतः ॥’ इति पाद्मे ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**Because (the terms which are names of Brahman) are drawn upon (to denote the things of the world).**
+
+The words which denote Brahman, the Lord, are taken (borrowed) from Him and used to denote other things. The Padma purana accordingly says, "The words which designate the Supreme Being are always taken up for use in the world in speaking of other things according as it may be necessary for accomplishing the purposes of the World as well as Scripture.
+
+But then the question arises how such words obtain usage in denoting the things of the world.
+</details>
+
 ### **सत्तर्कदीपावली**
 
 अथैवं प्रायः पारङ्गते महासमन्वये त्रये सर्वाधिकरणसाधारणाः शङ्का नैकाधिकरणे विशेषतः सङ्गतास् ता निराकरोत्यष्टभिः सूत्रैः । ननु भवतूक्तैर्विशेषहेतुभिर् भगवत्यपि प्रवृत्तिः सर्वशब्दानां, न तु भगवत्येव । तेषामेव केषाञ्चिदर्थान्तरेष्वपि व्यवहारान्यथानुपपत्त्या तद्वाच-कत्वस्याप्यवगतेरित्याशङ्क्य व्यवहारस्य अन्यथैवोपपत्तिं सप्रमाणकं दर्शयत्सूत्रमुपन्यस्य व्याचष्टे ॥ सर्वेत्यादिना ॥ न च परशब्दत्वाविशेषेण अग्न्यादिशब्दानाम् उदकादौ प्रयोगापत्तिरिति भावेनाह ॥ लोकवेदानुसारत इति ॥
@@ -73,6 +82,11 @@ title = "०५ समाकर्षाधिकरणम्"
 
 ॐ जगद्वाचित्वात् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+स्वतो मुख्यवृत्त्या परमात्मवाचिनः शब्दात् । ततः समाकृष्यान्यत्र वाचकत्वशक्त्यङ्गीकारात् । नान्यत्र व्यवहारलोपप्रसङ्ग इत्यर्थः ॥
+</details>
+
 ## सूत्राभाष्यम्
 
 तर्हि कथं तेषां शब्दानां जगति प्रसिद्धिः?
@@ -80,6 +94,13 @@ title = "०५ समाकर्षाधिकरणम्"
 ॥ ॐ जगद्वाचित्वात् ॐ ॥ १७ ॥
 
 जगति व्यवहारो लोकस्य । न तु परमात्मनि तथा । अतो जगति प्रसिद्धिः शब्दानाम् ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**For (they, words, are first known) as the names of the things of the word.**
+
+The world (men) think and talk of the world generally but not of the Supreme Lord. Hence words have been known as attached to the world (to the things of the world).
+</details>
 
 ### **सत्तर्कदीपावली**
 
@@ -113,13 +134,34 @@ title = "०५ समाकर्षाधिकरणम्"
 
 ॐ जीवमुख्यप्राणिलङ्गादिति चेत्त(न्न त) द्व्याख्यातम् ॐ
 
-## 
+##
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+लोकव्यवहाराच्छब्दानां जगद्वाचित्वज्ञानात्तेषां तत्र प्रसिद्धिर्युक्तेत्यर्थः ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र: अत्र नये ज्योतिर्नेय इव सर्वशब्दा न्यायभेदेन समन्वीयते । तस्मिन्ति प्रकृतं ब्रह्म तत इत्यन्वेति । न विरोध इत्यस्ति । वक्ष्यमाणं जगत्पदमाकृष्यते । सर्वशब्दानामिति शेषः । पूर्वोक्तहेतुभिर्ब्रह्मवाचित्वेऽन्यत्र रूढ्यादिना व्यवहारे च सिद्धे बाधकनिरासार्थमिदं सूत्रम् । सर्वशब्दानां ततो ब्रह्मणः सकाशाज्जगति सम्यगाकर्षान्च वृत्तिसाम्यापत्था तत्त्विवयावधारणविरोध इत्यर्थः । समाकर्षोक्त्या विष्णौ परमुख्यवृत्तिरन्यत्र मुख्यवृत्तिरिति मुख्यतारतम्यसूचनात्तत्त्वविषयावधारणोपपत्तिरिति भावः । समित्युक्तिरन्यत्र मुख्यत्वमेव न लक्षणादिरिति सूचनाय । साक्षादित्यत्र विष्णुवाचिनां जगति प्रयोगे हानादिन्यवहारः फलमिति । शरीरेत्यत्र तत्तच्छब्दवाच्य ब्रह्मसंबंधस्तत्र निमित्तमिति । कल्पनेत्यत्र रूढ्यादिरस्तीति । अत्र तु मुख्यवृत्तितारतम्यमस्तीत्युक्तमिति ध्येयम् ॥ विष्णावुक्तष्टवृत्तौ कथं जगति प्रसिद्धि रित्यत आह । तंत्र: शब्दवानामित्यादि । जगद्वाचित्वादिस्यार्यते । द्वितीयं ज्ञानपरम् । शब्दानां जगति जगद्वाचित्वाच्छ्लोकानां जगति व्यवहारादेतो जगद्वाचित्वाच्च जगद्वाचित्वाच्च तत्र प्रसिद्धि ॥ द्विरिति शेषः । लोकानां जगत्येव शब्दव्यवहारेण तत्रैव व्युत्पत्तिग्रहात्तत्र प्रसिद्धिर्ब्रह्माणि मुख्यत्वाज्ञानमूलेति भावः ॥ उक्तमाक्षिप्यासह ।
+
+तंत्र : तदधीनत्वादर्थवदिति नेति च मंडूकप्लुत्याऽनुवर्तते । शब्दजातं सर्वस्य तदधीनत्वा तत्रार्थवदिति न युक्तम् । "अस्य यदैकां शाखां जीवो जहारयथ सा शुष्यती"ति जीवे क्वचित् "वायुनैव हि लोका नेनीयंत" इति वायौ सर्वत्र तदधीनत्वरूपं लिंगं श्रूयते । तस्माल्लिंगात्तयोरपि शब्दजातमर्थवत् । मुख्यतत्तयोरपि वाचकमिति चेन्न । यतस्तल्लिंगं व्याख्यातं अंतर्यामिसंबंधितयेत्यर्थः ॥ ननु वैदिकशब्दानां मुमुक्षुं प्रति कर्मदेवतादौ समाकर्षे न फलं तस्य फलांतरानिच्छुत्वान्मोक्षस्य ब्रह्मज्ञानादेव सिद्धिरत आह । तंत्र : जगद्वाचित्वमित्यास्ति । शब्दानामिति च । अन्येति प्रकृतिजीवाद्यन्यब्रह्मवाची संस्तद्ज्ञानपरः । तुरेव । शब्दानां जगद्वाचित्वं वैदिकशब्दानां मुमुक्षुं प्रति कर्मदेवतादिजगद्वाचित्वं अन्यार्थं तु ब्रह्मज्ञानार्थमेव । कुतः । "कस्मिन्नु भगवो विज्ञाते सर्वमिदं विज्ञातं भवती"ति शौनकप्रश्नात् । "तस्मै स होवाच द्वे विद्ये वेदितव्ये" इत्यंगिरसो व्याख्यानाभ्यां हेतुभ्यामित्यर्थः । तथा "कथं नु भगवस्त आदेश" इति "यथा सौम्यैकेन"ति श्वेतकेतूदालकप्रश्नव्याख्यानाभ्यामित्यर्थः । कस्मिन्ज्ञाते सर्वज्ञानं सफलं भवतीति प्रश्ने परविद्याविषयब्रह्मज्ञानेन भवतीति व्याख्यानतात्पर्यादिति भावः । अपि च न केवलमर्थदेतत्सिध्यति । किं तु स्पष्टं चैव मेके शाखिनो "यस्तन वेद किमृचा करिष्यती"ति पठंतीत्यर्थः । वैदिकशब्दानां जगद्वाचित्वमन्यार्थमिति न युक्तम् ॥ प्रतिपदं ब्रह्म-परत्वोत्तयापि ब्रह्मज्ञानसिद्धिरत आह ।
+
+तंत्र : निमित्तपंचमी । वैदिकशब्दानामन्यार्थं जगद्वाचित्वमित्यास्ति । कुतः । वाक्यान्वयानिमित्तादित्यर्थः । कर्मदेवतादिवाचितया स्थितवाक्यानामंततो ब्रह्मपरत्वमित्येवंरूपवा- क्यान्वयाभावे मंदानां प्रतिपदान्वयायोग्यतया तत्र वैमुख्यमित्यादि दोषः स्यादिति भावः ॥ अन्यार्थं जगद्वाचित्वमित्युक्तं तत्कथमित्यत आह । तंत्र : जगद्वाचित्वमन्यार्थमित्यास्ति । प्रतिज्ञासिद्धे "नान्यः पंथा अयनाय" इति ज्ञानमेव मुक्तिहेतुरिति प्रतिज्ञातार्थनिश्चयस्य लिंगं शब्दानां जगद्वाचित्वं लिंगं जनकं सत् अन्यार्थं भवतीत्याश्मरथ्यो मन्यत इत्यर्थः । सविस्तरं कर्मादिस्वरूपे प्रतिपादिते सति कर्मणां क्षुद्रफलकत्वज्ञानात्तद्बोधेनाक्षुद्रफलकं ज्ञानमेवोपादेयमिति वैराग्यजननद्वारा ब्रह्मज्ञानार्थ भवतीति भावः ॥ जगद्वाचित्वमन्यार्थमित्येतत्प्रकारांतरेणाह । तंत्र : शब्दानां जगद्वाचित्वमन्यार्थं ब्रह्मज्ञानार्थं कथम् । उत्क्रमिष्यत वंधाद्ज्ञानेनोत्क्रमणमिच्छतः पुंसः मुमुक्षोरेवं ज्ञानहेतुतया कर्मादेर्भावाद्वश्यं भावात् । आवश्यकत्वादिति यावत् । इत्यौडुलोमिर्मन्यत इत्यर्थः । "विविदिषंति यज्ञेन" त्यादेर्मनश्शुद्ध्यर्थतयोपादेयत्वात्कर्मणस्तद्वाचित्वं मनश्शुद्धिद्वारा ज्ञानार्थमिति भावः ॥ अन्यार्थं जगद्वाचित्वमित्येतदन्यथाऽऽह । तंत्र : ब्रह्मणीति प्रकृतं ब्रह्मन्वेति । कर्मदेवतादिजगतो ब्रह्मण्यवस्थितरन्यार्थं "एष सेतुर्विधारण" इत्यादिना सर्वाधारत्वप्रकारकब्रह्मज्ञानोत्पत्र्यर्थमाधेयरूपकर्मादिजगद्वाचित्वमिति काशकृत्स्नो मन्यत इत्यर्थः । शिष्यप्रसिध्यर्थं जैमिन्याद्युक्तिः ।
+</details>
 
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ जीवमुख्यप्राणलिङ्गादिति चेत्त(न्न त) द्व्याख्यातम् ॐ ॥ १८ ॥
 
 तदधीनत्वात्तच्छब्दवाच्यत्वमित्युक्तम् । तज्जीवमुख्यप्राणयोर्लिङ्गम् । ‘अस्य यदैकां शाखां जीवो जहात्यथ (अथ यां जीवो जहाति.पा) सा सुष्यति’ (छां.उ.६-११-२) ‘वायुना हि लोका नेनीयन्त’ इत्यादि श्रुतिभ्य इति चेन्न । उपसात्रैविध्यादिति व्याख्यातत्वात् ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**If it be said that from the special attributes, the individual soul and the chief of breaths are declared by the words, we say 'no'; for it has been explained.**
+
+It has been said that a thing is denoted by the name of that which rules it. This circumstance is the characteristic of the individual soul and the chief of breaths. For the texts such as the following support this view, "When the soul abandons a branch, it at once withers." (Ch. VI. 11-2). "By Vayu indeed, all the people are led into every kind of activity." But this view is to be refuted; for the explanation has been given in connection with the threefold meditation in the Sutra (I. i. 31).
+</details>
 
 ### **सत्तर्कदीपावली**
 
@@ -185,11 +227,32 @@ title = "०५ समाकर्षाधिकरणम्"
 
 ॐ अन्यार्थं तु जैमिनिः प्रश्नव्याख्यानाभ्यामपि चैवमेके ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+"अस्य यदैकां शाखां जीवो जहाति’ (छां.६-११-२) इति "वायुना हि लोका नेनीयन्ते’ इति वाक्ये च । जीवमुख्यप्राणलिङ्गात् जीवमुख्यप्राणलिङ्गयो श्रवणात् । तयोरपि तत्तच्छब्दमुख्यवाच्यता स्यादिति चेन्न । कुतः? यस्मात्तद्वाक्यजातं तत्तदन्तर्यामिपरतया व्याकृतं तस्मादित्यर्थः ॥
+
+१() ॐ अन्यार्थं तु जैमिनिः प्रश्नव्याख्यानाभ्यामपि चवैमेके ॐ ॥
+तुशब्द एवार्थे । एतेन विष्णोरन्यत्र शब्दान् समाकृष्य कर्मादिप्रतिपादनमपि युक्तमेव । कुतः? यस्मात् अन्यार्थं परमात्मज्ञानार्थमेव तत्कुत इति चेत् । प्रश्नव्याख्यानाभ्यां कस्मिन्निति शौनकप्रश्नात् "द्वे विद्ये’ (मु.१-१-४) इति अङ्गिरसो वचनात् तथा कथन्विति वचनाच्च (छां६-१) इति जैमिनिराचार्यो मन्यते । किञ्च एके शाखिनः स्पष्यं "यस्तं न वेद’ (ऋ.१-१६४-३९) इत्यन्यज्ञानस्य परमात्मज्ञानार्थतां पठन्ति तस्मादपीत्यर्थः ॥
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ अन्यार्थं तु जैमिनिः प्रश्नव्याख्यानाभ्यामपि चैवमेके ॐ ॥ १९ ॥
 
 परमात्मज्ञानार्थं कर्मादिकमपि वदतीति जैमिनिः । ‘कस्मिन्नु भगवो विज्ञाते सर्वमिदं विज्ञातं भवतीति । तस्मै स होवाच द्वे विद्ये वेदितव्ये’ (मु.उ.१-१३-४) ‘कथं नु भगवः स आदेशो भवतीति । यथा सौम्यैकेन मृत्पिण्डेन’ (छां.उ.६-१-३-४) इत्यादि-प्रश्नव्याख्यानाभ्याम् । एवमपि चैके पठन्ति ‘यस्तन्न वेद किमृचा करिष्यति’ इति (ऋ.सं. १-१६४-३९) ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**But for the sake of the knowledge of the other (Brahman), (the names of the Lord are used to denote the things of the world), so Jaimini opines from the questions and answers in the (upanishad); and because some Sakhins actually read texts to this effect.**
+
+Jaimini thinks that the words declare even actions, etc., so as to produce the knowledge of the Lord; for in the Atharvanopanishad, the question is asked.
+
+"O, Venerable one, what is that (thing) which if (properly) known, would lead to a clear understanding of all this."
+
+And the answer follows in the text, "To him he gladly said 'there are two kinds of study to be pursued' (there are two kinds of knowledge to be acquired)". Again in the Chandogya the question and answer occur thus, "O Venerable one, how now may I secure that instruction, etc.—Just as by knowing a piece of earth all earth is known, etc." (Ch. VI. 1). So also some Sakhins read, "What could he who does not know that (Brahman) do with the Rik (of what avail is Rik to him, who does not understand that they all refer to Brahman)" (Rv. I. 164-39.)
+
+[Objection:—For the knowledge of Brahman, Karma and other things need not be spoken of in the Vedas; and it would be sufficient to speak of Him alone, while the difficulty of construing all the Vedas as declaring Brahman is got over by admitting that only detached words denote other things. So the purpose of the Vedas in dealing with other things not being made out, the application of the principle of using Brahman's names to other things is not justifiable. To remove this objection, the following Sutra proceeds.]
+</details>
 
 ### **सत्तर्कदीपावली**
 
@@ -255,6 +318,15 @@ title = "०५ समाकर्षाधिकरणम्"
 
 वाक्यस्याप्येवमन्वयो युज्यते पृथक्पृथक्स्थितस्यापि परमात्मना ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**Having regard also to the construing of (all) sentences (the whole body of scripture as ultimately referring to the main subject Brahman it should be granted that other things also are spoken of in scripture).**
+
+It is right to construe even sentences so as to connect every proposition (in scripture) with the Lord, though they may individually convey different (Judgments) statements of their own. (For otherwise, such passages of scripture as deal with action, etc., could not satisfy the enquiry of the eligible after a connected idea of the subject matter in all parts of scripture).
+
+(How do words, etc., describing actions and things other than Brahman lead to the knowledge of Brahman?) This question is answered in the following sutra).
+</details>
+
 ### **सत्तर्कदीपावली**
 
 एवं परमात्मन्येव परममुख्यया वृत्या स्वरवर्णपदात्मना सर्ववेदान्वयेऽप्यंशतस् ततः समाकृष्य चित्प्रकृतिप्राकृतेषु मुख्यमात्रवृत्तौ साधितायां परमात्मनि मुख्यरूपेणाप्यन्वयो युज्यते वेदस्य । अन्यथा केवलैरर्थवाचिनः पदकदम्बकस्य अक्षरसमूहस्य वाक्यरूपेणाप्यन्वयो युज्यत इति भावेन उत्तरसूत्रार्थमाह ॥ वाक्यान्वयादित्यादिना ॥ ई आयाहीत्यादीनाम् अर्थान्तर-त्वेऽपि अग्निवाय्वादिशब्दानां यदा भगवद्वाचित्वं तदा अग्निमीे वायवायाहीत्यादिवाक्यान्य-पृथक्स्थितान्येव । यदा त्वग्निवाय्वादिवाचित्वं तदा पृथक् स्थितानीत्यर्थः ।
@@ -309,11 +381,25 @@ title = "०५ समाकर्षाधिकरणम्"
 
 ॐ प्रतिज्ञासिद्धेर्लिङ्गमाश्मरथ्यः ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+ब्रह्मणि वाक्यसमन्वयमपेक्ष्य वेदेन कर्मादिकमपि प्रतिपादनीयमित्यर्थः ॥
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ प्रतिज्ञासिद्धेर्लिङ्गमाश्मरथ्यः ॐ ॥ २१ ॥
 
 ‘नान्यः पन्था अयनाय विद्यत’ (तै.आ.३-१२-७) इति प्रतिज्ञासिद्धेर्लिङ्गत्वेन कर्मादिकमुच्यत इत्याश्मरथ्यः । यस्मादेवमनित्यफलमन्यत्तस्मान्नान्यः पन्था इति ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**That scripture declares other things is an indication that the initial statement is maintained. So Asmarathya thinks..**
+
+In order that the initial statement, "There is no way leading unto the Lord other (than knowledge)", may become proved (be clearly brought home to our minds), Asmarathya is of opinion that (by scripture) sacrificial duties, etc., are described (at great length) as an argument; for (the world shall thereby know) that all this leads to perishable fruits (of short duration), and be convinced of the truth of the initial statement "there is no way, etc."
+
+(From another point of view, the usefulness of the description of Karma, etc., towards the knowledge of Brahman, is explained by the following Sutra).
+</details>
 
 ### **सत्तर्कदीपावली**
 
@@ -347,11 +433,25 @@ title = "०५ समाकर्षाधिकरणम्"
 
 ॐ उत्क्रमिष्यत एवं भावादित्यौडुलोमिः ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+वेदेन कर्मादिप्रतिपादनम् । यतः प्रतिज्ञासिद्धेः । लिङ्गं ज्ञानमेव मोक्षहेतुः नान्यदित्येवं रूपाया "नान्यः पन्ताः’
+
+(तै.आ.३-१२-७) इति प्रतिज्ञातार्थसिद्धेः साधकम् । अतस्तदुपयोगित्वेन तत्प्रतिपादनं युक्तमित्याश्मरथ्याचार्यो मन्यत इत्यर्थः ॥
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ उत्क्रमिष्यत एवं भावादित्यौडुलोमिः ॐ ॥ २२ ॥
 
 उत्क्रमिष्यतो मुमुक्षोः कर्मादिना भाव्यं (साधन) साधनत्वेन अतस्तद्वक्तीत्यौडुलोमि-र्मन्यते ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**'Because of such necessity in the case of him who seeks to depart thus Audulomi thinks.'**
+
+In the case of him who seeks to depart, i.e., who seeks final release (or knowledge), there must be Karma and other things as the means of attaining to knowledge which is the immediate means of salvation; wherefore Audulomi holds that scripture speaks of sacred duties, etc.
+</details>
 
 ### **सत्तर्कदीपावली**
 
@@ -390,3 +490,53 @@ title = "०५ समाकर्षाधिकरणम्"
     
 
 [Load More](javaऽcriptःvoid(0))
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+उत्क्रमिष्यतः ज्ञानान्मोक्षमिच्छतोऽधिकारिणः । एवं ज्ञानसाधनतया । भावात् कर्मादेरप्यनुष्ठेयत्वान्मोक्षार्थज्ञानसाधनत्वेन वेदेन कर्मादिप्रतिपादनं युक्तमेवेति औडुलोमिराचार्यो मन्यत इत्यर्थः ॥
+</details>
+
+## ॐ अवस्थितेरिति काशकृत्स्नः ॐ
+
+## **सूत्रभाष्यम्**
+
+॥ ॐ अवस्थितेरिति काशकृत्स्नः ॐ॥ २३॥
+
+सर्वं परमात्मन्यवस्थितमिति वक्तुं तद्वचनमिति काशकृत्स्नः ।   
+कृष्णद्वैपायनमतादेकदेशविदः परे । वदन्ति ते यथाप्रज्ञं न विरोधः कथञ्चन ।। इति पाद्मे ।।23।।  
+।। इति समाकर्षाधिकरणम् ।।5।।  
+स्त्रीशब्दा अपि तस्मिन्नेवेत्याह-
+
+<details><summary>Subba Rau (English)</summary>
+
+**Because everything (Karman, etc.), abides (in Him), Kasakristna thinks (that Karman, etc., are spoken of in scripture, as it is necessary to know everything as abiding in the Lord).**
+
+In order to declare that everything rests on the support of the Supreme Lord, the description of it (Karma, etc.), has a place in scripture. This view Kasakritsna holds. Having imbibed but a part of Krishnadwaipayana's wisdom, all other sages expound views according to their comprehension; so there is no conflict (between the views of the various sages and that of Vyasa) (The Padmapurana).
+
+"That also the words denoting feminine things, (or females), primarily declare the Lord only, the Sutrakara says, (in the following Sutra).
+</details>
+
+<details><summary>त्रिविक्रमपण्डिताचार्यः (तत्त्वप्रदीपः)</summary>
+
+अवस्थितेरिति काशकृत्स्नः ॥
+
+सर्वं परमात्मन्यवस्थितमिति वक्तुं तद्वचनमिति काशकृत्स्नः ॥
+
+कृष्णद्वैपायनमतादेकदेशविदः परे ।
+वदन्ति ते यथाप्रज्ञं न विरोधः कथञ्चनेति पाद्मे ॥
+
+॥ इति समाकर्षाधिकरणम् ॥ ५ ॥
+
+प्रतिज्ञासिद्धेर्लिङ्गमाश्मरथ्यः ॥ "एतच्छ्रेयो येऽभिनन्दन्ति मूढा जरामृत्युं ते पुनरेवापियन्ति । इष्टापूर्तं मन्यमाना वरिष्टं नान्यच्छ्रेयो वेदयन्ते प्रमूढाः । नाकस्य पृष्टे सुकृते तेऽनुभूत्वा इमं लोकं हीनतरं वा विशन्ति ""परीक्ष्य लोकान्कर्मचितान्ब्राह्मणो निर्वेदमायादि "त्याद्युक्तप्रकारेणान्यदनित्यफलमिति यत्तस्मान्नान्य उपायो भगवत्प्राप्तिरुपायामृतत्वायेति ॥ छ ॥
+
+उत्क्रमिष्यत एवम्भावादित्यौडुलोमिः ॥ संसारदुत्क्रमणेच्छोस्तत्साधनभूतज्ञानसाधनत्वेन कर्मादिना भाष्यम् । "तमेतं वेदानुवचनेन ब्राह्मणा विविदिषन्ति यज्ञेन दानेन तपसाऽनाशकेने "ति श्रुतेः ॥ ॥ छ ॥
+
+अवस्थितेरिति नैक्यमुच्यते । नह्यवस्थितिशब्दस्तद्वाचकः ॥ ॥ छ ॥
+
+इति समाकर्षाधिकरणम् स्त्रीशब्दा अपि तस्मिन्नेवेत्याह-
+</details>
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+सर्वाधारे भगवति कर्मादीनां अवस्थितेः अवस्थानात् । भगवतः कर्माद्याधारत्वज्ञानायाधेयभूतकर्मादिस्वरूपं वेदेन प्रतिपाद्यत इति काशकृत्स्नाचार्यो मन्यत इत्यर्थः । अनेकाधिकारिकत्वान्मतानां न विरोध इति ध्येयम् ॥
+</details>

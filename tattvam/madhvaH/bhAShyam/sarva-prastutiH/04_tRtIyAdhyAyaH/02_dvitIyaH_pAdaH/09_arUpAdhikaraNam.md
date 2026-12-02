@@ -17,6 +17,13 @@ title = "०९ अरूपाधिकरणम्"
 
 अरूपवानतः प्रोक्तः क्व तदव्यक्ततः पर’ इति मात्स्ये ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**Indeed it is altogether destitute of colour or form ; for it is the Supreme thing and ruler (of all that consists of colour and form viz., (Prakriti, &c.).**
+
+The perfect Being is certainly not a thing which has colour or form ; for He is Superior to (Prakriti), the entity of matter and its products, since He is the sole guide and ruler of their activity. The particle 'indeed,' points to the text, "He is neither large nor atomic," etc., (Bri. V. 8.8). And it is also said in the Matsya Purana, "The colour and forms are the products of the elements and He is far above the influence of, and different from, the elements; hence He is called the colourless or formless; and possibly material colour and form cannot be supposed to be found in Him when He is far above the subtle material cause as well as above its presiding deity."
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 एवं बद्धत्वश्रुतेस्तत्स्वातन्त्र्येणैव प्रकाममर्थवत्त्वोपन्यासेन महिमासम्भवाशङ्का परिहृता । अथ च हेत्वन्तरेण तदसम्भव आशङ्क्यते । रूपादिमत्त्वाच्च विपर्ययो दर्शनादित्यत्र रूपादिमतोऽ-नित्यत्वव्याप्तिर्दर्शिता । ब्रह्मणश्च रूपवत्त्वमुक्तं ‘रूपोपन्यासाच्च’ ‘पुरुषविधमपि’ इत्यादिना । तस्माद् ब्रह्मणोऽपि रूपवत्त्वादनित्यत्वं प्रसक्तम् । अनित्यस्य च को हि महिमा वर्ण्येतेत्यत आह ॥ अरूपवदेव हि तत्प्रधानत्वात् ॥ भौतिकानि हि रूपाण्यनित्यत्वव्याप्तानि । भूतकारणत्वेन भूतेभ्यः परस्याः प्रकृतेरपि नियामकत्वेन तदुत्तमस्य ब्रह्मणः क्व तादृशरूपवत्त्वम् । अतो नानित्यताशङ्का ।
@@ -79,6 +86,20 @@ title = "०९ अरूपाधिकरणम्"
 
 ॐ प्रकाशवच्चावैयर्थ्यम् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+ब्रह्म अरूपवदेव प्राकृतरूपरहितमेव । कुतः तत्प्रधानत्वात् प्रकृत्याद्युत्तमत्वात् । हिशब्दसूचितास्थूलमिति (बृ.५-८-८) श्रुतेश्चेत्यर्थः ।
+
+१५) ॐ प्रकाशवच्चावैयर्थ्यम् ॥
+
+चो हेतुसूचकः । प्रकाशवत् लोकविलक्षणचक्षुरादिप्रकाशे नास्ति प्रकाश इति व्यावहारस्येव । अवैयर्थ्यं न ब्रह्मणो रूपित्वश्रुतीनामप्रामाण्य् । कुतः तस्यारूपपित्वेऽपि विलक्षणरूपित्वभ्युपगमादित्यथर्ः ।
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : अत्र ईशस्य अप्राकृत देह (व) त्व मुच्यते । तदिति तंत्रम् । व्यक्तं समस्तं च । तत् प्रस्तुतं ब्रह्म अरूपवदेव प्राकृतादिदेहरहितमेव । येनानित्यता "अरूपमनाम-यमि"ति श्रुतिविरोधो वा स्यात् । कुतः । तत्प्रधानत्वात् । तस्य ब्रह्मणस्तेभ्यः प्रकृति-भूतेभ्य उत्तमत्वात् । हिशब्दः "अस्थूलमनणु" इत्यादि श्रुतेरिति सूचयति । स्वाधीनेन स्वेच्छादिना निमित्तेनापि न ताहशं रूपमिति वक्तुं प्रकृत्यादिनाऽऽत्मबंधायोगादिति भावः । परस्येति प्रस्तावादरूपवानिति वाच्ये क्रीबोक्तिर्हिंशब्दोक्तश्रुत्यनुसारात् । अरूपमितिवाच्ये मनुप् रूपरूपिभेदनिवृत्त्यर्थ इत्याहुः । "अन्यभावे" त्युक्तस्य समर्थन-मत्रेत्येके । तत्वप्रदीपे तु तत्रान्यवस्तुस्वभावव्यावृत्तिरुक्ता न तु नीरूपता सा ऽत्रोच्यत इत्युक्तम् ॥ अरूपिणे "रुक्मवर्णमि" ति रूपित्वविरोधः सौंदर्यसौलक्षण्याद्यभावश्चेत्यत आह । तंत्र : "यदा पश्यः पश्यते रुक्मवर्णं" "इयामाच्छबलं प्रपद्ये" "सुवर्णज्योतिरि" त्यादिरूपित्वश्रुतीनामिति शेषः । अवैयर्थ्यम् वैयर्थ्य-
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ प्रकाशवच्चावैयर्थ्यम् ॐ ॥ १५ ॥
@@ -86,6 +107,13 @@ title = "०९ अरूपाधिकरणम्"
 ‘यदा पश्यः पश्यते रुक्मवर्णम्’ (मुं. उ. ३-१-३) । ‘श्यामाच्छबलं प्रपद्ये’ (छां.उ. ८-१३-१) ।
 
 ‘सुवर्णज्योति’ (तै. उ. ३-१०) रित्यादिश्रुतीनां च न वैयर्थ्यम् । विलक्षणरूपवत्वात् । यथा चक्षुरादिप्रकाशे विद्यमानेऽपि वैलक्षण्यादप्रकाशादिव्यवहारः ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**As in the case of light, purposelessness of the Srutis declaring hue and form of Brahman does not result; (for Brahman, though without colour and form effected by (Prakriti) or (matter) has colour and form constituting His spiritual essence).**
+
+As the Lord has colour and form which are of a different nature and essence from those which are the products of Prakriti (material cause), the scriptural statements such as the following do not lose their authoritative character as declaring the colour and form of Brahman: "When the intelligent (soul) sees the Lord of golden hue" (Ath. .III.1.3); "From the Lord of violet hue, I go to the Lord of variegated hue" (Ch III. 13.1.); "(Brahman is) the light of golden colour" (Tait III. 10). Even when there is the light of the eye and other things (torches, etc.) in the house, it is usual to speak of the absence of light and the whole house as being covered with darkness in contradistinction to the great (distinct) light of the sun; (similarly the Lord is said to be of no colour, as His colour and form are not the products of the material cause).
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -139,6 +167,11 @@ title = "०९ अरूपाधिकरणम्"
 
 ॐ आह च तन्मात्रम् ॐ
 
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+मप्रामाण्यं नेत्यर्थः । सौंदर्याद्यभावश्च नेत्युपलक्ष्यते । कुतः । रूपित्वात् ब्रह्मण इति भावः । तर्ह्यरूपित्वश्रुतिविरोध इत्यत उक्तम् । प्रकाशवादिति । प्रकाशस्येव नास्ति प्रकाश इत्यादिव्यवहारस्येति यावत् । तत्त्वप्रदीपदिशा चशब्दोऽरूपित्वश्रुतीनां चेत्यन्वेति । अवैयर्थ्यमित्यन्वयः । यथा गृहांतश्चाक्षुषा (चक्षुरा)दिप्रकाशे सत्यपि तस्य सौरादिलौकिकप्रकाशवैलक्षण्यान्नास्ति प्रकाश इत्युक्तिस्तथा रूपित्वेपि ब्रह्मणो विलक्षणाऽ प्राकृतरूपित्वादरूपश्रुत्यप्रामाण्यं नेत्यर्थः । वृत्त्यंतरं तु रूपशब्दस्य प्राकृतरूपे व्युत्पन्नतया अप्राकृतेऽन्युत्पत्त्या रूपित्वश्रुतीनां वैयर्थ्यं न । प्रकाशवत् प्रकाशवाचिशब्दस्येव । यथा अप्राकृतप्रकाशेऽपि ब्रह्मणि "सुवर्णज्योतिरि"ति प्रकाशशब्दस्तथा रूपशब्दोऽपीति । उपपत्तिस्तु "बुध्यर्थः पादवदि" त्यत्रे व्यक्तीभविष्यतीति भावः ॥ तस्याप्राकृतरूपत्वं कुतः । सर्वरूपाणां प्राकृतत्वादित्यत आह । तंत्र : रूपमिति प्रकृतमन्वेति । तद्गुणसारत्वादि"ति प्रस्तुतौ ज्ञानानंदौ तदिति पराभृश्येते । रूपं तन्मात्रं ज्ञानानंदादिमात्रं चाह । "ऐकात्म्यप्रत्ययसारं" "आनंदमात्रमजरमि" त्यादिश्रुति र्न प्राकृतमित्यर्थः ॥ उक्तश्रुतौ देहस्य ज्ञानाद्यात्मता न श्रुतेत्यत आह । तंत्र : आनंदरूपमृतं यद्विभाती"ति श्रुतिरानंदात्मकं रूपं दर्शयति । अथो इत्यर्थांतरमुच्यते । अथो अपि ज्ञानात्मकमपि रूपं स्मर्यते । "शुद्धस्फटिकसंकाशं वासुदेवं निरंजनं । चिंतयीत यतिर्नित्यं ज्ञानरूपादते हरेरिति स्मर्यत इत्यर्थः । पूर्वत्र ईशतदेहयोरैक्यबुध्वेशस्य ज्ञानाद्यात्मकत्वे श्रुतिरुक्ता । अत्र तु विशिष्यते इति बोध्यम् ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ आह च तन्मात्रम् ॐ ॥ १६ ॥
@@ -148,6 +181,13 @@ title = "०९ अरूपाधिकरणम्"
 ‘आनन्दमात्रमजरं पुराणमेकं सन्तं बहुधा दृश्यमानम् ।
 
 तमात्मस्थं येऽनुपश्यन्ति धीरास्तेषां सुखं शाश्वतं नेतरेषाम्’ इति चतुर्वेदशिखायाम् ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**And (the Sruti) declares that the Lord's colour and form consist only of the essence of His Self (knowledge and bliss).**
+
+The distinct nature of the Lord's colour and form as consisting only of perfect knowledge and bliss is declared in the text, "That is of the nature which consists wholly and perfectly of intelligence" (Man. II.7). And the Chaturveda Sikha says, "That thing consists only of perfect bliss; for it is ever strong without being old; it is the Old (i.e., it has no beginning); it is the One and most high; it is unassailed by faults; being one, it appears as many; those wise men who see such Lord dwelling within them attain eternal happiness, but not others."
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -194,3 +234,56 @@ title = "०९ अरूपाधिकरणम्"
     
 
 [Load More](javaऽcriptःvoid(0))
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+यत "ऐकात्म्यम्’ इति (मां.२-७) श्रुतिः ब्रह्मणः तन्मात्रं विज्ञानानन्दैकस्वरूपं रूपमाह वक्तीत्यर्थः । अतो न वैलक्षण्यानिरुक्तिरिति चशब्दार्थः ।
+</details>
+
+## ॐ दर्शयति चाथोऽपि स्मर्यते ॐ
+
+## **सूत्रभाष्यम्**
+
+॥ ॐ दर्शयति चाथोऽपि स्मर्यते ॐ॥ १७॥
+
+दर्शयति चानन्दस्य रूपत्वं ‘तद्विज्ञानेन परिपश्यन्ति धीरा आनन्दरूपममृतं यद्विभाति' इति ।   
+‘शुद्धस्फटिकसङ्काशं वासुदेवं निरञ्जनम् । चिन्तयीत यतिर्नान्यं ज्ञानरूपादृते हरेः ।।' इति च मात्स्ये ।।17।।  
+।। इति अरूपाधिकरणम् ।।9।।
+
+<details><summary>Subba Rau (English)</summary>
+
+**And Sruti shows that; again it is also declared by Smriti.**
+
+Further the following Sruti shows that perfect bliss is the form (as well as the essence of the Lord); "By means of superior knowledge, the wise see that Brahman which (is immortal and) shines everywhere, consisting of bliss (both in essence and in form)" (Ath. U. II. 2. 8); and in the Matsya Purana the Smriti shows that the Lord's form consists of intelligence (knowledge) thus: "The ascetic should contemplate the Lord Vasudeva, who is like pure crystal and free from all defects, as the Supreme Lord, for the purpose of increasing knowledge; he should not contemplate (as the Lord) any other than Vasudeva whose Self consists of (pure) wisdom."
+</details>
+
+<details><summary>त्रिविक्रमपण्डिताचार्यः (तत्त्वप्रदीपः)</summary>
+
+दर्शयति चाथो अपि स्मर्यते ॥
+
+दर्शयति चाऽनन्दस्य रूपत्वं तद्विज्ञानेन परिपश्यन्ति धीरा आनन्दरूपममृतं यद्विभातीति ॥
+
+शुद्धस्फटिकसङ्काशं वासुदेवं निरञ्जनम् ।
+चिन्तयीत यतिर्नान्यं ज्ञानरूपादृते हरेरिति च मात्स्ये ॥
+
+॥ इत्यरूपाधिकरणम् ॥ ९ ॥
+
+आह च तन्मात्रम् ॥ " सत्यं ज्ञानमनन्तं ब्रह्म "" विज्ञानमानन्दं ब्रह्म ’’ ’’कं ब्रह्म खं ब्रह्म ""विज्ञानमय " ’’आनन्दमयः’’ "आनन्दमयोऽभ्यासात् " "सुखविशिष्टाभिधानादेव च " "स्वात्मना चोत्तरयो "रित्यादिना सुप्रस्तुतत्वाञ्ज्ञानानन्दयोस्तन्मात्रमिति सूत्रितम् । ब्रह्ममात्रमिति सूत्रिते च ज्ञानानन्दमात्रमिति भवति । ब्रह्मणो ज्ञानानन्दात्मकत्वप्रसिद्धेः । "ऐकात्म्यप्रत्ययसारमि "ति माण्डूकश्रुतिः ॥
+
+" एकः प्रधान उद्धिष्टः आत्मा पूर्णत्वतः श्रुतः ।
+तदेवास्य स्वरूपं यदैकात्म्यं तेन कीर्तितम् ।
+प्रत्ययो ज्ञानरूपत्वात्सार आनन्दरूपत " इति च ॥ ॥ छ ॥
+
+ब्रह्मणो ज्ञानानन्दमात्रत्वमत्रोक्तं नतु तद्रूपस्येति चेन्न । रूपरूपिणोरभेदात् । अपिच दर्शयति चाथो अपि स्मर्यते ॥ दर्शयति च ज्ञानानन्दस्य स्वरूपत्व "मानन्दरूपमि ’’ त्यादि ॥ अथो च दर्शयति" सञ्ज्ञानानन्दशीर्षोऽसौ सञ्ज्ञानानन्दबाहुकः । सञ्ज्ञानानन्ददेहस्तु सञ्ज्ञानानन्दपादवानि " ति ॥
+
+अथो च दर्शयति-- " ब्रह्मणस्तद्गुणानां च भेददर्श्यधरं तमः । भेदाभेदप्रदर्शी च तम एवोत्तरं विशेत् ॥
+
+विजानीयात्ततो ब्रह्म सदा सर्वगुणात्मकम् ।
+</details>
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+चो यतः । चः समुच्चये । न केवलं ब्रह्मणः आनन्दाद्यात्मकत्वं दर्शयति । किन्तु "तद्विज्ञानेन’ (मुं.२-२-८) इति श्रुतिः ज्ञानस्य ब्रह्मात्मकत्वमपि दर्शयति प्रतिपादयति । अथो इत्यर्थान्तरवाचि । अथो विज्ञानस्यापि ब्रह्मरूपत्वं स्मर्यते व्यासादिभिः "शुद्धस्फटिकम्’ इत्यादिना (मात्स्ये) अतो न ज्ञानानन्दयोः ब्रह्मस्वरूपत्वमप्रामाणिकमित्यर्थः ।
+
+॥ १० ॥ उपमाधिकरणम् ॥
+</details>

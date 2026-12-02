@@ -11,6 +11,13 @@ title = "१० अन्वयाधिकरणम्"
 
 सर्वगुणानामन्वय आत्मशब्दे भवति । ‘आप्तव्याप्तेरात्मशब्दः परमस्य प्रयुज्यत’ इति वचनादिति चेत्सत्यम् । स्याच्चैवम् । आत्मेत्येव (बृ.उ.३-४-७) इत्यवधारणात् । अन्यथा सर्वोपसंहारवचनविरोधात् ।
 
+<details><summary>Subba Rau (English)</summary>
+
+**(Should it be said that limited comprehension could not have been meant by the Atma Sruti) as the word Atman connotes all the qualities, we do admit it also, on account of the emphasis.**
+
+It may be said that in the word 'Atman,' there is the declaration of all the qualities, as appears from the statement, "The word 'Atman' is used to denote the Supreme on account of His being all-pervading (i.e., perfect in all qualities)." Truly this also may be, as it is evident from the emphasis thrown upon the word Atman thus, 'As the Atman only'; otherwise the statement requiring the perfect comprehension of all the qualities in one mental act would be contradicted, (for in the single mental act of Brahma, all the attributes of the Lord are simultaneously presented by the single word Atman; and this is what is meant by comprehension in this connection; and this is possible only when the word connotes all the attributes).
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 तर्हि तावन्त एवेति नियन्तुं न शक्यते । सर्वगुणानामप्यात्मशब्दे वाच्यत्वेनान्वयात् । अतः कथमनुपसंहारप्रमाणत्वमिति चेत्सत्यम् । न तत्रैव प्रमाणम् । सर्वोपसंहारेऽपि प्रमाणमेव । आत्मेत्येवेति सर्वगुणपूर्ण इत्येवेत्यवधारणात् । एवमर्थानङ्गीकारे सर्वोपसंहारवचनविरोधात् ।
@@ -70,3 +77,11 @@ title = "१० अन्वयाधिकरणम्"
 प्रमाणत्वोक्तिर् आत्मशब्दस्य तदुक्तानङ्गीकारे तस्यैवाप्रामाण्यप्राप्तेरिति भावः ॥ ॐ अन्वयादिति चेत्स्यादवधारणात् ॐ ॥ आत्मशब्दे सर्वगुणानामन्वयात् तस्य सर्वगुणवाचित्वादिति यावत् । तस्यानुपसंहारित्वमयुक्तमिति चेत्, स्यादात्मशब्दस्य सर्वगुणवाचित्वं किन्तु ब्रह्मादीन्प्रत्येव नान्यान्प्रति, कुतो ऽवधारणाद् अन्ययोगव्यवच्छेदपरात्मेत्येवेत्यवधारणात् ॥ आप्तव्याप्तेरिति ॥ आप्तव्यानां गुणानामाप्तेः प्राप्तत्वादित्यर्थः ॥ अयमिति ॥ श्रुतआत्मेत्येवेत्यन्ययोगव्यवच्छेदक-पदावधारणयुक्तात्मशब्दयुक्त इत्यर्थः ॥ श्रुतचतुर्गुणेति ॥ ‘सत्यो ज्ञानः परमानन्दरूप आत्मेत्येवं नित्यदोपासनं स्यात्’ इति चतुर्गुणोपासनं श्रुतवत इत्यर्थः । विभ्रमकरः संशयजनकः ॥ अवधारणविरोधादिति ॥ आत्मशब्दोक्तसर्वगुणानुपासने आत्मशब्दोक्तमुपास्यमेवेत्ययोग-व्यवच्छेदपरावधारणविरोधादित्यर्थः । नन्वेवं तर्हि सर्वेषां सर्वगुणोपास्तिः स्यादित्यत आह ॥ इयांस्त्विति ॥ अधिकरोतीति ॥ स्वविहितकारितया सङ्गृह्णातीत्यर्थः ।
 
 ॥ इति अन्वयाधिकरणम् ॥ १० ॥
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+नन्वात्मेति वाक्यस्यानुपसंहारमानत्वमयुक्तम् । कुतः अन्वयात् आत्मशब्दे सर्वगुणानामन्वयात् । तस्य तद्बोधकत्वादिति यावत् । इति चेत् स्यात् यत्पारेक्तं तत्तथा स्यादेव । तथापि नानुपपत्तिः । कुतः अवधारणात् । आत्मेत्येवेत्यवधारणात् । न चानिर्णयः । आत्मशब्दो हि ब्रह्मादीन् प्रत्येव सर्वगुणान्वदति नान्यान्प्रतीति निर्णयोपपत्तेरित्यर्थः ।
+
+॥ ११ ॥ कार्याधिकरणम् ॥
+</details>
+

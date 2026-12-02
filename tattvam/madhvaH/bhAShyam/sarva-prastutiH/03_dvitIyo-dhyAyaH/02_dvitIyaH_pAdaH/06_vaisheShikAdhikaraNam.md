@@ -13,6 +13,13 @@ title = "०६ वैशेषिकाधिकरणम्"
 
 महत्वाद्दीर्घत्वाच्च यथा कार्यमुत्पद्यते, एवं ह्रस्वत्वात्पारिमाण्डल्याच्चोत्पद्येत । वाशब्दा-दन्यथैतयोरपि न स्यात्, विशेषकारणाभावात् ।
 
+<details><summary>Subba Rau (English)</summary>
+
+**Just as molecules being great and long are the cause of increased dimension or size in their effects, so also the atoms and a binary atomic compound from their shortness and sphericity might become the cause of size in their effects.**
+
+If the quarternary atomic compounds, etc., being great and long could produce effects (things) having dimensions then the binary compounds and atoms too, could produce effects of corresponding dimensions on account of their shortness and sphericity. The contrast implied by the phrase 'Just as' means that otherwise even the former should be held incapable of producing any dimension in their products; for their is nothing to cause a distinction (between the two sets) referred to.
+</details>
+
 ### **सत्तर्कदीपावली**
 
 वैशेषिकाभ्युपगतपरमाण्वारम्भापाकरणत्वेन महद्दीर्घवदित्येतत् सूत्रं व्याचष्टे ॥ महत्वा-दित्यादिना ॥
@@ -91,11 +98,30 @@ title = "०६ वैशेषिकाधिकरणम्"
 
 ॐ उभयथाऽपि न कर्मातस्तदभावः ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+महद्दीर्घवत् वैशेकिमते त्यणुकादिगतान्महत्त्वात् दीर्घत्वाच्च चतुरणुकादिगतपरिमाणमुत्पद्यते । तथा ह्रस्वपरिमण्डलाभ्यामपि द्वयणुकपरमाणूभयगतह्रस्वत्वपारिमाण्हल्यपरिमाणाभ्यामपि त्यणुकद्वयणुकगतपरिमाणोत्पत्तिः स्यादित्यर्थः । अन्यथा महत्वदीर्घत्वाभ्यामपि कार्योतपत्तिर्नस्यादिति वाशब्दार्थः । तस्माद्वैशेषिकमतमनुपपन्नमिति भावः ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : अत्र प्रागुक्तनिरीशमतोक्तदोषोऽत्रनास्तीति प्राप्तं वैशेषिकमतं निरस्यते । पंचम्यंताद्वतिः । प्रतियोगिनस्तथा निर्देशात् । "तत्र तस्यैते" त्यस्य प्रायिकत्वात् । षष्ठ्यंताद्वतित्वे तु सकाशादिति योज्यम् । भावप्रधानोऽयं । यथा महत्त्ववदीर्घत्वाच्च परिमाणाच्चतुरणुकादि कार्यगतं परिमाणं जायते तथा ह्रस्वत्वात्परिमंडल्याच्च परिमाणात् तत्तत्कार्ये परिमाणमुत्पद्येतेत्यर्थः । अन्यथा महत्ववदीर्घत्वाभ्यामपि नोत्पद्येत । अविशेषादिति वा शब्दार्थः । परिमाणावांतरजातौ मानाभावेनाणुत्वमहत्त्वादेः सावधिकतया द्व्यणुकादिपरिमाणस्यापि स्वापकृष्टपरिमाणान्महत्त्वेन सारूप्याद्वैजात्येपि संख्यैव द्व्यणुकादिपरिमाणेन तत्कार्ये परिमाणोत्पत्तिसंभवादिति भावः । एवं द्रव्यसमवायिकारणमपि निरसनीयम् । अत्र महत्त्ववदीर्घत्वेत्यादि वाच्चे महत्त्वादिनिर्देशास्तु "प्रचयविशेषाच्च मह" दिति काणादसूत्रानुसारादिति ध्येयम् । दार्ष्टांतिकस्य द्वित्वाद्वा विषयव्याप्त्यर्थं व परेपेतपरिमाणचतुष्कमप्रामाणिकं चेति सूचयितुं दृष्टांतद्वयोक्तिः ॥ असमवायिकारणं निरस्य निमित्तं निरस्यति ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ उभयथाऽपि न कर्मातस्तदभावः ॐ ॥ १२ ॥
 
 ईश्वरेच्छाया नित्यत्वे तद्भावेऽपि परमाणुकर्माभावान्नेदानीमपि तत् स्यात् । अनित्यत्वे तत्कारणाभावात् । अतः परमाणुचेष्टाभावात्तत्कार्याभावः । वैदिकेश्वरस्य तु वेदेनैव सर्वशक्ति-त्वोक्तेः सर्वमुपपद्यते । स्वत एव काले विशेषाङ्गीकृतेश्च ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**In both cases also, action of the atoms is not possible; hence absence of the effect of their activity (would have to be granted.**
+
+(The Vaiseshika who admits a Lord and His will to be the cause is to be asked whether or not the Lord's will is eternal).
+
+If the Lord's will be granted to be eternal, then it would follow that even when there is His will (the cause) the activity of the atoms does not exist during Pralaya or dissolution admitted by the Vaiseshika; hence it may be argued that even now the atoms produce nothing. If the Lord's will be not granted to be eternal, there is nothing to bring about His volition (the necessary antecedent of atomic activity). Hence for want of the Lord's will to set the atoms at work, their activity and products cannot exist. But similar objections cannot be taken to the Vedic system; for the Lord who is postulated by the Vedas is also declared by the same Vedas to possess omnipotence. Hence everything is consistently explained in the Vedic system; (for the Lord's will existing, the non-production, etc., can be accounted for on the ground of the Lord's unlimited powers. During the time of dissolution also, though there is the Lord's will, still by the absence of the particular circumstance of time, the non-production of effects is explained. Nor could the objection be taken that time exists even then; for we mean that that particular wave of time which is the cause of creation is not present. The same position cannot be taken by the opposite system). For (unlike the Vaiseshika), we admit peculiarities in time by virtue of its own nature (but not, as conventionally distinguished, only by the events which occur in it. And we also admit that only in particular periods of time, the Lord exercises of His own accord His supreme will in particular ways).
+</details>
 
 ### ***सत्तर्कदीपावली***
 
@@ -155,11 +181,28 @@ title = "०६ वैशेषिकाधिकरणम्"
 
 ॐ समवायाभ्युपगमाच्च साम्यादनवस्थितेः ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+यतः उभयथापि ईश्वरेच्छाया नित्यत्वानित्यत्वरूपपक्षद्वयेऽपि । न परमाणुषु क्रियोत्पत्तिसम्भवः । अतस्तदभावः तस्मिन् द्वयणुकादिकायरेभावः स्यादित्यर्थः ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : उभयथापि ईशेच्छाया नित्यानित्यत्वरूपप्रकारद्वयेपि । न कर्म परमाणुषु क्रिया न संभवति । अतः परमाणुषु क्रियाभावात्तदभावः परिमाणसन्निधापितव्यणुकादिकार्याभाव इत्यर्थः । नित्यत्वे ऌये तस्यां सत्यामणुषु कर्मानुत्पादेन व्यभिचाराद्धेतुत्वं नास्ति । अनित्यत्वे अनवस्थाऽपातेनोत्पादकाभावादीशेच्छाया हेतुत्वं न युक्तमिति भावः । सिद्धांते त्वीशस्य वैदिकत्वान्न दोष इति हृदयम् । उभयथापि तद्भावादित्येवोक्तौ कर्माभावेनान्यथासिद्धिं शंकेताऽतो न कर्मेत्युक्तिः । तस्येशेच्छैकहेतुकत्वादृष्टविलंबेन कार्यविलंबाभावात् । उभयथापि न कर्मेत्येव पूर्तौ शेषोक्तिरनिष्टसूचनार्था । उभयथापि कर्माभावादिति वाच्ये न कर्म अत इति भेदेनोक्तिर्थ्ये सत्यामपीशेच्छायां न कर्मतो व्यभिचारादन्यदापि न कर्म अतः कार्याभाव इति सूचयितुम् ॥ समवायिकारणं च निराह । तंत्र : चः समुच्चये । अत्रयवावयव्यादीनां भिन्नत्वमुपेत्य तेषां समवायाभ्युपगमाच्च तन्मतमसत् । कुतः । समवायस्यापि समवायिभ्यां भिन्नत्वसाम्यात् । मृद्घटसमवाय इत्यादिविशिष्टबुध्युपपत्तये समवायांतरापेक्षायां तत्राप्येवं तत्राप्येवमित्यनवस्थानादित्यर्थः । समवायासंभवान्न परमाण्वादीनां द्रव्यादिकारणत्वं युक्तमिति भावः ॥ एवं कारणत्रयनिरासेन सृष्टिं निरस्य प्रलयं निराचष्टे । तंत्र : किं चेति चार्यः । ईशेच्छापरमाण्वादिकारणस्य नित्यं भावान्नित्यमेव च कार्यं स्यान्तु कदाचिप्रलय इत्येवार्थः । यद्वा समवायस्येत्यंति । सत्तासमवायो जनिरिति परैरंगीकृतत्वात्समवायस्य च नित्यमेव भावात्सर्वं नित्यं जनिमत्स्यादित्यर्थः । तथा
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ समवायाभ्युपगमाच्च साम्यादनवस्थितेः ॐ ॥ १३ ॥
 
 कार्यकारणादीनां समवायसम्बन्धाङ्गीकारात्तस्य च भिन्नत्वसाम्यात्समवायान्तरापेक्षाया-मनवस्थितेः । न च तत्प््रामाणम् । प्रथमसम्बन्धासिद्ध्यैव च तदसिद्धिः स्वनिर्वाहकत्वे समवाय एव न स्यात् ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**Further (the Vaiseshika theory becomes absurd) in consequence of admitting (the separateness of the parts and the whole) and Samavaya an intimate relation (between them); for (this relation) being an equally (separate entity), an infinite series of relations would have to be granted in according relation between 'Samavaya,' and the parts and the whole.**
+
+As the Vaiseshika admits 'Samavaya,' the relation of inherence, between the cause and effect, etc.—and as on, his own principle this relation itself is absolutely separate from the things which it has to bring together, a second 'Samavāya' or relation of its kind would have to be granted to bring the first relation and the things together, so a third, a fourth, etc., ad infinitum. It would not do to hold that this assumption of 'Samavāya' can still be authoritative, and the contingent regressus in infinitum does not impair the strength of the argument or theory; (nor could it be held that this endless chain of Samavāyas is proved in actuality). For when the very first relation (link) remains unsettled, the whole series is of course unsettled. On the other hand, if it were granted that the first relation is a self-sufficient principle, (i.e., capable of bringing about the connection with the parts and the whole) as well as its connection with the parts and the whole) then the relation of inherence (Samavāya) would itself be unnecessary.
+</details>
 
 ### ***सत्तर्कदीपावली***
 
@@ -223,11 +266,23 @@ title = "०६ वैशेषिकाधिकरणम्"
 
 ॐ नित्यमेव च भावात् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+वैशेषिकैः अवयवावयव्यादीनां भिन्नत्वनिमित्तेन समवायाभ्युपगमात् । समवायसबन्धङ्गीकारात् । साम्यात् समवाय्यसमवायिनोरपि भिन्नत्वसाम्यात् । तत्रापि समवायाभ्युपगमे अनवस्थितेः अनवस्थानाच्च तन्मतमयुक्तमित्यर्थः ॥
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ नित्यमेव च भावात् ॐ ॥ १४ ॥
 
 नित्यत्वाच्च परमाणूनां समवायस्य च तस्यैव जनित्वाङ्गीकारान्नित्यमेव कार्यं स्यात् । अन्यथा न कदाचित् ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**Besides, (the cause) being permanently present, (the production of the effect also would have to be admitted) as perpetual.**
+
+The material cause, viz., the atoms, as well as Samavāya (the relation of inherence) being granted to be eternally present and it being admitted that the existence of things consequent upon that relation of inherence is their origin, all effect should be admitted to be eternal. Or the causes advocated in the Vaiseshika system should never be producing any effect.
+</details>
 
 ### ***सत्तर्कदीपावली***
 
@@ -287,11 +342,23 @@ title = "०६ वैशेषिकाधिकरणम्"
 
 ॐ रूपादिमत्त्वाच्च विपर्ययो दर्शनात् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+दोषसमुच्चये चः । ईशेच्छापरमाण्वादिकारणानां सदात्वात् । वैशेषिकमते नित्यमेव सर्वदैव । भावात् कार्योत्पत्तिः स्यात् । न तु कदाचिदित्यर्थः ॥
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ रूपादिमत्त्वाच्च विपर्ययो दर्शनात् ॐ ॥ १५ ॥
 
 रूपादिमत्त्वाच्च परमाणूनामनित्यत्वम् । तथा दृष्टत्वाल्लोके ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**And (on the other hand) the opposite (state may be inferred of the atoms from their possessing colour, etc., as in the observed instances.**
+
+As the atoms (of earth, water and fire), are said to have colour, etc., they may be inferred to be non-eternal; for it is observed in the world (whatever material object) has colour, etc., is perishable).
+</details>
 
 ### ***सत्तर्कदीपावली***
 
@@ -337,11 +404,28 @@ title = "०६ वैशेषिकाधिकरणम्"
 
 ॐ उभयथा च दोषात् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+किञ्च वैशेषिकमते पाथिवाप्यतैजसपरमाणुनां रूपादिमत्त्वात् । विपर्ययः नित्यत्वविपरीतानित्यत्वं स्यात् । कुतः दर्शनात् यद्रूपादिमत् तदनित्यमिति व्याप्तेः घटादौ दृष्यत्वादित्यर्थः ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+च सृष्टिप्रलयानुपपत्तिरिति भावः ॥ अभ्युपेत्य परमाणुनित्यत्वं तदारम्भवादो दूषितः । इदानीं तु तन्नित्यत्वमेव नेत्याह । तंत्र: किं च पार्थिवादिपरमाणूनां रूपरसादिमत्त्वात् अनित्यत्वं भवति । यदूपादिमत्तदनित्यमिति घटादौ दर्शनादिति भावः । भौतिकत्वेन रूपादिशेषणानेशादौ व्यभिचारः ॥ अस्तु रूपादिमत्त्वेऽपि नित्यत्वं अस्तु वा अनित्यत्वं किं बाधकमिति आह । तंत्र: उक्तपक्षद्वयेऽपि दोषसत्त्वादित्यर्थः । आद्ये घटादेरपि नित्यतापत्तिः । तस्मात्र्यणुकस्य परमाणुना हेतुना सुसाधत्वात् । अन्त्येऽणूनामभावेन द्व्यणुकादिकार्याभाव इति भावः ॥ इतश्च तन्मतं निराचष्टे । तंत्र: परमाण्वारम्भवादस्य शून्यादिपरिग्रहशून्यत्वात्तद्विरुद्धत्वाच्चानपेक्षा अनादरणं युक्तमित्यर्थः ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ उभयथा च दोषात् ॐ ॥ १६ ॥
 
 नित्यत्वे परमाणूनां तद्वत्सर्वनित्यत्वं स्यात् । विशेषप्रमाणाभावात् । अनित्यत्वे कारणा-भावात्तदुत्पत्त्यभावः ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**And because in either case there would result an absurdity.**
+
+If the atoms (having colour, etc.), were eternal, then everything (effect) should be eternal. For the special characteristic which furnishes the Vaiseshika an argument to prove the eternal character of anything cannot be attributed to the atoms if they are said to have colour, etc. Again if the atoms were taken to be non-eternal, the causes of the atoms not being present or granted, there could not be the production of atoms.
+</details>
 
 ### ***सत्तर्कदीपावली***
 
@@ -386,3 +470,34 @@ title = "०६ वैशेषिकाधिकरणम्"
 नित्यत्वे घटादेरपि तथात्वापत्तिः । अनित्यत्वे कारणाभावेन परमाण्वनुत्पत्तिरिति पक्षद्वयेऽपि दोषसत्त्वादित्यर्थः ॥ अवयवित्वादिति ॥ कार्यत्वे सति रूपवत्वस्यैवानित्यत्व-प्रयोजकत्वादिति भावः ।
 
 [Load More](javaऽcriptःvoid(0))
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+वैशेषिकमते उभयथा च परमाणुनित्यत्वानित्यत्वरूपपक्षद्वयेऽपि । दोषात् तद्वत्सर्वनित्यत्वकारणाभावनिमित्तकतदुत्पत्त्यभावस्य दोषस्य सत्त्वात् न तत्पक्षो युक्त इत्यर्थः ॥
+</details>
+
+## ॐ अपरिग्रहाच्चात्यन्तमनपेक्षा ॐ
+
+## **सूत्रभाष्यम्**
+
+॥ ॐ अपरिग्रहाच्चात्यन्तमनपेक्षा ॐ॥ १७॥
+
+सकलश्रुतिस्मृत्यपरिगृहीतत्वाच्चातिशयेनानपेक्षता । ‘आन्वीक्षिकी तर्कविद्यामनुरक्तो निरर्थकाम्' इति मोक्षधर्मे ।।17।।  
+।। इति वैशेषिकाधिकरणम् ।।6।।  
+परमाणुपुञ्जवादिमतं निराकरोति-
+
+<details><summary>Subba Rau (English)</summary>
+
+**And as the atomic theory, is not accepted by, and is contrary to, (Vedic authorities) it is to be entirely disregarded.**
+
+'This theory is not countenanced by Sruti and Smriti and is opposed to them; therefore it is eutirely (in a pre-eminent degree) unworthy of consideration. In the Moksha Dharma, Indra in the form of a Jackal says, "(I have attained to this state) being devoted to the study of Tarka (Logic) which is based upon mere perception and is productive of no good."
+
+In this Adhikarana is refuted the theory of those that hold the aggregates of atoms to be the cause.
+</details>
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+अपरिग्रहात् वैशेषिकमतस्य श्रुत्यादिपरिग्रहशून्यत्वात् । तद्विरुद्धत्वाच्च । तत्रात्यन्तमनपेक्षा अनादरः कार्य इत्यर्थः ॥
+
+॥ समुदायाधिकरणम् ॥
+</details>

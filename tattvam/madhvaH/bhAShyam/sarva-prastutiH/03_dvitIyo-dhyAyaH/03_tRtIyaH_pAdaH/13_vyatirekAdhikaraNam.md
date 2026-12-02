@@ -19,6 +19,15 @@ title = "१३ व्यतिरेकाधिकरणम्"
 
 ॥ इति व्यतिरेकाधिकरणम्् ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**The extending beyond of parts is as in the case of odour; and thus scripture also declares.**
+
+Just as fragrance goes forth separated from the flower so from the individual soul, parts go forth separated by the inconceivable power of the Lord. So Sandilya Sruti says "Now, being but one individual he goes forth separated like odour, then again he becomes one ; now again he becomes many ; as the Lord of lords makes him, so he becomes ; the Lord is inconceivable, most high, and worshipful." This is also said in the Padmapurana, "It is only through the agency of the Lord's inconceivable power, the individual soul, though devoid of parts, makes himself into many and sports with many forms obtained by means of the high powers produced by Yoga practices, and the consequent grace of the Lord. (This is said of those souls who are capable of Yoga practices).
+
+"That thou art." (Ch. VI. 8 7) ; "I am Brahman." (Bri. III 4-10). In these and like texts, identity of the soul with the Supreme Being seems to be (declared). On the other hand, separateness appears to be said in such texts as, "The eternal of the eternal, the intelligent of the intelligent" (Sv. VI. 13), "Two birds which are inseparable friends, etc." (Sv. IV.6). To remove this contradiction, the following Sutra proceeds.
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 यथा पुष्पाद्गन्धः पृथग्गच्छतीति दृष्टान्तान्न विरोध आशङ्कनीयः । तं हि परिहरति अथैक एव सन् गन्धवद्व्यतिरिच्यत इति श्रुत्युपादानेन । न च दृष्टान्तदार्ष्टान्तिकयोः सर्वसाम्यम् । बहुभावमात्रविषयो दृष्टान्तः । स च विशेषमात्रप्रापकोऽत्र न भेदप्रापकः । अथैकीभवतीति विशेष-णात् । न हि कदाचिद्भिन्नयोरभेदसम्भवः । एकस्यैव सतो बहुभावः सुखज्ञानाद्यनुसन्धानाच्चा-वसीयते । तद्धि चेतनैक्ये प्रमाणम् । ‘एक आत्मनः शरीरे भावात्’ इति चांशांशिनोरभेदः प्रदर्शयिष्यते । ‘आत्मानं बहुधा कृत्वा क्रीडते योगसम्पदा’ इति वचनाच्च । न च सर्वेषां बहुभावः । तस्मादबहुभावश्रुतिर्न विरुध्यते । न च परमयोगः पूर्वं प्रत्युक्तस् तस्य । श्रुतिस्मृतिपरिगृहीतत्वेना-प्रत्याख्येयत्वात् । अन्यस्मिन्नप्यविरुद्धं स्वीकार्यमस्तीति द्योतितम् ‘इतरेषां च’ इति च शब्दयोजनाबलात् । तं च शब्देन भागोपलब्धिरङ्गीकृतेति हि व्याचख्यौ । ‘भाग’ एकदेशः । तत्र तेभ्यस्तु विशेषशङ्कास्पदत्वेनायमतिदेश्योऽभूत् । तेभ्योऽधिकं प्रमाणोपपन्नत्वं विशेषशङ्काबीजम् । परिहारे विशेषः प्रमाणोपलब्धभागस्वीकार इति भवति कथञ्चित् । एतेनैतदप्यपास्तं, यद्योगिनो बहुदेहेषु युगपद्भोगयोगार्थं सर्वगतत्वं जीवानां कल्पयन्ति । अंशबहुत्वेनैव तदुपपत्तेरुक्तत्वात् । अन्तःकरणस्य चाव्याप्तस्य देहे देहे पृथग्गतिमिच्छन्ति चेद्योगिभोगाय भोक्तुस्तथा किमिति नेच्छेयुः । नेच्छन्ति चेद्देहान्तरेषु भोगाभावप्रसङ्ग इति ।
@@ -66,3 +75,9 @@ title = "१३ व्यतिरेकाधिकरणम्"
 जीवत्वेति ॥ एकधेत्युक्तस्येति शेषः । तद् विभुत्वं तेषाम् अगस्त्यादीनां कथमित्यतोऽ-घटितघटनमेवैश्वर्यशब्दार्थमित्याह ॥ एतदेवेति ॥ अशक्यं कर्तुम् अनिष्टमकर्तुम् एकप्रकारोपेतस्य प्रकारान्तरोपेततया कर्तुं सामर्थ्यमित्यर्थः । अत इत्यस्य परिहरतीत्यनेनान्वयायोगादाह ॥ अतो विरोध इति ॥ ॐ व्यतिरेको गन्धवत्तथा च दर्शयति ॐ ॥ अणोरपि जीवस्यांशैर्व्यतिरेकः विभागोऽस्ति कथं गन्धवत् । यथा पुष्पाद्गन्धस्य विभागस्तद्वत् कुतस् तथा तेन रूपेण अथैक एवेति श्रुतिर्दर्शयति यत इत्यर्थः । स्वरूपैक्यविषयत्वादिति ॥ ‘एक एव सन्’ इत्युक्तेरिति भावः ।
 
 ॥ इति व्यतिरेकाधिकरणम्् ॥
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+चशब्दो "अचिन्त्यये’ इति स्मृतिसमुच्चायकः । गन्धवत् गन्धस्येव । यथा पुष्पगन्धस्य स्वांशैः व्यतिरेको विभागस्तथा अणोरपि जीवस्य स्वंशैः ईशशक्त्या व्यतिरेको युज्यते । कुत एतत् प्रतिपादयति यतो अथेति (शाण्डिल्य) श्रतिः तथा दर्शयति अत एवेत्यर्थः ॥
+</details>
+

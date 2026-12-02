@@ -15,6 +15,15 @@ title = "०६ आरम्भणाधिकरणम्"
 
 साधनानां साधनत्वं यतः किं तस्य साधनैः’ इत्यादिभिः ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**The cause must be admitted to be none other than Brahman from the statement of challenge as to the means, etc., and other (arguments in scripture).**
+
+In the world, the production of anything has been observed to take place with the help of various means (helps) which has an existence independent of the efficient cause (or the doer). But this is not the case with Brahman. His creation proceeds only in virtue of His essential power. For the challenge (made in Sruti as to the existence of independent materials with which Brahman's creation might proceed) is as follows: "What place was possibly there? What means at all were there? In what form did the means exist?" (Rv. x, 81. 2). Here, place and other things (required for an ordinary agent) are not stated in reply, because there are) none. The word 'other,' in the aphorism intimates the argumeuts or reasons that support the view.
+
+(This view is further supported) by such statements (as the following):-"It is the dependent being (imperfect agent) that requires aids and means to work with. What should the absolute Lord require? For He confers on the very means the virtue of being such (means). Of what avail then are the means to Him? (So He is not conditioned by the necessity of having independent means).
+</details>
+
 ### ***सत्तर्कदीपावली***
 
 साधननिरपेक्षमेव जगज्जन्मादिकर्तृत्वमभिप्रेतं यद्विष्णोस्तद्युक्तिविरुद्धमित्याक्षिप्य समर्थयति ॥ तदनन्यत्वमित्यादिना ॥ यदुक्तं कुलालादेः साधनसापेक्षं कर्तृत्वम् असमर्थत्वाद्विष्णुस्त्वचिन्त्य-शक्तित्वात्साधननिरपेक्षोऽपि विश्वं सृजति इत्यत्र श्रुतिमुदाहरति ॥ किंस्विदिति ॥ आरभ्यते येन तदारम्भणं यतो येन कारणादिना भूमिं जनयन्विश्वकर्मा विश्वद्रष्टा द्यां च निर्मितवान् महिना माहात्म्येन तदधिष्ठानमारम्भणं च किमासीत् । पार्थिवतैजसावयव्यवयवानां प्रलयात्किमासीत्कत-मदासीत्कथमासीन्न किमपि न कतमदपि न कथमप्यासीदित्याक्षेपार्थः किंशब्दोऽत्र, न तु प्रश्नार्थः । वाक्यशेषे अधिष्ठानादेरुत्तरत्वेनाश्रवणात् । द्यावाभूमी जनयन् देव एक इति श्रवणाद्विश्वकर्ता विष्णुरेक एव आसीदित्यर्थः । सूत्रगतादिशब्दोपात्तास्तिस्रो युक्तीर्दर्शयति ॥ परतन्त्र इति ॥
@@ -83,6 +92,16 @@ title = "०६ आरम्भणाधिकरणम्"
 
 ॐ भावे चोपलब्धेः ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+तदनन्यत्वं तस्य स्वतन्त्रकारणस्य ब्रह्माभिन्नत्वं वाच्यम् । कुतः आरम्भणशब्दादिभ्यः आरम्भणे फलोपलक्षितार्किस्विदासीदि (ऋ.१०-८१-२) त्यधिष्ठानाद्याक्षेपकवाक्यात् स्वातन्त्रादियुक्तिभिश्चेत्यर्थः ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : अत्र बहुयुक्तिविरोधो निरस्यते । अवरस्येत्यग्रे अभिधानात्स्वतंत्रसाधनस्येति शेषः । स्वतंत्रसाधनस्य तदनन्यत्वं ब्रह्मानन्यत्वं न ततोन्यत्वं । स्वरूपसामर्थ्यादेव तस्य सर्वकर्तृत्वमिति यावत् । न त्वन्यःस्वतंत्रं साधनमपेक्ष्येति भावः । कुतः । आरभ्यते येन तदारंभण मुपादानं । आरंभणपदेनाधिष्ठानादिसाधनजातं लक्षयित्वा तदाक्षेपो लक्षणीयः । तथा च "किं स्विदासीदधिष्ठानमारंभणं कतमत्स्वित्कथासीदि"ति स्वतंत्राधिष्ठानाद्याक्षेपकशब्दात् अपरतंत्रत्वा साधनसत्ताप्रदत्वादित्यादिपदोक्त्यतिरेकीहेतुभ्यश्चेत्यर्थः । अत्र स्वतंत्रसाधनाभाव इत्युक्ते ब्रह्मणोपि स्वातंत्र्यं नेति स्यात् । तदनन्यत्वं स्वतंत्रसाधनस्येत्युक्ते तदेव स्वतंत्रसाधनं नान्यदिति लभ्यत इत्येवमुक्तम् । श्रुतावधिष्ठानादित्येपि आरंभणशब्दस्य साधकतमरूपकारकवाचितयार्थप्राधान्यात्स्येति: श्रुतावधिष्ठानादिमात्राक्षेपश्रवणेपि साधनसत्वावेदका "द्वयः संभूत" इत्यादिश्रुत्यंतरबलात् स्वातंत्र्येणाधिष्ठानाद्याक्षेपपरत्वं लभ्यते । अत्र परिहारानुक्तेः किंशब्दो न प्रश्नार्थिक इति ध्येयम् । विद्यारण्येनाप्याक्षेपार्थत्वस्यैवोक्तेः ॥ विपक्षे बाधकाचैवमित्याह ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ भावे चोपलब्धेः ॐ ॥ १६ ॥
@@ -92,6 +111,15 @@ title = "०६ आरम्भणाधिकरणम्"
 ‘अनुक्तं पञ्चभिर्वेदैर्न वस्त्वस्ति कुतश्चन ।
 
 अतो वेदत्वमेतेषां यतस्ते सर्ववेदका’ इति स्कान्दे ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**And if there were, they should necessarily be found.**
+
+If there were means (materials) of independent existence, then they should have been cognised by the several means of knowledge. There is not a single thing that is not spoken of by the five Vedas; (or such a thing would have to be granted while all means of its cognition are denied). And the Vedas are so called because they make known (to us) all things." (Skanda).
+
+From such texts as, "The Purusha has been produced with waters, earth, faculties, etc." (T. A. iii. 13), it clearly appears there are materials for creation (with which the Lord works); then how could it be said that materials are not spoken of or found? In reply, the Sutrakara says:
+</details>
 
 ### ***सत्तर्कदीपावली***
 
@@ -137,6 +165,11 @@ title = "०६ आरम्भणाधिकरणम्"
 
 ॐ सत्वाच्चावरस्य ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+यतः ईश्वरान्यस्वतन्त्रसाधनस्य भावे सत्त्वे । उपलब्धेः दर्शनस्य । प्रसङ्ग इति शेषः । अतोऽपि नास्त्यतन्त्रसाधनमित्यर्थः ॥
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ‘अद्भ्यः सम्भूतः पृथिव्यै रसाच्च’ (तै.आ.३-१-३) इत्यादिना साधनान्तरप्रतीतेः कथमनुपलब्धिरित्यत आह–
@@ -144,6 +177,13 @@ title = "०६ आरम्भणाधिकरणम्"
 ॥ ॐ सत्वाच्चावरस्य ॐ ॥ १७ ॥
 
 अवरस्य तदधीनस्य साधनस्य सत्त्वात् । ‘काल आसीत्पुरुष आसीत्परम आसीत्तद्यदासी-त्तदावृतमासीत्तदधीनमासीदथ ह्येक एव परम आसीद्यस्यैतदासीन्न ह्येतदासीत्’ इति काषायण-श्रुतिः ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**And because there exists the inferior (only);**
+
+For the inferior (only), i.e., only that means exists which owes its existence to Him and is under His control. The Kashayana Sruti distinctly says, "Time was, the soul was, the Lord was; whatever there was, was enveloped (lay concealed, in Him) was under Lord's power Therefore it is the Lord only that was, and whatever was His (namely, all this) indeed was not."
+</details>
 
 ### ***सत्तर्कदीपावली***
 
@@ -193,6 +233,11 @@ title = "०६ आरम्भणाधिकरणम्"
 
 ॐ असद्व्यपदेशान्नेति चेन्न धर्मान्तरेण वाक्यशेषात् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+चोऽवधारणे । अस्वतन्त्रसाधनस्य सत्त्वादेव "अद्भयः सम्भूतः’ इति (तै.आ.३-१३) वाक्यं तत्परं भवतीति न तद्विरोध इत्यर्थः ॥
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ असद्व्यपदेशान्नेति चेन्न धर्मान्तरेण वाक्यशेषात् ॐ ॥ १८ ॥
@@ -231,7 +276,16 @@ title = "०६ आरम्भणाधिकरणम्"
 
 अनुमाद्या न स्वतन्त्राः प्रमाणपदवीं ययुः’ इति पुरुषोत्तमतन्त्रे ॥
 
+<details><summary>Subba Rau (English)</summary>
 
+**If it be said that (before creation) there was nothing (none of the means) on account of the statement of absolute non-existence, of all things other than Brahman, we say 'no'; for other things are so spoken of with reference to certain attributes (in certain aspects), (as may be seen) from the complementary sentence.**
+
+In the text, "Nor was there Asat (the non-existent)" (Rv. X. 129. 1.) the non-existence of everything being declared, other things, it may be stated, absolutely had no existence (before creation). But this view cannot be held: for the whole body of other things is spoken of as Asat or non-existent on account of some particular attributes (in certain aspects), viz., the state of being not manifest, of being absolutely dependent etc.," And the complementary sentence is, "There was gloom, etc." (where gloom as well as the Lord are said to be) (Rv. X. 129-3.). And on the other side, there exists no authority. Another text says, "One that is unborn (the transmigrating soul being bound to the eternal Prakriti (matter) dwells in Her, another (who is also an) unborn one (the released soul) abandons Her in whom he has completed his experiences." "(Mn. X. 5.) "Without beginning or end (through eternity) this world continued to exist as such. There is nothing here to be questioned. In no place or time was this world ever observed otherwise by anybody in the past, nor will it be, in the future." "They say that the world is unreal, baseless, without a Lord" (Gita XVI. 8). The ignorant say that the world is unreal; for they are really ignorant of the supreme power of Hari the Lord, who boundless in wisdom, having created such a world of real existence, has become the author of real work. Therefore they call Him the author of real work, because He indeed creates this world a perfect reality. And also they call Him the Maker of things eternal, for He always makes things eternal. "The world which thou hast made is real indeed, for it is not empty." (R. v. 55. 6). From such Srutis and Smritis, it is clear that besides Brahman there were other things in the beginning.
+
+"If there appears a conflict between (different) statements (of Scripture), the understanding of the subject should be guided in the light of the judgment conveyed by that statement which is consistent with reason. But no reasoning independent of Testimony of the Word is admissible" (Brihat-Samhita). Further on it says, "Where scriptural passages mutually appear conflicting, there the meaning should be sought out on the strength of the collated evidence and accurate direct perception."
+
+"The Lord is no Lord, the world is unreal, the preceptor is not venerable; these and other statements like these as well as arguments opposed to the doctrines of Scripture should, with the help of various authorities, be clearly understood as specious, by those who respect the authority of Scripture. When contradictory statements occur in the Vedas and in the works that follow in the footsteps of the Vedas, one statement is to be interpreted differently from what it may seem to convey, so as to reconcile it with the statement (or statements) of which the meaning is otherwise determined. In the case of other statements the inconsistency is to be held to arise from a purpose of concealing what is true, or from misapprehension (of things) (Bhagavata Tantra). "The true knowledge strengthened by scientific investigation is considered the best authority. Speech or Word (written or spoken) is an authority of the second order; and the sensuous perception is an authority of the lowest order. When a conflict arises either between two sensuous perceptions or between two scriptural statements, resort is had to syllogistic reasoning, etc. But these do not rise to the rank of being independent authorities" (Purushottama Tantra).
+</details>
 
 ### ***सत्तर्कदीपावली***
 
@@ -316,6 +370,16 @@ title = "०६ आरम्भणाधिकरणम्"
 
 ॐ युक्तेः शब्दान्तराच्च ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+असद्वयपदेशात् २नासदासीत्’ इत्यन्यस्यासत्त्ववचनात् । अन्यसत्त्वं न युक्तमिति चेन्न । कुतः यतः तन्निषेधः धर्मान्तरेणास्वातन्त्रादिधर्मविशेषेण युज्यते । कुत एतत् वाक्यशेषात् । "तम आसीत्’ (ऋ.१०-१२९-३) इत्यवशिष्यवाक्यशेषादित्यर्थः ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : स्वतंत्रसाधनस्येत्यस्ति । प्रसंग इति शेषः । उक्तवैपरीत्ये बाधकोक्तिस्वात्तदन्येति लभ्यते । तदन्यस्वतंत्रसाधनस्य भावे उपलब्धेः प्रसंगः । प्रमाणैरूपलम्भेतीति यावत् । नोपलभ्यते । अतश्च तदनन्यत्वमित्यर्थः । प्रत्यक्षश्रुत्योरभावाबुक्तेश्चेति निरासादिति भावः ॥ ननु "अद्वयः संभूतः पृथिव्यै रसाच्चे" त्यादावबाधुपलक्षितभूतादियुक्ततया हिरण्यगर्भस्य हरेः सकाशादुत्पत्युक्तेचा कथं साधनांतराऽनुपलंभ इत्यत आह । तंत्र : चोऽवधारणे । साधनस्येत्यस्ति । अवरस्य तदधीनस्य साधनस्य सत्त्वादेवाद्वयः इत्यादिवचनं न स्वतंत्रस्य सत्त्वादित्यर्थः ॥ साधनांतरसत्वमुपेत्य तस्येशाधीनत्वमुक्तं तन्नेत्याक्षिप्याऽऽह । तंत्र : भावनिर्देशोऽयं । साधनस्येत्यस्ति । "नासदासीन्नो सदासीत्तदानीं नासीद्-जो नो व्योमे" ति श्रुतौ साधनस्यासत्वव्यपदेशाच्चोक्तं युक्तमिति चेन्न स्वतंत्रत्वव्यपदेश्यत्व विकृतत्वादिधर्मांतरेण वासत्वव्यपदेशो न स्वरूपेणेत्यर्थः । कुतो मुख्यार्थत्यागः । वाक्यशेषात् । "तम आसीदि" ति प्रकृत्यादिसत्वपरवाक्यशेषान्यथानुपपत्येत्यर्थः । यद्वा "तस्माद्वान्यन्न परः किंचनासे" ति स्वातंत्र्यनिषेधकवाक्यशेषादित्यर्थः । अन्यथा "पर" इति व्यर्थमिति भावः । अत्रेशमुपत्यान्यस्यासत्वशंकनान्नासदिति चेदित्यनेन पौनरुक्त्यम् ॥ नन्वेव तस्यैव स्वतंत्रत्वे साधनांतरोपादानमयुक्तमित्यत आह ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ युक्तेः शब्दान्तराच्च ॐ ॥ १९ ॥
@@ -325,6 +389,13 @@ title = "०६ आरम्भणाधिकरणम्"
 तदा साधनसम्पत्तिरैश्वर्यद्योतिका भवेत्’ इत्यादेः साधनान्तरेण सृष्टिर्युक्ता ।
 
 ‘अद्भ्यः सम्भूतो हिरण्यगर्भ इत्यष्टौ’ (म.ना.उ.१-१२) इत्यादि शब्दान्तराच्च ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**From admissibility and from the particular Vedic passage.**
+
+When it is admitted that the quality of being efficacious, belonging to the means, is derived from the Lord, then the bringing together of the means as proving the existence of the ruled serves but to glorify the Lord's supremacy. From such authorities it is reasonable to hold that the Lord creates with other things as means of which He is the master. The other Vedic passages which speak to the same effect are such as the following; "Hiranyagarbha is born with waters (i.e., the elements) and so the eight, etc." (Mn. i-ii).
+</details>
 
 ### ***सत्तर्कदीपावली***
 
@@ -382,11 +453,23 @@ title = "०६ आरम्भणाधिकरणम्"
 
 ॐ पटवच्च ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+प्रलये युक्तेः लीलया दण्डमवष्यभ्य गन्तुः पङ्गुत्वाभाववत् भगवतोऽपि लीलया स्वाधीनसाधनावलम्बस्य युक्तत्वात् । शब्दान्तरात् । तस्माच्छक्तोऽपीत्यागमविशेषाच्च उक्तं युक्तमित्यर्थः ॥
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ पटवच्च ॐ ॥ २० ॥
 
 साधनान्तरेण हि पटादिसृष्टिर्दृष्टा ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**And like a piece of cloth.**
+
+The Sutrakara holds the above view not only because scripture declares Brahman to be working with means but also because reason supports the view; for the creation (making) of cloths, etc., is observed to take place with (materials and) means other than the agent working at it.
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -405,3 +488,59 @@ title = "०६ आरम्भणाधिकरणम्"
 पटसृष्टिवत्साधनान्तरसापेक्षेत्यर्थः
 
 [Load More](javaऽcriptःvoid(0))
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+पटसृष्यिवच्च विश्वसृष्यिरपि कर्तृभिन्नसाधनान्तरसाध्येत्यर्थः ॥
+</details>
+
+## ॐ यथा प्राणादिः ॐ
+
+## **सूत्रभाष्यम्**
+
+॥ ॐ यथा प्राणादिः ॐ॥ २१॥
+
+तच्च साधनजातं तेनानुप्रविष्टमेव यथा शरीरेन्द्रियादिः ।  
+‘प्रकृतिं पुरुषं चैव प्रविश्य पुरुषोत्तमः । क्षोभयामास भगवान् सृष्ट्यर्थं जगतो विभुः ।।' इति कौर्मे ।।21।।  
+।। इति आरम्भणाधिकरणम् ।।6।।  
+जीवकर्तृत्वपक्षः श्रुतिप्राप्तो विस्तरान्निराक्रियते ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**And the means are of no independent existence as the vital airs etc. (i.e., the body and the organs are).**
+
+For all the means (and materials) are always imbued with the Lord's presence as their guiding principle, just as the body the senses, the vital airs are. The Kurmapurana says, "The Lord of Lords full of glory, perfect in power, entered into Prakriti and Purusha, agitated them so as to bring about the creation of the world," (i.e., gave them the impetus necessary for the production of the various things).
+
+The view that the soul is the creator, brought forward on the strength of Scripture, is (again) refuted (here) in detail.
+</details>
+
+<details><summary>त्रिविक्रमपण्डिताचार्यः (तत्त्वप्रदीपः)</summary>
+
+यथा प्राणादिः ॥
+
+तच्च साधनजातं तेनानुप्रविष्टमेव ।
+यथा शरिरेन्द्रियादिः ॥
+
+प्रकृतिं पुरुषं चैव प्रविश्य पुरुषोत्तमः ।
+क्षोभयामास भगवान्सृष्ट्यर्थं जगतो विभुरिति च कौर्मे ॥
+
+॥ इति तदनन्यत्वाधिकरणम् ॥
+
+युक्तेः शब्दान्तराच्च । अष्टौ लोकपालाः ॥ ॥ छ ॥
+
+पटवच्च ॥ यथा पटादिसृष्टिः साधनान्तरकृता तथा जगत्सृष्टिरपि युक्ता । विरोधाभावात्। स्वातन्त्र्यस्यैव निषिद्धत्वात् । यत्राविरोधस्तत्र दृष्टानुसारस्साधुरिति ॥ ॥ छ ॥
+
+अत्र स्वतन्त्रकारणं विषयः । तत्किं ब्रह्मणोऽन्यदप्यस्त्युत नेति सन्दिह्यते । अत्राऽयं पूर्वपक्षः । अस्त्यन्यदपि कारणं बहुं स्वतन्त्रं जगतः । लौकिककार्येषु तथा दृष्टेः । नहि केवलकुलालमहिम्नैव करीकरकादीनां सृष्टिः । मृद्दण्डचक्रसलिलादि सामर्थ्यसहकृतैव । यद्यपि तेषामचेतनानां तत्र व्यापारस्तदधीनः । तथाऽपि न तेषां प्राप्तिस्विककार्यसाधनसामर्थ्यं कर्तृनियतं , येन पारतन्त्र्यमखिलमधिगच्छेम । अतः स्वतन्त्रबहुसाधनैव सृष्टिर्दृष्टा १ । तथेयमपि सृष्टिः सृष्टित्वादेष्टव्या, याऽत्र विमतिमध्यासिता । नच जगन्निर्मातुस्तादृकस्वातन्त्र्ये प्रमाणमुपलभामहे । येनाऽस्मिन्साधने प्रतिज्ञाविरोधदोषेणोपालभ्येमहि । तादृक्स्वातन्त्र्ये चान्यनिरपेक्षनिर्माणात्कर्मकालादिवैयर्थ्यप्रसङ्गः । तस्मान्न ब्रह्मैव स्वतन्त्रकारणमिति प्राप्ते प्रतिविधत्ते । स्वतन्त्रकारणस्य ब्रह्मव्यतिरेकेणाभावः , ब्रह्मैव स्वतन्त्रकारणमित्यर्थः । जीवकर्तृत्वपक्षः श्रुतिप्राप्तो विस्तरान्निराक्रियते-
+</details>
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+यथा प्राणदेहेन्द्रियादिकं न स्वतन्त्रम् । एवं प्रकृत्यादिसाधनान्तरमपीत्यर्थः ॥
+
+॥ इतरव्यपदेशाधिकरणम् ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : स्वेच्छया लीलया स्वाधीनसाधनांतरोपादानेन सृष्ट्येयुक्ततत्त्वात् । लीलया दंडमालेव्य गच्छतोऽपगुत्वदीशत्वाविरोधित्वादिति यावत् । लीलेयेति कुतो ज्ञायते । शब्दांत राल् शब्दविशेषस्य शब्दांतरम् विवक्षितार्थप्रतिपादक इति यावत् । तस्मात् "शक्तोपि भगवान्विष्णुरकर्तुं कर्तुमन्यथा । स्वभिन्नं कारणाभिन्नं भिन्नं विश्वं करोत्यज" इति शब्दांताद्यादित्यर्थः । यद्वा साधनांतरमेव सृष्टौ माऽस्तित्वियत उक्तम् । शब्देति । "अद्वयस्संभूतो हिरण्यगर्भे" इति तत्सर्वबोधकशब्दांतराच्च । न केवलं प्रागुक्ता "द्वयः सभूतः पृथिव्यै रसाच्च" "तम आसीदि" त्यादि शब्दात् किं तु शब्दांतरादपि साधनसत्त्वमुपेयमित्यर्थः । पूर्वश्रुतिसंग्रहार्थैव शब्दांतरादित्युक्तम् । आद्यश्रुतेरनीश्वरकर्तृकाऽन्तरसृष्टिविषयत्वेन अत्यश्रुतेः तमः प्रभृतिलेय सत्त्वोक्तावपीशसृष्टौ कारणत्वं नेयेवमन्यथानयनसंभ-वाच्छब्दांतरोक्तिः । अत्राजस्येशादेव सृष्टतया तत्रादेहेतुत्वोक्तिः ॥ साधनसत्वेऽनुमानं चाह । तंत्र : विमता सृष्टिः कर्तृभिन्नसाधनसाध्या सृष्टित्वात्पटसृष्ट्यादिवदित्यर्थः । नन्वेवं कर्तृभिन्नस्वतंत्रसाधनसाध्येत्यपि सुसाध्यमित्यत आह । तंत्र : यथा प्राणदेहादिकं "प्राणे तिष्ठन्ति" त्यादिनेशानुप्रविष्टत्वान्न स्वतंत्रम् । अन्यथा प्रवेशवैयर्थ्यात् । तथा "प्रकृतिं पुरुषं चैव प्रविशे" इत्युक्त्या साधनमपीशानु-प्रविष्टत्वान स्वतंत्रमिति तत्साधनं बाधितमित्यर्थः ।
+</details>

@@ -13,6 +13,13 @@ title = "११ ज्ञाधिकरणम्"
 
 जीवोऽप्यत एव परमेश्वरादुत्पद्यते । शब्दादेव । ‘ते वा एते चिदात्मानोऽविनष्टाः परं ज्योतिर्निविशन्त्यविनष्टा एवोत्पद्यन्ते न विनश्यन्ति कदाचन’ इति च काषायणश्रुतिः ।
 
+<details><summary>Subba Rau (English)</summary>
+
+**The Intelligent Being (the soul too) is indeed born from the Supreme Lord only, (as seen from the same scriptural passage).**
+
+The soul too is born from the same Supreme Lord, on the authority of scripture only. So says the Kashayana Sruti, "All these intelligent beings (souls) indeed as indestructible (things) enter into the perfect light of Brahman and as indestructible (things) are born from Him, and they never go to dissolution."
+</details>
+
 ### **तत्त्वप्रदीपिका**
 
 ‘नित्यो नित्यानां चेतनश्चेतनानामेको बहूनां यो विदधाति कामान् । तमात्मस्थं येऽनुपश्यन्ति धीरास्तेषां शान्तिः शाश्वती नेतरेषाम्’ इति कठश्रुतिः । सर्व एव आत्मानो व्युच्चरन्तीति श्रुत्यन्तरे ।
@@ -62,3 +69,54 @@ title = "११ ज्ञाधिकरणम्"
 असङ्गतिं परिहरति ॥ नित्यत्वादेवेति ॥ विवक्षितत्वात् ॥ अनादिपदेन तत्र जीवस्य प्रागभावाप्रतियोगित्वे ॥ उत्पत्तेरेवेति ॥ प्रलये सर्वोत्पत्तिनिमित्तकारणदृष्टाश्रयत्वेन जीवसत्वस्याङ्गीकार्यत्वेन तस्य प्रागभावप्रतियोगित्वे तदानीं जीवाभावेन निराश्रयादृष्टासम्भवात् कारणाभावेन जगदुत्पत्तेरेवाभावप्रसङ्गादित्यर्थः ॥ न चाकाशादीनामिति ॥ अनादित्व-रूपहेतुविशिष्टानामप्यव्याकृताकाशादीनां पराधीनविशेषलाभरूपोत्पत्तिमत्वेन व्यभिचार इत्यर्थः । तेषां पक्षसमत्वान्न व्यभिचार इत्याह ॥ असम्प्रतिपत्तेरिति ॥ उत्पत्तेरिति शेषः ॥ व्यधिकरण-त्वादिति ॥ अनुमानस्य जीवानुत्पत्तिसाधकत्वेन प्रत्यक्षस्य देहोत्पत्तिग्राहकत्वेन भिन्नविषयत्वा-दित्यर्थः ॥ ॐ ज्ञोऽत एव ॐ ॥ जानातीति ज्ञो जीवो ऽतः परमात्मनः सकाशादुत्पद्यत एव कुतो ऽत ‘ते वा एत’ इति श्रुतेरेवेत्यर्थः ।
 
 [Load More](javaऽcriptःvoid(0))
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+जानातीति ज्ञः जीवोऽपि । अतः विष्णोः उत्पद्यत एव । कुतः अत एवाविनष्या एवोत्पद्यन्त इति (काषायण) श्रुतेरेवेत्यर्थः ॥
+</details>
+
+## ॐ युक्तेश्च ॐ
+
+## **सूत्रभाष्यम्**
+
+॥ ॐ युक्तेश्च ॐ॥ १९॥
+
+नित्यस्यापि हि जीवस्योपाध्यपेक्षयोत्पत्तिर्युज्यते ।  
+‘उत्पद्यन्ते चिदात्मानो नित्यान्नित्याः परात्मनः । उपाध्यपेक्षया तेषामुत्पत्तिरपि नीयते ।। इति च व्योमसंहितायाम् ।।19।।  
+।। इति ज्ञाधिकरणम् ।।11।।  
+‘व्याप्ता ह्यात्मानश्चेतना निर्गुणाश्च सर्वात्मनः सर्वरूपाः अनन्ताः' इति काषायणश्रुतौ व्याप्तत्वं प्रतीयते । ‘अणुर्ह्येष आत्मा यं वा एते सिनीतः   
+पुण्यं चापुण्यं च' इति गौपवनश्रुतावणुत्वमित्यतो विरोध इति । अतो ब्रवीति-
+
+<details><summary>Subba Rau (English)</summary>
+
+**And also on account of the possibility (of considering the soul as having a birth).**
+
+Though the soul is eternal, still it is possible to speak of him as being born, with reference to the (embodied) condition (to which he is subjected). And this is said in the Vyoma Samhita. "From the eternal Lord the eternal beings of intelligence are born. It is with reference to the condition of their bodily existence, birth or creation is predicated of them (souls)."
+
+In the Kashayana Sruti, "All-pervading indeed (are) the souls who are the intelligent beings, who are not contaminated by the qualities, who are the agents of all action, who are of perfect essence, who are unlimited (by time and qualities)," all-pervasion seems to be predicated of the individual soul. But in the Gaupavana text, "Atomic is indeed the soul whom these (two) do really bind, viz., merit and demerit," the soul is said to be atomic. Hence there is a conflict between the texts affecting their authoritativeness. To reconcile them the Sutrakara says:
+</details>
+
+<details><summary>त्रिविक्रमपण्डिताचार्यः (तत्त्वप्रदीपः)</summary>
+
+युक्तेश्च ॥
+
+नित्यस्यापि हि जीवस्योपाध्यपेक्षयोत्पत्तिर्युज्यते ॥
+
+१ श्रतेरश्रुतेरिति द्विधाऽप्यत्र पदच्छेदो भाष्यतत्वदीपिकयोर्विवक्षितः ।
+उत्पद्यन्ते चिदात्मनो नित्यान्नित्याः परात्मनः ।
+उपाध्यपेक्षया तेषामुत्पत्तिरपि गीयत इति च व्योमसंहितायाम् ॥
+
+॥ इति ज्ञाधिकरणम् ॥ ११ ॥
+
+"नित्यो नित्यानां चेतनश्चेतनानामेको बहूनां यो विदधाति कामान् । तमात्मस्थं येऽनुपश्यन्ति धीरास्तेषां शान्तिः शाश्वती १ नेतरेषामि "ति कठश्रुतिः २ । सर्व एत आत्मनो ३ व्युच्चरन्तीति श्रुत्यन्तरे ४ ॥ ज्ञोऽत एव ॥ ॥ छ ॥
+
+अविनष्टा एवोत्पद्यन्त इति विरुद्धमिति न मन्तव्यमित्याह--युक्तश्चेति ॥ तामेव युक्तिं प्रकटयत्युत्तरभाष्येण । शरीरसंयोगापेक्षया उत्पत्तिर्युज्यत इत्यर्थः । "स्वदेहयोगविगमौ नाम जन्ममृती पुरा । इष्येते ह्येव जीवस्य मुक्तेर्नतु हरेः क्वचिदि "ति स्कान्दे ॥ छ ॥
+
+इति ज्ञाधिकरणम् व्याप्ता ह्यात्मानश्चेतना निर्गुणाश्च सर्वात्मानः सर्वरुपा अनन्ता इति काषायणश्रुतौ व्याप्तत्वं प्रतीयते । अणुर्ह्येष आत्मा यं वा एते सिनीतः पुण्यं चापुण्यं चेति गौतमश्रुतावणुत्वमित्यतो विरोध इति । अतो ब्रवीति --
+</details>
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+अनादिनित्यस्यापि जीवस्येशाधीनत्वदेहयत्वरूपोत्पत्तेः युक्तत्वाच्च जीवः उत्पत्तिमानेवेत्यर्थः । २ ।
+॥ उत्क्रान्तत्यधिकरणम् ॥
+</details>

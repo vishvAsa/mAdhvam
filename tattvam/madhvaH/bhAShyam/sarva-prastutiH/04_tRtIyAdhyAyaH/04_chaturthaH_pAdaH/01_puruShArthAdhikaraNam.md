@@ -15,6 +15,15 @@ title = "०१ पुरुषार्थाधिकरणम्"
 
 यद्दर्शनार्थमुपासनोक्ता तस्माद्दर्शनात्सर्वपुरुषार्थप्राप्तिरिति बादरायणो मन्यते । ‘यं यं लोकं मनसा संविभाति विशुद्धसत्वः कामयते यांश्च कामान् तं तं लोकं जयते तांश्च कामां-स्तस्मादात्मज्ञं ह्यर्चयेद्भूतिकाम’ (मु.उ.३-१-१०) इति शब्दात् ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**(All) that is sought for by the person is accomplished hence (i.e., by means of knowledge); thus Badarayana judges from the Word (Sruti).**
+
+In this Pada, the greatness (power) of knowledge (the sight of Brahman) is described.
+
+Badarayana judges that the accomplishment of all ends proceeds from that knowledge, i.e., the seeing of Brahman, for which purpose meditation has been laid down (or from Him, when directly seen, for which purpose meditation has been described as the means, all the ends sought for are accomplished). This appears from the Word (Sruti), "Whatever worlds he of the hallowed spirit wishes for at heart, whatever blessings (desirable things) he may desire, he obtains all (by the power of his knowledge); therefore any one who wishes to prosper shall worship him who knows Atman" (Ath. III. 1.10).
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 ज्ञानसामर्थ्यमस्मिन्पाद उच्यते । अयमर्थः । उक्तोपासनासमुन्नाहपरिपाकसमुत्पन्नस्य ब्रह्म-दर्शनस्य महिमाऽस्मिन्नारभ्यमाणे चतुर्थे पादेऽनुवर्ण्यते । पुरुषार्थोऽतः शब्दादिति बादरायणः ॥ यस्य विष्णोर्दर्शनार्थमुपासनोक्ता तस्माद्दर्शनात् । तस्य प्रसादात्सञ्जाताद्दर्शनात्सर्वपुरुषार्थप्राप्ति रुच्यते– ‘यं यं लोकं मनसा संविभाति’ इत्यादौ । सा च तस्माद्विष्णोर्दृष्टादिति भावः । न चैतज्ज्ञानसामर्थ्यं न भवति । विषयमपेक्ष्य विवक्षितत्वाद् विचक्षणसमाजाधिराजेन । बादरायण इति वादे रतानामधिकतयाऽऽश्रयत्वेन भगवत्तमो वेदेश्वर उच्यते । संविभाति मनुते । भा ज्ञान इति धातोः ।
@@ -65,11 +74,28 @@ title = "०१ पुरुषार्थाधिकरणम्"
 
 ॐ शेषत्वात्पुरुषार्थवादो यथाऽन्येष्विति जैमिनिः ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+पुरुषैरर्थ्यमानं यच्छुभफलं तत्सर्वमपि । अतः ब्रह्मदर्शनाद्भवति न तु मोक्षमात्रम् । कुतः शब्दात् "यं यं’ इति (मु.३-१-१०) श्रुतेरिति भगवान् बादरायणो मन्यत इत्यर्थः ।
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+इति श्रीमद्राघवेंद्रयतिकृतायां तंत्रदीपिकायां तृतीयाध्यायस्य तृतीयः पादः ॥ श्रीमध्वेशार्पणमस्तु ॥ श्रीगुरुभ्यो नमः । हरिः ॐ । प्रागुक्तोपासनासाध्याऽपरोक्षज्ञानस्य "विद्वैवे" त्यत्र स्वतंत्रस्यैव मुक्तिहेतुत्वरूपसामर्थ्यसिद्धावपि हि पादे मुक्त्यन्यफलादावपि सामर्थ्यमस्तीत्युच्यते ॥ तंत्र : अत्र ज्ञानस्य सर्वपुरुषार्थहेतुत्वमाहिमोच्यते । यदर्थं प्रागुपासनोक्ता तद्ज्ञानमत इति परामृशति । पुरुषैरर्थ्यत इति पुरुषार्थ इति सर्वोऽपि पुमर्थ उच्यते । अतो ज्ञानात्पुरुषार्थो भवति । कुतः । शब्दात् । "यं यं लोकमि" त्यादि शब्दादिति । बादरायणो मन्यते ॥ विमतिसूचनायैतत्पदम् । उत्तमाक्षीयते । तंत्र : अत इत्येतद्विपरिणम्य वर्तते । अस्य ज्ञानस्य पुरुषार्थवादः "यं यमि" ति श्रुतौ स्वर्गादि मुक्त्यन्यपुमर्थहेतुत्ववादः शेषत्वात् तद्धेतुकर्मशेषत्वान्न साक्षात् । एवं तर्हि ज्ञानस्य प्राधान्येन श्रुतौ तद्वादः कथं । यथान्येषु "स्वर्गं धनादेहतो वै गृहाच्च प्राप्स्यंती" ति श्रुतौ वित्तादिषु स्वर्गहेतुकर्मशेषेषु यथा तद्वादस्तथेति जैमिनि मन्यते इत्यर्थः । शेषत्वं च ज्ञानस्य कर्मार्जितेऽतिशयाधायकत्वं बोध्यम् ॥ कुतः शेषत्वकल्पना साक्षादेव किं नेष्यत आह । तंत्र : चो ज्ञानिनां च देवानामित्यन्येति । आचारस्य कर्मानुष्ठानस्य "यज्ञेन यज्ञ-मयजंत देवा" इत्यादौ दर्शनात् । अत एषा कल्पना । अन्यथाऽऽचारवैयर्थ्यादित्यर्थः ॥ अस्त्वेतावता द्वयोर्हेतुत्वं स्वर्गादावंगांगित्वंकुत इत्यत आह ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ शेषत्वात्पुरुषार्थवादो यथाऽन्येष्विति जैमिनिः ॐ ॥ २ ॥
 
 अस्त्येव मोक्षसाधनत्वं ज्ञानस्य । स्वर्गादिषु तत्साधनकर्मशेषत्वेन । ‘स्वर्गं धनाद्देहतो वै गृहाच्च प्राप्स्यन्ति धीरा न त्वधीराः कुतश्चित्’ इति वदति जैमिनिः ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**The statement that knowledge yields all that is desired intends that it does so (through action), being a complement to action which is the main cause of attaining to Svarga, as in the case of other complements; thus Gaimini thinks.**
+
+Indeed knowledge has power to lead (the soul) to release; but in the matter of leading to Svarga, etc., it has that power only as subserving action, the chief means thereof; for it is said that "only the wise obtain Svarga, by the free gift of their wealth, by subjecting the body to the pains of austerity and by duly discharging the duties of a householder, but those who are without knowledge can by no means (obtain it)." So says Gaimini.
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -161,11 +187,23 @@ title = "०१ पुरुषार्थाधिकरणम्"
 
 ॐ आचारदर्शनात् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+शेषत्वात् ज्ञानस्य कर्मांगत्वात् । निमित्तादेव पुरुषार्थवादः "यं यम्’ इति (मु.३-१-१०) श्रुतौ ज्ञानस्य स्वर्गादिपुरुषार्थसाधनत्ववादः न तु मोक्ष इव स्वर्गादौ प्राधान्यात् । तत्कथम् । यथा अन्येषु स्वर्गसाधनकर्मशेषभूतेषु धनादिषु । यथा स्वर्गं धनादिति प्राधान्यवादः । तथेति जैमिनिराचार्यो मन्यत इत्यर्थः ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ आचारदर्शनात् ॐ ॥ ३ ॥
 
 ज्ञानिनामेव देवादीनामाचारदर्शनात् ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**On account of practice observed (among the gods also who have already attained wisdom).**
+
+Since the gods too who have attained wisdom are observed (to practise the sacrificial acts), (Gaimini thinks knowledge is complementary to Karma).
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -195,11 +233,27 @@ title = "०१ पुरुषार्थाधिकरणम्"
 
 ॐ तच्छ्रुतेः ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+"यज्ञेन यज्ञं’ इति (तै.आ. ३-१२-१७) देवानामपि कर्मानुष्ठानश्रुतेश्च न ज्ञानादेव सर्वपुरुषार्थप्राप्तिरत्यर्थः ।
+
+४० ॐ तच्छ्रतेः ॐ ॥
+
+"यदेव विद्यया’ इति (छां.१-१-१०) ज्ञानस्य कर्मशेषत्वश्रुतेः न तत्प्रधानमित्यर्थः ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ तच्छ्रुतेः ॐ ॥ ४ ॥
 
 ‘यदेव विद्यया करोति श्रद्धयोपनिषदा तदेव वीर्यवत्तरं भवति’(छां.उ.१-१-१०)इति शेषत्वश्रुतेः ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**Because of such Scriptural statement.**
+
+"Whatever the individual does with knowledge, with faith (in the Supreme), becomes more efficacious" (Ch. I. 1.10); thus the text shows that knowledge is complementary to action.
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -251,6 +305,13 @@ title = "०१ पुरुषार्थाधिकरणम्"
 
 संशब्दः प्राधान्यं दर्शयति ।
 
+<details><summary>Subba Rau (English)</summary>
+
+**Also from Scripture which states that Svarga, etc., are chiefly the products of action. (Karma or action is the chief cause of the celestial, human or any other body, from the Sruti explicitly declaring it as the chief agency).**
+
+And this is seen from the Mathara Sruti, "It is only action that produces the body of the gods, of men; and there is no other cause thereof; and action itself apportions to each according to his lot, the good or evil experiences (to be undergone by the soul). The word 'chiefly' 'Sam' shows that action is the important means and not (the secondary).
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 नापरस्तत्र हेतुर् अपरो नात्र हेतुरित्यर्थो विष्णोरितरापेक्षया । परमपुरुषस्त्वत्र स्वतन्त्रहेतुरिति चार्थसद्भावात् । आरम्भणीयदेहस्यात्र कर्माधीनत्वं विवक्षितं न मोक्षस्य ॥
@@ -283,11 +344,28 @@ title = "०१ पुरुषार्थाधिकरणम्"
 
 ॐ तद्वतो विधानात् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+न कर्मणः ज्ञानशेषत्वम् । तत्साम्यच्च । किन्तु प्राधान्यम् । कुतः समन्वारम्भणात् "कर्मणैवेति’ (माठरश्रु) प्राधान्येन स्वर्गाद्यारम्भकत्वश्रुतेरित्यर्थः ।
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : तस्य कर्म प्रति ज्ञाने शेषत्वस्य "यदेव विद्यया करोति तदेव वीर्यवत्तरं भवती"ति श्रवणात्तच्छेषत्वमित्यर्थः । "यं यमि"ति ज्ञानप्राधान्यं यथा नोपेयते तथा कर्मप्राधान्यं श्रुतमपि नोपेयतामित्यत आह । तंत्र : कर्मैव देहं दैहिकं मानुषं वाऽप्यन्वारभेदि"ति श्रुत्या कर्मणैवैहिकाऽऽमुष्मिक-देहोदेः सं प्राधान्येन अन्वारंभणात् उत्पादनोक्तेः । तस्यैव प्राधान्यं न ज्ञानशेषत्वं तत्साम्यं वेत्यर्थः ॥ तथापि ज्ञान्याचारस्य मुक्तवन्छीलात्वेन फलाभावान्न शेषत्वसाधकं तदित्यत आह । तंत्र : "ज्ञानी च कर्माणि सदोदितानि कुर्यादकाम" इति श्रुतौ तद्वतः प्रस्तुतज्ञान-वतः कर्मविधानात् न लीलात्वमित्यर्थः । न हि विहितस्य लीलात्वमिति भावः ॥ इतश्च न लीलात्वमित्याह । तंत्र : "कुर्वन्नेवेह कर्माणि जिजीविषेदि"ति श्रुत्या ज्ञानिनोपि कर्मणो नियमितत्वाच्चेत्यर्थः । अकरणे प्रत्यवायाच्च न लीलात्वमिति भावः ॥ एवं जैमिनिमतमुपन्यस्य स्वमतं साधयति । तंत्र : तु प्राचीनाद्विशेषार्थः । एवमिति "पुरुषार्थोऽत" इत्युक्तपरामर्शः । बादरा-यणस्यैवं ज्ञानादेव सर्वपुरुषार्थो भवतीत्येवं मतं । न तु ज्ञानं कर्मशेषतया तष्ठेति । तर्हि
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ तद्वतो विधानात् ॐ ॥ ६ ॥
 
 ‘ज्ञानी च कर्माणि सदोदितानि कुर्यादकामः सततं भवेत’ इति कमठश्रुतौ ज्ञानवतोऽपि विधानात् ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**On account of its being enjoined upon him who has that (i.e., knowledge).**
+
+For there is the injunction applying even to him that has attained wisdom as in the text, "The wise also shall always do the works that are laid down (by Scripture); and he shall always be free from the desire of the fruit. (Kamatha Sruti).
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -317,6 +395,11 @@ title = "०१ पुरुषार्थाधिकरणम्"
 
 ॐ नियमाच्च ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+तद्वतः विधानात् "ज्ञानी च कर्माणि’ इति (कमठ श्रुति) कर्मविधानात् न ज्ञानिकर्म लीलारूपमित्यर्थः ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ नियमाच्च ॐ ॥ ७ ॥
@@ -324,6 +407,13 @@ title = "०१ पुरुषार्थाधिकरणम्"
 ‘कुर्वन्नेवेह कर्माणि जिजीविषेच्छतसमाः ।
 
 एवं त्वयि नान्यथेतोऽस्ति न कर्म लिप्यते नरे’ (ई.उ.२) इति ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**Also on account of restriction (i.e., compulsory rule enjoined upon him).**
+
+"He who wishes to live a hundred years shall live doing the sacred duties appropriate to him; and to a person who thus does his duties, sinful action does not cling; but on the other hand, if thou omit to do, though possessed of knowledge, karma (sin of omission) cannot but cling to thee." (Isa, 2).
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -363,6 +453,11 @@ title = "०१ पुरुषार्थाधिकरणम्"
 
 ॐ अधिकोपदेशात्तु बादरायणस्यैवं तद्दर्शनात् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+ज्ञानिनोऽपि कर्मनियमस्याकरणे प्रत्यवायस्य च "कुर्वन्’ इति (ई.२) श्रुतेश्च । न ज्ञानिकर्म लीलारूपमित्यर्थः ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ अधिकोपदेशात्तु बादरायणस्यैवं तद्दर्शनात् ॐ ॥ ८ ॥
@@ -372,6 +467,13 @@ title = "०१ पुरुषार्थाधिकरणम्"
 अथापि यथा यथा कर्म कुरुते तथा तथाऽधिको भवति’ इति कौण्ठरव्यश्रुतेः ॥
 
 युधिष्ठिरादीनां राजसूयादिना फलाधिक्यदर्शनाच्चेति बादरायण(स्य)मतम् ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**But on account of enhancement by works of the fruit of knowledge being spoken of (in Scripture), Badarayana's judgment is such (i.e., only from knowledge all things are obtained) ; for that is observed (to be a fact) and declared in Scripture.**
+
+This is seen from the Kauntharavya Sruti which says, "From knowledge only, svarga is obtained; from knowledge only, release is obtained; from knowledge only, all the desires become accomplished; still according as the individual does good works, he becomes greater (i.e., he becomes the receptacle of enhanced bliss). In the case of Yudhisthira and others, enhanced fruit is observed to be the result of the performance of Rajasuya and other sacrifices; hence is the judgment of Badarayana.
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -414,3 +516,86 @@ title = "०१ पुरुषार्थाधिकरणम्"
 
 
 [Load More](javaऽcriptःvoid(0))
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+तुशब्दो व्यासमतविशेषद्योतकः । बादरायणस्य त्वेवं ज्ञानादेव सर्वपुरुषार्थप्राप्तिरित्येवं मतम् । कुतः अधिकोपदेशात् अधिकस्य ज्ञानजन्यमोक्षे कर्माधीनातिशयस्य "ज्ञानादेव’ इति (कौण्ठरव्य) श्रुतावुक्तत्वात् । किञ्च तद्दर्शनाच्च तस्य ज्ञानजन्यफले कर्मजन्यादिशयस्य राजसूयादिना (भविष्यत्पर्वणि) युधिष्ठिरादावुपलम्भाच्चेत्यर्थः । अत्र भगवन्मतं देवतानिष्ठज्ञानविषयम् । जैमिन्यादिमतं तदन्यमनुष्यनिष्ठज्ञानविषयम् । अतो न विरोध इति ज्ञेयम् ।
+</details>
+
+## ॐ तुल्यं तु दर्शनम् ॐ
+
+## **सूत्रभाष्यम्**
+
+॥ ॐ तुल्यं तु दर्शनम् ॐ॥ ९॥
+
+राजसूयादिकृतावकृतौ च सममेव तेषां विज्ञानम् ।  
+विज्ञातमेतत् सर्वेषां मुनीनां ब्रह्मदर्शनात् । स्यादेव मोक्षो नान्यस्मादिति तत्रापि चित्रता ॥  
+स्वर्गादयः कर्मणैव नान्येनेत्यपरे विदुः । ज्ञानेनाधिक्यमित्याहुर्जैमिन्याद्यास्तु केचन ॥  
+अदृष्टमेव ज्ञानेन दृष्टं नैवोपलभ्यते । इति केचिद्विदः प्राहुर्व्यासशिष्या इमेखलिाः ॥  
+यस्मात् व्यासमतं सर्वं सत्यमेव ततोखलिम् । यथाकाशस्त्वनन्तोपि व्यामो हस्तावधिस्तथा ॥  
+प्रादेशोपि हि स्ुतयेन तथैतेषां मतानि तु । स्वयं तु भगवान् व्यासो व्याप्तज्ञानमहांशुमान् ॥  
+अनन्ताकाशवत् पश्यत्यन्निखलिं पुरुषोत्तमः । ज्ञानेनैवाप्यते सर्वं कर्मणा त्वधिकं भवेत् ॥  
+इति प्राह महायोगी पुमर्थानां विनिर्णयम् ॥ इति भविष्यत्पर्वणि ॥  
+ज्ञानिनामपि देवानां विशेषः कर्मभिर्भवेत् । चीर्णेकृते वा ज्ञानस्य न विशेषोस्ति कर्मणि ॥ इति ब्रह्मतर्के ॥9॥  
+॥ इति पुरुषार्थाधिकरणम् ॥1॥  
+सर्वेषां पुरुषार्थापेक्षित्वाज्ज्ञानाधिकारतेत्यत आह-
+
+<details><summary>Subba Rau (English)</summary>
+
+**Knowledge is but the same (always).**
+
+For whether Rajasuya and other sacrifices are performed or not, their knowledge (perception of Brahman) is but the same (is always equal). "This truth is understood by all the sages in virtue of their direct perception of Brahman, that it is the invariable rule that release is obtained by no other means; yet there is peculiarity arising from action in the fruit of knowledge. Some think that svarga and other places are obtained only by means of Karma (works, not by any other means; while Gaimini and other (sages) say that a greater efficacy is secured in the fruits of Karma by means of knowledge; and some others think that only the unseen fruits (Adrishta) result from knowledge, but not the seen (Drishta). But all these sages are only the disciples of Vyasa and the opinion of each is of course the opinion of Vyasa and it is true (as far as it goes). Just as the sky, boundless as it is, is still spoken of with truth as the sky of the measure of the extended arms, of the measure of a cubit, and so on; so also the opinions of other sages are true in themselves as parts of the vast judgment of Vyasa, and differ (with reference to the individuals entitled to adopt various courses and attain to results of various degrees. But the great sage, the glorious Vyasa Himself, the light of whose wisdom is like the boundless sky all-pervading, who is none other than the perfect Lord, finds that every other opinion held by the sages to be His own, and states (affirms) that by knowledge only everything is obtained, while by works the fruit of knowledge becomes enhanced, which is the final conclusion of all enquiry into the means of the ends sought by men (souls) (Bhavishyat Parvan). In the Brahma Tarka the following is said, "Even in the case of the gods who are endowed with wisdom, there is enhancement of the fruit of knowledge by virtue of works performed; but whether they are or are not performed, there is no difference (caused) in the light of wisdom (they have attained)."
+
+It may be supposed that all beings are desirous of attaining to the great ends of life and all are possessed of the same eligibility for acquiring wisdom. To refute such a view the Sutrakara says:
+</details>
+
+<details><summary>त्रिविक्रमपण्डिताचार्यः (तत्त्वप्रदीपः)</summary>
+
+तुल्यं तु दर्शनम् ॥
+
+राजसूयादिकृतावकृतौ च सममेव तेषां ज्ञानम् ॥
+
+विज्ञातमेतत्सर्वेषां मुनीनां ब्रह्मदर्शनात् ।
+स्यादेव मोक्षो नान्यस्मादिति तत्रापि चित्रता ॥
+
+स्वर्गादयः कर्मणैव नान्येनेत्यपरे विदुः ।
+ज्ञानेनाऽधिक्यमित्याहुर्जैमिन्याद्यास्तु केचन ॥
+
+अदृष्टमेव ज्ञानेन दृष्टं नैवोपलभ्यते ।
+इति केचिद्विदः प्राहुर्व्यासशिष्या इमेऽखिलाः ॥
+
+नियमाच्च ॥ इह परमेश्वरे । "इशावास्यमि "त्यादिपूर्ववाक्ये तस्य प्रस्तुतत्वात्। तस्मिन्नुपास्तिं तदर्पणेनान्यानि वा कर्माणि कुर्वन्नेव जिजीविषेत् । एवं त्वयि नरे न कर्म लिप्यते । इतोऽन्यथा कर्म न लिप्यत इति नास्ति ॥
+
+"अज्ञस्य कर्म लिप्येत कृष्णोपास्तिमकुर्वतः ।
+ज्ञानिनोऽपि यतो ह्रास आनन्दस्य भवेद्ध्रुवम् ।
+अतोऽलेपेऽपि लेपः स्यादतः कार्यैव सा सदे "ति नारदीये ॥ ॥ छ ॥
+
+अधिकोपदेशादित्यादिसूत्रम् ॥ ज्ञानादेव सर्वं ज्ञानिनः कर्मभिः स्वर्गादिष्वाधिक्यमिति विशेषश्रुतेः । उक्तश्रुतीनामेवं गतिर्बादरायणमते । अन्येषां देवजातीनां स्वर्गजुषां मध्ये युधिष्ठिरादीनां राजसूयादिना फलाधिक्यदर्शनात् । उक्तं हि स्वर्गारोहणके -- "राजसूयजितान् लोकानश्वमेधाभिवर्धितान् । प्राप्नुहि त्वं महाभाग तपसश्च फलं महदि "त्यादि ॥ ॥ छ ॥
+
+"विज्ञातमेतदि "त्यादेरयमर्थः । जैमिन्यादीनां वेदव्यासशिष्याणां मुनीनां ब्रह्मदर्शनात्स्यादेव मोक्षो न कर्मणेत्येतद्विज्ञतम् । तथाऽपि तद्विज्ञाने नानाप्रकारत्वमस्ति ब्रह्मदर्शनमधिकृत्यैव विषयान्तरे । "यस्माद्व्यासमतं सर्वं सत्यमेव ततोऽखिलमि "त्यधिकारिभेदात् । तत्र सत्यत्वे दृष्टान्तमाह--"यथाऽऽकाश "इत्यादि । यथाऽऽकाशः कात्स्नर्येन गृह्यमाणोऽनन्तोऽपि परिमाणभेदापेक्षया व्यामः पुरुषप्रमाणः हस्तप्रमाण इत्याद्युच्यते सत्यवचनेनैव। तथैतेषां मतानि सत्यान्यधिकारिभेदापेक्षया । उक्तं चानुव्याख्याने-- यस्माद्व्यासमतं सर्वं सत्यमेव ततोऽखिलम् । यथाऽऽकाशस्त्वनन्तोऽपि व्यामो हस्तावधिस्तथा । प्रादेशोऽपि हि सत्येन तथैतेषां मतानि तु ॥
+
+स्वयं तु भगवान्व्यासो व्याप्तज्ञानमहांशुमान् ।
+अनन्ताकाशवत्पश्यन्निखिलं पुरुषोत्तमः ॥
+
+ज्ञानेनैवाऽप्यते सर्वं कर्मणा त्वधिकं भवेत् ।
+इति प्राह महायोगी पुमर्थानां विनिर्णयमिति भविष्यत्पर्वणि ॥
+
+ज्ञानिनामपि देवानां विशेषः कर्मभिर्भवेत् ।
+चीर्णेऽकृते वा ज्ञानस्य न विशेषोऽस्ति कर्मणीति च ब्रह्मतर्के ॥
+
+॥ इति पुरुषार्थाधिकरणम् ॥ १ ॥
+
+सर्वेषां पुरुषार्थापेक्षित्वाञ्ज्ञानाधिकारितेत्यत आह--
+</details>
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+ज्ञानिकर्म न ज्ञानेऽतिशयकृत् । किन्तु ज्ञानफल एव । कुतः यतो दर्शनं ज्ञानम् । तुल्यं तु कमर्करणाकरणयोः सममेव । अत इत्यर्थः ।
+
+॥ २ ॥ असार्वत्रिकाधिकरणम् ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+ज्ञान्याचारवैयर्थ्यं प्रागुक्तविध्याद्ययोगश्चेति न शंक्यम् । कुतः । अधिकोपदेशात् । ज्ञानार्जिते फले अधिकस्य कर्माधीनाऽतिशयस्य "यथा यथा कर्म करोति तथा तथाऽधिको भवती" त्युपदेशात् । कर्मणो ज्ञानशेषत्वोक्तेरित्यर्थः । तद्दर्शनात् । चस्यानुवृत्तिः । तस्य ज्ञानफले कर्मार्जितातिशयस्य राजसूयादिनो पलंभाच्चेत्यर्थः । "राजसूयार्जितान् लोकानश्वमेधाभिवर्धितान् । प्राप्नुहि त्वं महाभाग तपसश्च महाफलमि"ति तत्वप्रदीपोक्त-वचनादेतदवसेयम् । शेषत्वश्रुत्या लिंगदर्शनमाचारस्य विध्यादेश्च कर्मणः शेषत्वेनोप-पत्तिरिति भावः । तत्वप्रदीपे तु एवमित्यस्य एवं प्राक् जैमिन्युक्तश्रुतिगतेरित्यर्थ उक्तः । तुदर्शनाच्चेति चार्थ इत्येके ॥ कर्मणो ज्ञानशेषत्वेपि ज्ञान एवातिशयाऽऽर्जकत्वमस्त्विति आह ।
+</details>

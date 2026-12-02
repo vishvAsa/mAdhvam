@@ -13,6 +13,13 @@ title = "०४ स्तुत्यधिकरणम्"
 
 न विधिः । ज्ञानिनः स्तुतये अनुमतिमात्रं वा । युज्यते च ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**(Even in the case of the wise, it is not the rule that he should do what is prohibited) ; for the scriptural statement is either for the glorification of knowledge or of (the wise), or is a concession.**
+
+It is not the rule, it is meant to glorify the wise, or meant to be only a concession ; (and this view is reasonable), for there is reasonable difference (caused in the fruit of knowledge by the performance of acts permitted or prohibited by Scripture).
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 मौनमुपासनम् । अमौनमपरोक्षज्ञानम् । निर्विद्य नितरां लब्ध्वा, विद् लाभ इति धातोः । अथ ब्राह्मणः ब्रह्मनिष्ठो भवति । स येन केनापि वर्तेत, तेनेदृश एव स्यात् । न किञ्चिदपि हीयते । एवं श्रुतियोजनायां ज्ञानिनो यथेष्टचरणं विधीयत इत्यायातम् । युज्यते च । किन्नु खल्वेवंविधं ब्रह्मदर्शनं तस्य दर्शनवतोऽभिमत न कुर्वीतेत्यत आह– स्तुतयेऽनुमतिर्वा ॥ नायं विधिर् यो ज्ञानी स यथेष्टं चरेदेवेति । प्रमाणाभावात् । अपि तु ‘केन स्याद्येन स्यात्तेनेदृश एव’ इत्युक्तिर्ज्ञानिस्तुतये । यथेष्टप्रवृत्तावनुमतिमात्रं वैतत् । ‘स्तुतिः’ सामर्थ्यप्रकटनम् । ‘अनुमतिः’ क्रियमाणस्याभ्यनुज्ञा । यथेष्टचरणेऽपि तस्य ज्ञानिनो मुक्तेर्नियतत्वात् ।
@@ -103,11 +110,23 @@ title = "०४ स्तुत्यधिकरणम्"
 
 ॐ कामकारेण चैके ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+ज्ञानिनः सदसत्प्रवृत्त्योर्विशेषोऽस्त्येव । कुतः यतः यथेष्याचारो ज्ञानी मुच्यत एवेति ज्ञानिस्तुतय एव "येन स्यात्केन स्यात्’ इत्युच्यते । अनुमतिर्वा ज्ञानिनां यथेष्ठाचारेऽभ्यनुज्ञामात्रं वा न त्वत्र यथेष्चारविधिरत इत्यर्थः ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ कामकारेण चैके ॐ ॥ १५ ॥
 
 ‘कामचाराः कामभक्षाः कामवादाः कामेनैवेमं देहमुत्सृज्याथ परात्परमीयुरना रम्भणम्’(सामशाखा) इति चैके पठन्ति ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**And some (Sakhins read that the wise), though they may do anything at their pleasure, (attain to heaven).**
+
+Some Sakhins (Sama Sakhins) read thus : " Those that have known Brahman do what they choose, eat what they like, and say what they please ; of their own accord they cast off this body, and then reach the Highest of the high that has no beginning.
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -147,11 +166,23 @@ title = "०४ स्तुत्यधिकरणम्"
 
 ॐ उपमर्दं च ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+एके शाखिनः । कामकारेण च यथेष्याचारेणापि ज्ञानिनां मोक्षं "कामचाराः’ इति (सामशाखा) श्रुतौ पठन्ति । अतो न ज्ञानिनः सदसत्प्रवृत्त्योर्मोक्षहानिः । किन्तु फले विशेषमात्रमस्तीत्यर्थः ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ उपमर्दं च ॐ ॥ १६ ॥
 
 ‘ओमित्युच्चार्यान्तरिममात्मानमभिपश्योपमृद्य पुण्यं च पापं च काममाचरन्तो ब्रह्मानु-व्रजन्ति’ इति च तुरश्रुतौ ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**And (some Sakhins) read also of the reduction (of the consequences of Prarabdhakarma by knowledge).**
+
+(This is said) in the Tura Sruti : " Having pronounced the sacred syllable, having distinctly seen this (omnipresent) Lord within (their heart, etc.), having merit and demerit reduced (by the force of knowledge), the wise, doing what they please, duly attain to Brahman."
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -199,6 +230,16 @@ title = "०४ स्तुत्यधिकरणम्"
 
 ॐ ऊर्ध्वरेतस्सु च शब्दे हि ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+चशब्दोऽप्यर्थः । यदा ज्ञानिनः प्रारब्धकर्मणोऽपि किचिद्भुक्तस्य ज्ञानेनोपमर्दं ईषत्फलह्रासम् । "ओमित्युच्चार्य’ इति (तुर) श्रुतावेके शाखिन; पठन्ति । तदा ज्ञानोत्तरकालीनासत्कर्म न मोक्षप्रतिबन्धकमिति किं वर्णनीयमित्यर्थः ।
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : चोऽप्यर्थे । एके शाखिनः कामकारेण च । कारः चरणं यथेष्टाचारेणापि ज्ञानिनो मोक्षं "कामचाराः कामभक्षा" इति श्रुतौ पठंति । यतोऽतो बाधकाभावादस्ति ज्ञानिनः सदसत्प्रवृत्तौ विशेष इति भावः । द्वितीयचोद्यं "अत एव चाग्नीधने"त्यत्र निरासिष्यते ॥ कैमुत्येनाप्येतमर्थमाह । तंत्र : एक इत्यस्ति । ज्ञानं प्रकृतम् । चोऽप्यर्थः सन् कर्मसमुच्चये । अनिवर्त्यतया प्रारब्धस्याऽऽरब्धकर्मणोऽपि किंचिद्वक्तस्य ज्ञानेन उपमर्दं फलह्रासं एके "ओमि" इत्याद्यायां-"ऽतरिमात्मानमभिपश्योपमृद्य पुण्यं च पापं चे"ति पठंति । किमुत्तरकालीनं विकर्म न मुक्तिप्रतिबंधकमिति वाच्यमित्यर्थः ॥ यद्येवं जिज्ञासूनामपि विकर्माचारेऽप्यपरोक्षाधिकारः स्यादित्यत आह । तंत्र : च: साध्यसमुच्चयेऽवधारणे वा । ज्ञानिनिज्जिज्ञासूनामपि तथेति न । कुतः । -हि यस्मात् ऊर्ध्वरेतस्सु च । उपलक्षणम् । ऊर्ध्वरेतस्त्वादिगुणयुक्तेष्वेव । "य इमं परमं गुह्यमूर्ध्वरेतस्सु भाषयेदि"त्यादिशब्दे ज्ञानोपदेश विधिरस्तीति शेषः । अत इत्यर्थः । परोक्षऽ पूर्वकत्वादपरोक्षस्येति भावः । प्राधान्यात्त्वशब्देनोर्ध्वरेतत्त्वोक्तिः । "ऊर्ध्वरेतस्सु भाषयेदि"ति श्रुतिविशेषद्योतनाय वा ॥ "केन स्यादि"ति श्रुतेः स्तुत्याचर्थत्वमुक्तम् । सदाचार-नियमाचरणरूपमर्थांतरं चाह ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ ऊर्ध्वरेतस्सु च शब्दे हि ॐ ॥ १७ ॥
@@ -208,6 +249,13 @@ title = "०४ स्तुत्यधिकरणम्"
 ‘य इमं परमं गुह्यमूर्ध्वरेतस्सु भाषयेत् ।
 
 न तथा विद्यते भूयान् यं प्राप्यान्येऽपि भूयस’ इति माठरश्रुतेः ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**(And) initiation is permitted only of those who are bound to chastity (etc.), ; for in Scripture (it is prescribed thus).**
+
+By the fact that the wise obtain release in spite of doing anything as they please, it is not to be supposed that those whose conduct is unrestricted are entitled to wisdom. For the Mathara Sruti says, "Such a great man as communicates this great secret to those that are bound to chastity, is not to be frequently found; or such a one by resorting to whom many others may become great."
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -259,11 +307,23 @@ title = "०४ स्तुत्यधिकरणम्"
 
 ॐ परामर्शं जैमिनिरचोदना चापवदति हि ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+कामचाराणामपि ज्ञानिनां मुक्त्यधिकारवत् कामचाराणां जिज्ञासूनां न ज्ञानाधिकारः । कुतः हि यस्मात् । शब्दे य इममिति (माठर) श्रुतावूर्ध्वरेतस्त्वादिगुणवत्स्वेव ज्ञानोपदेशो विहितः । तस्मादित्यर्थः ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ परामर्शं जैमिनिरचोदना चापवदति हि ॐ ॥ १८ ॥
 
 ‘प्रातरुत्थायाथ सन्ध्यामुपासीत यत्सन्ध्यामुपासते ब्रह्मैव तदुपासतेऽथ देवान्नमेज्जुहुया-द्वेदानावर्तयीत नान्यत्किञ्चिदाचरेन्न सुरां पिबेन्न पलाण्डुं भक्षयीत न भृशं वदेन्न विस्मरेदात्मानं सोमं पिबेद्धुतशेषेण वर्तयेत्’ इत्युक्ताचारपरामर्शेन विधिबन्धवर्जितत्वेन कामत एव तस्य चरणं कामचार इति जैमिनिर्मन्यते । न च निषिद्धं कर्म कर्तव्यमेवेति चोदना । ‘ब्राह्मणो न हन्तव्यः’ इत्याद्यपवादश्च ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**Gaimini thinks that the reference is (to the good conduct in observing the details of which the wise has an option), for there is no injunction (that the wise should do what is prohibited); for on the other hand there is the general prohibition (that he ought not to do).**
+
+Gaimini considers that "doing what they please," in the case of the wise means 'doing only of their own accord any or all the duties or acts that are permitted,' since the wise are free from compulsory duty; for the reference in the text concerned is to the good conduct detailed in the passage: "He shall rise betimes, and contemplate Sandhya; (for) they contemplate Brahma only in that they contemplate Sandhya. Then he shall adore the gods; shall make offerings into the fire, shall repeat the Vedas over again; he shall not do anything else, he shall not drink liquor; he shall not eat onions; he shall not utter harsh words; he shall not forget the Atman; he shall drink of Soma; he shall live upon what is left after sacrificing into the sacred fire." And there is no rule that the wise should do what is prohibited; on the other hand, there is the exception (i.e., general prohibition) applicable even to the wise, such as, "A Brahmana should not be killed" and so on.
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -315,6 +375,11 @@ title = "०४ स्तुत्यधिकरणम्"
 
 ॐ अनुष्ठेयं बादरायणः साम्यश्रुतेः ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+जैमिनिः परामर्शं "येन स्यात्’ इति वाक्ये प्रातरुत्थायेत्यादिश्रुत्युक्तसदाचारस्यैव ग्रहणमभ्युपेत्यात्र सदाचारस्यैव स्वेच्छया नियमेनाचरणं प्रतिपाद्यम् । न तु निषिद्धस्य करणमिति मन्यते । कुतः हि यस्मात् । अचोदना अनिषिद्धं ज्ञानिना कार्यमिति विध्यभावः अपवदति च प्रत्युत "ब्रह्मणो न हन्तव्यः’ इति श्रुतिः विकर्म निषेधति च इति तस्मादित्यर्थः ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ अनुष्ठेयं बादरायणः साम्यश्रुतेः ॐ ॥ १९ ॥
@@ -324,6 +389,13 @@ title = "०४ स्तुत्यधिकरणम्"
 ‘यस्त्वात्मरतिरेव स्यादात्मतृप्तश्च मानवः ।
 
 आत्मन्येव च सन्तुष्टस्तस्य कार्यं न विद्यत’ इति भगवद्वचनाच्च ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**Badarayana thinks that the scriptural passage intends only a choice given to the wise to do or not to do anything that is permitted; (but not that the wise is bound to do what is permitted); for Scripture declares (the wise) to be all the same whatever he may do.**
+
+Badarayana considers that the act or omission at will on the part of the wise is only with reference to some of the permitted duties. For the text, "In whatever manner he may be, he is still only such (the wise)" (Bri. V. 5. 1.), declares that the wise is equally wise whether he may be doing or not doing (what is permitted). And this is clearly seen from the words of the glorious Krishna: "He has nothing to do, who has attained to the bliss arising from the direct perception of the Supreme Being, who is satisfied with (the grace of) the Lord and feels no longing for other objects, and who finds the highest pleasure in the uninterrupted sight of the Lord" (Gita III. 17).
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -381,6 +453,20 @@ title = "०४ स्तुत्यधिकरणम्"
 
 ॐ विधिर्वा धारणवत् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+बादरायणः भगवान् बादरायणस्तु । अनुष्ठेयं स्वेच्छया श्रुत्याद्युक्तानुष्ठानयोग्यकिञ्चित्कर्माचरणाभ्यनुज्ञानमेव "येन स्यात्’ इति (बृ.५-१-१) श्रुतेरर्थः । न तु सवर्कर्मकरणाय यथेष्ठाचारविधिरेवेति मन्यते । कुतः साम्यश्रुतेः केनापि प्रकारेण प्रवृत्तावपि "ईदृश एव’ इति ज्ञानिनः साम्योक्तेः ।
+
+२०) ॐ विधिर्वा धारणवतों ॥
+
+यथा वेदधारणविधेः त्रैवर्णिकाधिकारिकत्वमेव न तु सर्वाधिकारिकत्वम् । तथा विधिः ज्ञानिनामेव "येन स्यात्’ इति (बृ.५-१-१) स्वेच्छाचारविधिः न त्वज्ञानिनामित्यर्थः । वाशब्दः प्रगुक्तपक्षद्वयात् अस्य पक्षान्तरत्वद्योतकः ।
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : जैमिनिः "केन स्यादि"ति श्रुतेः "प्रातरुत्थाय" इत्यादि श्रुत्यंतरोक्तसदाचारपरामर्शं ब्रूते । किमुक्तमभवति । श्रुत्यंतरविहितसदाचारेष्वेव विधिबंधेन विना स्वेच्छया नियमेन वर्तेत । न तु कामचारविधिः स्तुत्यादिर्थेयुक्तभवति । सदाद्विषया कुतो नेति न शंक्यम् । हि यस्मात् अचोदना "निषिद्धं ज्ञानिना कार्य"मिति विधिर्नास्ति । "ब्राह्मणो न हंतव्य" इति अपवदति च श्रुतितो विध्यभावान्निषेधसत्वाच्च कल्पकाभावादिति । चः समुच्चये । सामान्यनिषेधस्य ज्ञानिष्वपि प्रवृत्तेरिति भावः ॥ प्रागुक्तं स्तुत्यार्थत्वमेवास्याः साधयति । तंत्र : बादरायणोऽनुष्ठेयं कामचारश्रुतेरर्थं ब्रूते । किमुक्तंभवति । अनुष्ठेयमध्य एव स्वेच्छया केषांचिदनुष्ठानं केषांचिन्नेत्यनुष्ठेये कामचारानुमतिरेव न तु कामचारविधिः । प्रागुक्तं नियमेन कर्तव्यत्वं नेत्युक्तं भवति । कुतः । साम्यश्रुतेः । केनापि प्रकारेण प्रवृत्तावपि "ईदृश एवेति साम्योक्तेः । "यस्त्वात्मरतिरेव स्यादि"ति स्मृतेरप्युपलक्षणम् । विहितार्करणप्रा । साम्यशंकानिरासार्थत्वात्स्याः । नियमेन सर्वाचरणपक्षे कदाचिदसाम्यप्रसक्तभात्रेण सर्वाचरणेन संभावितसाम्यज्ञापनार्थतैवस्यात् । ततोऽपि प्रा । साम्यनिरासार्थत्वस्य वरत्वादिति भावः ॥ एवमर्थद्वयमुक्त्वा स्वेच्छाचरणविध्यर्थं चाऽस्स्ह । तंत्र : "केन स्यादि"ति ज्ञानिनो यथेष्टाचारविधिः । वा शब्दोऽधिकारिभेदेन प्रागुक्तेन व्यवस्थितविकल्पार्थः । तर्हीश्वस्याप्येवं स्यादित्यत उक्तम् । धारणेति । यथा वेदधारणं त्रैवर्णिकानामेव विहितं तथा कामचारोऽपि ज्ञानिनामेवेत्यर्थः ॥ "विधिर्वे"त्युक्तमाक्षिप्याऽस्स्ह ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ विधिर्वा धारणवत् ॐ ॥ २० ॥
@@ -392,6 +478,13 @@ title = "०४ स्तुत्यधिकरणम्"
 नाऽऽशङ्क्यं तन्मतं क्वापि विष्णोः प्रत्यक्षचोदना ।
 
 इतरेषां न विहिता स्वेच्छावृत्तिः कथञ्चन’ इति हि ब्राह्मे ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**Or the rule of optional discharge of duty is restricted to the wise only, as that of the study of scripture (is restricted to the twice-born only).**
+
+The text, "In whatever way he may be (proceeding) (Bri. V. 5. 1.), etc.," may be considered an injunction. Just as the study of the Vedas is laid down for the three classes, so acting according to their own will is a rule meant only for the wise; therein nothing unrighteous is to be suspected; and this permission or rule does not apply to others. Such is the alternative conveyed by the particle 'Or.' (All this is said) in the Brâhma: "The rule of acting according to one's own will is laid down by Scripture only in the case of Brahmâ, (i.e., Brahma and some other wise souls). And (the righteous disposition of) his will is never to be doubted, for he has the direct command of Vishnu; and such freedom of action is by no means permitted in the case of others."
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -451,6 +544,13 @@ title = "०४ स्तुत्यधिकरणम्"
 
 परस्य ब्रह्मणो ह्येव सर्वविध्यतिदूरता’ इति ब्रह्मतर्के ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**If it be said that the text under discussion is but the praise, not the rule, on account of the wise following the ordinary injunctions, we reply, it cannot be purely praise; for the wise are not the Purva, i.e., Brahman, (being under the control of the Lord).**
+
+(It may be said) that they (the wise) may act as they like is but the simple praise and not the rule; for they also observe the ordinary rules of conduct; but this position cannot be maintained; for they are Apurva, not the absolute first spoken of; and the object of unqualified praise as being far beyond the operation of all injunctions, can be the Supreme Brahman only. The following is in the Brahma Tarka: “All others are subject to the injunctions; Brahma has the permission to do as he likes, while the Supreme Brahman alone is far beyond the operation of all injunctions.”
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 स्तुतिमात्रमित्यादिसूत्रम् । स्तुतिरेव स्वेच्छाचरणवचनं न यथेष्टं कुर्यादिति विधिर्युक्तः । तैर्ज्ञानिभिरपि ज्ञानदानादिसामान्यविधिस्वीकारात् स्वेच्छाचरणासम्भवाज् ज्ञानिस्तुतय इति पूर्वोक्त-विरोधाच्चेति चेन्न । अपूर्वत्वात् । न ह्ययं विरिञ्चः पूर्वमनादि ब्रह्म भवति, किन्तु तस्य परब्रह्मणो वशगः । अतो नास्य सर्वविधिनिषेधागोचरत्वेन स्तुतिमात्रविषयत्वम् । तस्यैकस्यैव हि तद्भवति नित्याव्ययानतिशयनीयगुणगणपूर्णत्वादशेषदोषदूरत्वाच्च । ‘एष नित्यो महिमा ब्राह्मणस्य’ ‘न वर्धते कर्मणा नो कनीयान्’ इति हि श्रुतिः । ‘विधीनां विषयास्त्वन्ये’ इति तु शब्दात्तेष्वपि विशेषोऽस्ति । वक्ष्यते च विशेषितत्वादिति ॥
@@ -495,6 +595,11 @@ title = "०४ स्तुत्यधिकरणम्"
 
 ॐ भावशब्दाच्च ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+"केन स्यात्’ इति वाक्यं पूवरेक्तस्तुतिरेव न स्वेच्छाचरणविधिः । कुत; उपादानात् ज्ञानिभिरपि "सन्ध्यामुपासीत’ इत्यादि साधारणविधिस्यीकारादिति चेन्न । कुतः अपूर्वत्वात् अशब्दवाच्यपरमात्माधीनत्वादित्यर्थः । तथा च ज्ञानिनः स्वेच्छाचरणविधेरप्यभावे सर्वविध्यतिदूरत्वप्रसङ्गेन परमात्माधीनत्वं न स्यादिति भावः ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ भावशब्दाच्च ॐ ॥ २२ ॥
@@ -502,6 +607,13 @@ title = "०४ स्तुत्यधिकरणम्"
 ‘यथाविधानमपरे विधिर्भावे प्रजापतेः ।
 
 ब्रह्मणः परमस्यैव सर्वविध्यतिदूरता’ इति च तुरश्रुतौ ॥ २२ ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**And from the Sruti which has the word Bhāva meaning will, (the rule of acting according to their will is seen to hold in the case of all wise men).**
+
+And the text is the Tura Sruti which runs thus; “All other individuals have to do as enjoined upon them: in the case of Brahma the rule has regard to his (Bhava; will; but the absolute freedom from the operation of all injunctions is seen only in the highest Brahman.”
+</details>
 
 ### ***तत्त्वप्रकाशिका***
 
@@ -537,11 +649,28 @@ title = "०४ स्तुत्यधिकरणम्"
 
 ॐ पारिप्लवार्था इति चेन्न विशेषितत्वात् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+भावः इच्छाभावशब्दघटित "यथा विधानम्’ इति (तुर) श्रुतेश्च "केन स्यात्’ इत्ययं कामचारविधिरित्यर्थः ।
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : ज्ञानिभिरपि "संध्यामुपासीते" इत्यादिसामान्यविधि स्वीकारात् केन स्यादि"ति श्रुतिः प्रागुक्तस्तुतिमात्रं न विधिः । विधित्वे तदुपादानायोगादिति चेन्न । कुतः । अपूर्वत्वात् । तत्त्वप्रदीपदिशा पूर्वं अनादि ब्रह्म ज्ञानिनः अब्रह्मत्वात् ब्रह्माधीनत्वादिति यावत् । अतः ब्रह्म पूर्वं नेतृ यस्य तस्य भावस्तस्मादित्यर्थ इत्येके । एतदुक्तंभवति । "केन स्यादि" त्यस्याविधित्वेन स्तुतित्वे ज्ञानिनां सर्वविध्यतिदूरत्वेन स्तुतिमात्रविषयत्वं स्यात् । तच्चायुक्तम् । सर्वविध्यतिदूरत्वस्य ब्रह्मलक्षणत्वात् ज्ञानिनश्च ब्रह्मवत्तया अब्रह्मत्वादिति । न केवलं ज्ञानिनोऽपूर्वत्यात् सर्वविध्यतिदूरत्वभयात् "केन स्यादि"ति श्रुतिः स्वेच्छाचारविधिः । स्पष्टप्रमाणाचेत्याह । तंत्र : "यथाविधानमपरे विधिर्भावे प्रजापतेरि"ति श्रुताविच्छापरपर्यायभावशब्दाच्च स्वेच्छाचारविधिरित्यनुषंगः । पूर्वसूत्रे स्वेच्छाचारविधेरर्थसिद्धत्वाच्चशब्दः ॥ उक्तमाक्षिप्याऽस्स्ह । तंत्र : "केन स्यादि"त्यादिश्रुत्या पारिप्लवार्था(अचलार्था अव्यवस्थितार्थाः स्युः । नियमेन सर्वधर्माचरणं तन्मध्य एव कामचारेणाऽऽचरणं यथेष्टाचारविधिरियुक्तार्थत्रयस्य विरुद्धत्वादिति चेन्न । विशेषितत्वात् "त्रेधा ह ज्ञानिन" इत्यादिश्रुत्या ज्ञानिनामनेकप्रकारत्वादिलयर्थः ॥ ततश्च किमित्यत आह ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ पारिप्लवार्था इति चेन्न विशेषितत्वात् ॐ ॥ २३ ॥
 
 ‘केन स्याद्येन स्यात्’ (बृ.उ.५-५-१) इत्यादयः स्थिरत्वनिवृत्त्यर्था इति चेन्न । ‘त्रेधा हि ज्ञानिनो ह वाव भवन्ति विधिनियता अनियताः स्वेच्छानियता इति विधिनियता मनुष्या अनियता हि देवा ब्रह्मैव स्वेच्छानियत’ इति गौपवनश्रुतौ विशेषितत्वात् ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**If it be said that from the above views the texts become unsettled as to their meaning, we say ‘no’; for (the wise) are (of) specified (classes).**
+
+It may seem that the texts such as “In whatever manner, etc.,” cease to have a settled meaning (on account of the various views expressed above). But it is not the case; for in the Gaupavana Sruti the wise are specified or classified thus: “Of three classes indeed are the wise; those that are bound by injunctions, those that are not and those that are guided by their own will. Those that are governed by injunctions are men; those that are not are the gods: and Brahma only is the one that is guided by his own will.
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -579,11 +708,23 @@ title = "०४ स्तुत्यधिकरणम्"
 
 ॐ तथा चैकवाक्योपबन्धात् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+नियमेन सर्वधर्माचरणविधिपक्षस्यानुष्ठेयानां मध्ये स्वेच्छया कतिपयधर्माचरणाभ्यनुज्ञानपक्षस्य स्वेच्छाचरणविधिपक्षस्य च परस्परविरुद्धत्वात् । "येन स्यात्’ इत्यादयः पारिप्लवाथरः अव्यवस्थितार्थका इति चेन्न । कुतः विशेषितत्वात् "त्रेधाहि ज्ञानिनः’ इति (गौपवन) श्रुतौ ज्ञानिनां विधिनियतादिपदैः विशेषितत्वेन तेषामनेकप्रकारत्वस्योक्तत्वादित्यर्थः ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ तथा चैकवाक्योपबन्धात् ॐ ॥ २४ ॥
 
 एवं सति विधिवाक्यानां स्वेच्छावृत्तिवाक्यानां च सम्बन्धो भवति ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**For thus indeed the coherence (consistency) of scriptural passages is secured, (so as to form a connected topic of exposition).**
+
+Only when this is (i.e., when this classification is understood), the connection or coherence of the passages expressing injunctions and the passages speaking of action at will is secured.
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -653,6 +794,16 @@ title = "०४ स्तुत्यधिकरणम्"
 
 ॐ अत एव चाग्नीन्धनाद्यनपेक्षा ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+उक्तपक्षत्रयानुसारिवाक्यानां अधिकारिभेदमाश्रित्याविरोधेनैकवाक्यतायाः युक्तत्वात् । तथा च श्रुतीनामेकवाक्यत्वे सिद्धे "येन स्यात्’ इति वाक्यस्यापि एकवाक्योपबन्धात् अधिकारिभेदेन व्यवस्थितार्थकत्वोपपत्तेः न पारिप्लवार्थत्वमित्यर्थः । तथा च जैमिनिमतं मनुष्यज्ञानविषयम् । व्यासमतं देवताविषयम् । "विधिर्वा’ इतिमतं विधिवेत्तृत्तिषयमिति न विरोध इति भावः ।
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : एकवाक्येति भावप्रधानम् । तथा च ज्ञानिनां त्रैविध्ये सति "केन स्यादि"त्यस्य व्यर्थत्वानुगुणानां "प्रातरुत्थाये"ति. "यथाविधानमि"ति च वाक्यानामेकवाक्यत्वेन ज्ञानिभेदमाश्रित्याविरोधेन उपबंधात् । तथा च तेषामविरोधे सति "केन स्यादि"ति वाक्यस्याप्येकवाक्यत्वोपबंधादपारिप्लवार्थोपबंधात् ज्ञानिभेदेन स्थिरार्थत्वयोगादित्यर्थः । जैमिनिमतं ज्ञानिमानुषविषयं व्यासमतं देवताविषयं "विधिर्वे"तिमतं विरिंचिविषयमिति भावः ॥ एवं ज्ञानिनां सदसद्वृत्तावविशेषो नेत्युक्तम् । तत्र स्याच्च सद्वृत्तिसमुचितस्य ज्ञानस्य मुक्तिहेतुत्वमिति प्राक्कृतं चोद्यं निराह । तंत्र : अग्निरिंधनं संदीपनं यस्मिंस्तदग्निहोत्रम् । अत एव "कामचाराः कामभक्षा" इति श्रुतौ कामचारेऽपि मोक्षनैरपेक्ष्यत्यस्योक्तत्वादेव । ज्ञानस्य मोक्षाजेऽग्निहोत्राद्याश्रमवर्ण-धर्मापेक्षा नास्तीत्यर्थः । च शब्दो ज्ञानिनः सदसद्वृत्तिभ्यां विशेषसत्त्वेपीति वा "येषां ज्ञानं समुत्पन्नं तेषां मोक्षो विनिश्चितः । शुभकर्मभिराधिक्यं विपरीतैर्विपर्ययं" इत्यादिस्मृतिः वा समुच्चिनोति । तेन ताभ्यां ज्ञानिनः कथं विशेष इति निरस्तम् ॥ सद्वृत्तेर्मुक्तावेवोपयोगोऽस्तु किमधिक्य इत्यत आह । तंत्र : ज्ञानं प्रकृतम् । सर्वधर्मापेक्षा च ज्ञानोत्पत्त्यर्थमेव न मोक्षार्थम् । कुतः । यज्ञादिश्रुतेः । "विविदिषंति यज्ञेन दानेन तपसे" त्यादिश्रुतेः । उभयार्थं कुतो नेत्यत उक्तम् । अश्ववत् । गतौ निवृत्तायां तत्साधनाश्रादेयथऽनपेक्षा तथा ज्ञानार्थकर्मणां ज्ञाने निवृत्ते तत्फलार्थमपेक्षा नेत्यर्थः ॥ एवं तर्हि न ताभ्यां विशेषः । ज्ञानादेव मुक्तावाधिक्य-सिद्धेरित्यत आह ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ अत एव चाग्नीन्धनाद्यनपेक्षा ॐ ॥ २५ ॥
@@ -668,6 +819,13 @@ title = "०४ स्तुत्यधिकरणम्"
 स्वेच्छानुवृत्त्यैव भवेद्ब्रह्मणः प्रायशस्तथा ।
 
 देवानामपि सर्वेषां विशेषादुत्तरोत्तरम्’ इति ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**And for this very reason, knowledge does not require (depend upon) the lighting of fire, etc.**
+
+‘For this very reason,’ i.e, that the wise obtain release by virtue of their wisdom in spite of their conduct (at will), knowledge does not stand in need of any help from Agnihotra and other duties in securing heaven (release); and this is also said in the Brahma Tarka: “Release or heavenly abode is assured to (all) those in whom the light of wisdom is risen; and the enhancement of the fruit is caused by the performance of righteous acts (good works); and the reverse, by the reverse; and in the case of Brahma this enhancement generally results from the actions which he performs of his own accord (in following the dictates of his own will), while this is also the case with all the gods according to their superiority in rank one over another.”
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -715,11 +873,23 @@ title = "०४ स्तुत्यधिकरणम्"
 
 ॐ सर्वापेक्षा च यज्ञादिश्रुतेरश्ववत् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+ज्ञानस्य मोक्षसाधनत्वे अग्नीन्धनाद्यनपेक्षा अग्निहोदिसत्कर्मसापेक्षितत्वं नास्ति । कुतः अत एव कामचाराणामपि मोक्षस्य प्रमाणसिद्धत्वादित्यर्थः ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ सर्वापेक्षा च यज्ञादिश्रुतेरश्ववत् ॐ ॥ २६ ॥
 
 सर्वधर्मापेक्षा च ज्ञानस्योत्पत्तौ । ‘विविदिषन्ति यज्ञेन दानेन तपसाऽनाशकेन’ (बृ. उ.६-४-२२) इति श्रुतेः । यथा गतिनिष्पत्त्यर्थमश्वादयोऽपेक्ष्यन्ते न विनिष्पन्नगतेर्ग्रामादिप्राप्तौ ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**The requisiteness of all the duties is only towards the production of knowledge, as that of the horse in journeying, since it is seen from the text, “By sacrifice, etc.”**
+
+There is the need for the performance of all the duties towards the production of knowledge as it is seen from the Sruti: “They seek to know Him by means of sacrifices, distribution of gifts, penance (or the imparting of knowledge), by abstinence (Bri. VI. 4-22);” just as only for the purpose of journeying, the horse and other (conveyances) are required, not for the act of getting into the village, etc., when he has journeyed the distance.
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -753,6 +923,11 @@ title = "०४ स्तुत्यधिकरणम्"
 
 ॐ शमदमाद्युपेतः स्यात्तथाऽपि तु तद्विधेस्तदङ्गतया तेषामवश्यानुष्ठेयत्वात् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+अश्ववत् यथा गतिसाधनाश्वादयः गतिनिष्पत्यर्थमेवापेक्ष्यन्ते न तत्फलं ग्रामादिप्राप्त्यर्थम् । तथा मोक्षसाधनज्ञानोत्पत्तावेव । सर्वापेक्षा सर्वधर्मापेक्षा । न तु ज्ञानफलमोक्षेऽपि । कुतः यज्ञादिश्रुतेः "विविदिषन्ति यज्ञेन’ इति (बृ.६-४-२२) ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ शमदमाद्युपेतः स्यात्तथाऽपि तु तद्विधेस्तदङ्गतया
@@ -768,6 +943,13 @@ title = "०४ स्तुत्यधिकरणम्"
 अवश्यकरणीया स्यादन्यथाऽल्पफलं भवेत्’ इति आग्नेये ।
 
 तुशब्दः पूर्णफलार्थत्वं सूचयति ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**Notwithstanding, the wise man shall be possessed of devotional tranquillity, control of senses, etc., on account of these being specially enjoined upon him (the wise), and on account of their being the cause of enhancing the effect of knowledge and, as such, being fit to be necessarily observed.**
+
+Though release is ensured to be the invariable effect of wisdom alone, yet the wise should possess the devotional calmness, control over senses, etc. ; for these are enjoined upon the wise also, in the text, "After having obtained Vidya (scriptural knowledge) from the preceptor and after having directly seen the Lord within, he shall calmly fix his heart on the Lord, control his senses, shall be helpful to the good, shall worship the preceptor, he shall worship the preceptor." (Mâthara Sruti). And they are fit to be accomplished as they are seen to be auxiliaries to knowledge from the text, "We have imparted to you the Upanishad treating of the highest Brahman ; and the mainstay of the Upanishad (the knowledge derived from the Upanishad) consists of austerity, control of passions, the duties (belonging to Varna and Asrama) ; and the sources (lit. abode) of the Upanishad are the Vedas, their supplementary disciplines and Mimamsa. He who knows this Upanishad to be such (becomes established in the highest Brahman that is shining in the unlimited world of Svarga" (Tal. IV. 7.9). "Heavenly bliss is intended for him who has obtained knowledge, and there is no question about it. Of that knowledge, devotional calmness, etc., are auxiliaries, therefore they are necessary to be accomplished. Otherwise the fruit of knowledge would be meagre" (Agneya Purana). By the term 'specially,' (tu) perfectness of the fruit is indicated (when the wise possesses the additional virtues).
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -845,11 +1027,28 @@ title = "०४ स्तुत्यधिकरणम्"
 
 ॐ सर्वान्नानुमतिश्च प्राणात्यये तद्दर्शनात् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+यद्यपि ज्ञानेनैव मोक्षो नियतः । तथापि ज्ञानी शमदमाद्युपेतः स्यात् शमदमादियुक्तो भीवेत् । कुतः तद्विधेः "आचार्यात्’ इति (माठर) श्रुत्या तस्या ज्ञानिनः शमदमादेः विधानात् । तथापि न ज्ञानिनः शमदमादिवैयर्थ्यम् । कुतः तदंगतया ज्ञानांगतया ज्ञानफलोपकर्यमतस्तेषां शमदमादीनामवश्यानुष्ठेयत्वात् अवश्यमनुष्ठानार्हत्वात् । तुशब्दः शमदमादेः पूर्णफलाथर्त्वं सूचयति ।
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : तथापि ज्ञानस्यैव मुक्तिहेतुत्वेऽपि ज्ञानी शमदमादिसत्प्रवृत्त्युपेतः स्यात् । कुतः । तद्विधेः "आचार्याद्विद्यामवाप्यैतमात्मानमभिपश्य शांतो भवेद्दांतो भवेदि"ति तस्य शमदमाद्युपेतस्य ज्ञानिनो विधानात् । किमर्थोऽयं विधिरित्यत उक्तम् । तदित्यादि । तदंगतया प्रस्तुतज्ञानांगतया ज्ञानप्रतिष्ठापकतया तेषां शमदमादीनामवश्यानुष्ठेयत्वादित्यर्थः । "तपो दमः कर्म च प्रतिष्ठे"त्यादि श्रुतेरिति भावः । प्रतिष्ठायापि किं फलमित्यतः संपूर्णफलार्थकत्वबोतकस्तुरुक्तः । ज्ञानादेव मुक्तिसिद्धौ स्वयोग्यपूर्णफलावाप्त्यै शमाद्यवश्यकम् । "यस्य ज्ञानं तस्य मोक्ष"इत्यादिस्मृतेरिति ॥ कथं तर्हि निषिद्धान्नभोजनेपि ज्ञानिनो "यदि ह वा अप्येवंविन्निखिलं भक्ष्यंतिवमेव स भवती" ति ह्रासाभावोक्तिरित्यत आह । तंत्र : चस्त्वर्थः सन् श्रुतेर्विषयद्योतकः । "यदि ह वा" इति श्रुतौ सर्वान्नानुमतिश्च ज्ञानिनः प्राणात्ययविषया । यदि ज्ञानी प्राणात्ययकाले निषिद्धमपि भुंजीत तदा न तेन तस्य विशेष इति । कुतः । तद्दर्शनात् । तस्य प्राणात्यये यथालब्धादनस्य दर्शनाद्वाक्यशेष इत्यर्थः । "न वा अजीविष्यमिमा न खादन्निति होवाच कामो म उदपानमि"ति "उच्छिष्टमि"त्युदकत्यागेन कुल्माषाभक्षणे जीवनं न स्यादिति तद्रक्षणं दर्शयत इति लिंग-दर्शनादेवं ज्ञायत इत्यर्थः ॥ किं च ज्ञानिनः सदसत्प्रवृत्तौ विशेषो नेत्येतत्किं निषिद्धस्य कृतौ बाधकसत्त्वाद्वा कृतौ प्रमाणसत्त्वाद्वा निषेधक्रमानाभावाद्वा कृतौ बाधकाभावाद्वा । नाब इत्याह ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ सर्वान्नानुमतिश्च प्राणात्यये तद्दर्शनात् ॐ ॥ २८ ॥
 
 ‘यदि ह वा अप्येवंविन्निखिलं भक्षयीतैवमेव स भवति’ इति सर्वान्नानुमतिः प्राणात्यय-विषया । ‘न वा अजीविष्यमिमानखादन्निति होवाच कामो म उदपानम्’ (छां.उ.१-१०-४) इति (तद्) दर्शनात् ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**And the concession for accepting all food is meant to be used only when life is in danger as it is seen from scripture.**
+
+The Sruti which appears to give permission to accepting all food only refers to the occasion when life is in danger. The text is : "Even if he should eat everything (and anything),—he who knows Brahman thus, he becomes just the same (becomes released)" ; for the following Chandogya text shows (the above conclusion to be true) : "If I had not eaten of thy barley, said the sage, I could not have lived, but now the drink of water I can have at my pleasure" (Ch. I. 10.4).
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -891,6 +1090,11 @@ title = "०४ स्तुत्यधिकरणम्"
 
 ॐ अबाधाच्च ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+चशब्द एवार्थे । ज्ञानिनः सर्वान्नानुमतिः "यदि ह वा अप्येवं वित्’ इति निषिद्धानिषिद्धसर्वभक्षणस्याभ्यनुज्ञानश्रुतिः । प्राणात्यये प्राणत्यागकालविषयैव न तु सर्वकालविषया कुत तद्दर्शनात् तस्मिन्नर्थे " न वा अजीविष्यम्’ इति (छां.१-१०-४) श्रुतेः तदर्थरूपलिंगदर्शनाच्चेत्यर्थः ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ अबाधाच्च ॐ ॥ २९ ॥
@@ -898,6 +1102,13 @@ title = "०४ स्तुत्यधिकरणम्"
 ‘अन्याय्यचरणाभावे न हि ज्ञानस्य बाधनम् ।
 
 अतो विद्वानपि न्याय्यं वर्तेतोत्कर्षसिद्धये’ इति ब्रह्मतर्के ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**And because (omission to do what is prohibited) does not affect the wisdom of the wise), (there is no necessity for the wise to do what is prohibited).**
+
+Accordingly the Brahma Tarka says, "Since omission to do what is wrong does not affect wisdom, even the wise may, on the other hand, do what is right, so that the effect of knowledge may be enhanced."
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -927,6 +1138,11 @@ title = "०४ स्तुत्यधिकरणम्"
 
 ॐ अपि स्मर्यते ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+ज्ञानिनां निषिद्धाकरणे बादकाभावाच्च निषिद्धं न कार्यमित्यर्थः ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ अपि स्मर्यते ॐ ॥ ३० ॥
@@ -934,6 +1150,13 @@ title = "०४ स्तुत्यधिकरणम्"
 ‘अतीतानागतज्ञानी त्रैलोक्योद्धरणक्षमः ।
 
 एतादृशोऽपि नाऽऽचारं श्रौतं स्मार्तं परित्यजेत्’ इति हरिवंशेषु ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**(All this) is said in Smriti also.**
+
+In the Harivamsas it is said thus : "A person may know what is past and will be (in the future) and may be capable of redeeming (and protecting) the three worlds ; even such a person ought not to abandon the performance of duties enjoined by Srutis and Smritis."
+</details>
 
 ### ***तत्त्वप्रकाशिका***
 
@@ -959,6 +1182,11 @@ title = "०४ स्तुत्यधिकरणम्"
 
 ॐ शब्दश्चाऽतोऽकामचारे ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+तत्करणेऽल्पफलता च "अतीत’ इत्यादिना (हरिवंशेषु) कृष्णादिभिः स्मअतिभिः निषिद्धं न कार्यमिति स्मर्यते च । अतोऽपि न निषिद्धं ज्ञानिभिः कार्यमित्यर्थः ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ शब्दश्चाऽतोऽकामचारे ॐ ॥ ३१ ॥
@@ -966,6 +1194,13 @@ title = "०४ स्तुत्यधिकरणम्"
 ‘स य एतदेवं विदेवम्मन्वान एवं पश्यन्न कामचरितं चरेन्न कामं भक्षयीत न काममनुवर्तेत’ इति कौण्डिन्यश्रुतौ । अत इत्यल्पफलत्वं सूचयति ।
 
 ‘न निषिद्धानि वर्तेत पूर्णज्ञानफलेच्छया’ इति पाद्मे ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**There is also the word (scriptural statement) prohibiting unrestricted conduct ; hence (it is not fit that the wise should act as they like).**
+
+The prohibition of acting according to one's own liking is found in the following Kaundinya Sruti : "He who knows this (Brahman) thus and meditates on Him thus and sees Him such, shall not do what he likes, shall not eat what he chooses, shall not seek the gratification of senses." By the term 'hence' the Sutrakara indicates that otherwise the fruit of knowledge would be of a reduced character. For the Padmapurana says, "The wise shall not proceed to do the prohibited things, having regard to the realisation of the full reward of knowledge."
+</details>
 
 ### ***तत्त्वप्रकाशिका***
 
@@ -1018,6 +1253,11 @@ title = "०४ स्तुत्यधिकरणम्"
 
 ॐ विहितत्वाच्चाऽऽश्रमकर्माऽपि ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+चो यतः । अकामचारे निषिद्धकर्मभावे । शब्दः "स य एतदेवं वित्’ इति (कौण्डिन्य) श्रुतिरस्ति । अतोऽपि न निषिद्धं ज्ञानिना कार्यमित्यर्थः ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ विहितत्वाच्चाऽऽश्रमकर्माऽपि ॐ ॥ ३२ ॥
@@ -1025,6 +1265,13 @@ title = "०४ स्तुत्यधिकरणम्"
 न केवलं निषिद्धाकरणे पूर्यते । कर्तव्यं च वर्णाश्रमविहितं कर्म ॥
 
 ‘पश्यन्नपीममात्मानं कुर्यात्कर्माऽविचारयन् । यदात्मनः सुनियतमानन्दोत्कर्षमाप्नुयात्’ इति कौषारवश्रुतौ विहितत्वाच्च । अपिशब्दो वर्णधर्मसमुच्चयार्थः ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**And because the duties of Asrama also are enjoined upon him.**
+
+Simply refraining from what is prohibited does not suffice. The duty enjoined upon him according to his Varna and Asrama should also be performed. For it is laid down in the Kausharava Sruti : "Though he has attained the direct sight of this (all-pervading) Lord, he should, without a question, perform the duty incumbent upon him. For thereby he would obtain enhanced bliss in heaven." By the term 'also' the duties of Varna (caste) are meant to be taken.
+</details>
 
 ### ***तत्त्वप्रकाशिका***
 
@@ -1047,3 +1294,60 @@ title = "०४ स्तुत्यधिकरणम्"
 
 
 [Load More](javaऽcriptःvoid(0))
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+चः कारणसमुच्चये । अपिः वर्णाश्रमधर्मसमुच्चये । ज्ञानिना न केवलं निषिद्धमकार्यम् । किन्तत्वाश्रमधर्मोऽपि वर्णाश्रमोचितकमरपि सम्पूर्णफलार्थं कार्यम् । कुतः विहितत्वात् "पश्यन्नपि’ इति (कौषारव) श्रुतिविहितत्वादित्यर्थः ।
+</details>
+
+## ॐ सहकारित्वेन च ॐ
+
+## **सूत्रभाष्यम्**
+
+॥ ॐ सहकारित्वेन च ॐ॥ ३३॥
+
+यथा राज्ञाः सहकार्यैव मन्त्री तथाप्यृते तं क्षितिपः कार्यमृच्छेत् । एवं ज्ञानं कर्म विनापि कार्यं सहायभूतं न विचारः कुतश्चित् ।।   
+इति कमठश्रुतौ सहकारित्वोक्तेश्च ।  
+ज्ञानान्मोक्षो भवत्येव सर्वाकार्यकृतोपि तु । आनन्दो ह्रसतेकार्याच्छुभं कृत्वा तु वर्धते ।। इति ब्रह्माण्डे ।।  
+सर्वदुःखनिवृत्तिश्च ज्ञानिनो निश्चितेन हि । उपासया कर्मभिश्च भक्त्या चानन्दचित्रता ।। इति बृहत्तन्त्रे ।।  
+धर्मस्वरूपचित्रत्वाद्यो यो देवमनोगतः । स एव धर्मो विज्ञेयो न ह्येते लोकसम्मिताः ।। इति च पाद्मे ।।  
+।। इति कामचाराधिकरणम् ।।4।।
+
+<details><summary>Subba Rau (English)</summary>
+
+**And since such duty is auxiliary to knowledge (in enhancing its fruit), (the wise also should observe it).**
+
+For the co-operativeness of duties is described in the Kamatha Sruti thus : "Just as the minister is only a help to the king, while the king can accomplish his work even without him, so also knowledge can accomplish its end even without the aid of Karma, but there is no question whatever as to its being helpful to knowledge towards making the object or fruit complete. In the Brahmandapurana also it is said : "It is settled that from knowledge release is obtained, though he (the wise) may do all that is prohibited or omit to do all that is to be done. But there is a dwindling of bliss by doing what is prohibited, and there is enhancement of bliss by doing what is good." The Brihat Tantra says :
+
+"The absolution from all miseries is, however, assured to the wise ; but by the meditation, dutiful acts and devotion, (practised after the dawn of wisdom) the bliss (enjoyed in heaven) is enhanced. The Padmapurana also says, "The characteristic of what is righteous is really peculiar and various. Therefore whatever is acceptable in the opinion of the gods, (etc.,) is to be considered righteous duty. For they are not like the beings of the world."
+</details>
+
+<details><summary>त्रिविक्रमपण्डिताचार्यः (तत्त्वप्रदीपः)</summary>
+
+सहकारित्वेन च ॥
+
+यथा राज्ञः सहकार्येव मन्त्री तथाऽप्यृते तं क्षितिपः कार्यमृच्छेत् । एवं ज्ञानं कर्म विनाऽपि कार्यं सहायभूतं न विचारः कुतश्चिदिति कमठश्रुतौ सहकारित्वोक्तेश्च ॥
+
+ज्ञानान्मोक्षो भवत्येव सर्वाकार्यकृतोऽपि तु ।
+आनन्दो ह्रसतेऽकार्याच्छुभं कृत्वा च वर्धत इति च ब्रह्माण्डे ॥
+
+सर्वदुःखनिवृत्तिश्च ज्ञानिनो निश्चित्तव हि ।
+उपासया कर्मभिश्च भक्त्या चाऽनन्दचित्रतेति च बृहत्तन्त्रे ॥
+
+धर्मस्वरुपचित्रत्वाद्यो यो देवमनोगतः ।
+स एव धर्मो विज्ञेयो नह्येते लोकसम्मिता इति च पाद्मे ॥
+
+॥ इति कामचाराधिकरणम् ॥ ४ ॥
+</details>
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+ज्ञानिना सम्पूर्णफलसिद्धयै सत्कर्म कार्यमेव । कुतः "यथा राज्ञाः’ इति (कमठ) श्रुतौ ज्ञोक्षफलातिशयकर्मणो ज्ञानसहकारित्वेनोक्तत्वाच्चेत्यर्थः ।
+
+॥ ५ ॥ उभयलिंगाधिकरणम् ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : किं चेति चार्थः । अन्याय्यानाचरणे ज्ञाने बाधकाभावादेवं कल्पनीयमित्यर्थः । न द्वितीयः । असिद्धेरिति भावः । न तृतीय इत्याह । तंत्र : सद्धर्मात्यागः "अतीतानागतज्ञानी"ति स्मर्यतेपीत्यर्थः । निषेधस्मृतिसत्त्वान्न्यायं कल्प इति भावः ॥ न स्मृतिमात्रं श्रुतिश्चास्तीत्याह । तंत्र : अकामचारे "एवं पश्यन्न कामचरितं चरेदि"ति शब्दश्चास्ति यतोऽतो न तृतीयः कल्प इत्यर्थः । तुरीयं प्रत्याह । अत इति । "तथापि ज्ञि"त्यत्र तुशब्दार्थप्रतियोगिता सन्निहितं परामृश्यते । अल्पफलत्वाच्च न बाधकाभावकल्पो युक्त इत्यर्थः । निषिद्धकृतौ फलह्रासापत्तेरिति भावः ॥ अस्तु बाधकानिषिद्धाऽकृतिः कर्मकृतिस्तु कुतः । ह्रासहेतोरसत्त्वे ज्ञानादेव पूर्णफलसिद्धरत आह । तंत्र : अपिर्वर्णधर्मसंगुच्चये । "पश्यन्नपीममात्मानं कुर्यात्कर्मे"ति श्रुतौ विहितत्वात् आश्रमाचुचितकर्म कार्यं च । न केवलं निषिद्धं न कार्यमिति चार्थः ॥ विहितत्वेपि प्रागुक्तदिशा फलाभावान्न कार्यम् । अन्यथा समुच्चयवादापत्तेरित्यत आह । तंत्र : मोक्षहेतुज्ञान्सहकारित्वेनापि कर्म कार्यं । न विहितत्वादेवेति चार्थः । विनापि कर्म ज्ञानादेव मोक्षस्वरूपसिद्धौ संपूर्णतत्सिद्ध्यर्थं कर्म सहकारितयाऽपेक्षत इति विशेषद्योतकुशब्दार्थो वा च शब्दः । तेन समुच्चयवादो व्यावर्तितः । "ज्ञानान्मोक्षो भवत्येवे" ति स्मृतिसमुच्चायक इत्येके ।
+</details>

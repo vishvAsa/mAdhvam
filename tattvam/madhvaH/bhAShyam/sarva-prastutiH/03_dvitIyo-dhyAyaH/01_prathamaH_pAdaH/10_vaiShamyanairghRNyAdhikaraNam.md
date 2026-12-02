@@ -13,6 +13,13 @@ title = "१० वैषम्यनैर्घृण्याधिकरण�
 
 कर्मापेक्षया फलदातृत्वान्न तस्य वैषम्यर्नैर्घृण्ये । ‘पुण्येन पुण्यं लोकं नयति पापेन पापम् (प्र.उ.३-७) इति हि श्रुतिः ।
 
+<details><summary>Subba Rau (English)</summary>
+
+**Partiality and mercilessness are not (in the Lord); for His dispensation is relative (to the Karmas of the souls); for the Sruti shows that.**
+
+As the Lord dispenses the fruits (to the souls) according to (Karmas) their actions, He cannot be said to be partial or merciless. Accordingly the sruti says, "The Lord leads the souls to happy regions in consideration of his (soul's) good deeds, and leads (the soul) to the region of miseries (hell) on account of (his) sinful deeds (Pr. III. 7).
+</details>
+
 ### **सत्तर्कदीपावली**
 
 सुकृतिनः स्वर्गादिस्थान् दुष्कृतिनो नरकादिस्थान् सृजतीति विषमो निर्घृण इति न शङ्कनीयम् । न ह्यदण्ड्याननुगृह्णन् दण्ड्यान् दण्ड्यन् राजा विषमो निर्घृण इत्युच्यते लोके । तथाहि श्रुतिः । पुण्येन पुण्यं लोकं नयति पापेन पापमिति ।
@@ -59,6 +66,18 @@ title = "१० वैषम्यनैर्घृण्याधिकरण�
 
 ॐ न कर्माविभागादिति चेन्नानादित्वात् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+स्वातन्त्यसिद्धथर्मीश्वरस्य जीवेभ्यः फलदाने कर्मापेक्षाङ्गीकारे निर्निमित्तं वैषम्येन फलदातुस्तस्य वैषम्यनैर्घृण्ये
+
+विषमत्वनिर्दयत्वे ये प्रसक्ते ते न स्तः । कुतः सापेक्षत्वात् ईश्वरस्य कमरपेक्षावत्त्वाभ्युपगमात् । तत्कुतः हि यस्मात् । "पुण्येन पुण्यं’ (प्र.३-७) इति श्रुतिः तथा दर्शयति प्रति२पादयति तस्मादित्यर्थः ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+दुःखादिदानेन ईशस्य प्राणे ये वैषम्यनैर्घृण्ये ते न स्तः । सापेक्षत्वात् । उत्तरसूत्रानुसारात्कर्मेति लभ्यते । सुखदुःखादिफलदाने कर्मसापेक्षत्वात् निर्निमित्तत्वाभावादित्यर्थः । तथा हि दर्शयति । "पुनः शब्दे प्रस्तुतार्थे तथाशब्द उदीर्यत" इत्युक्तेः । "पुण्येन पुण्यं लोकं नयति पापेन पापमि" ति श्रुतिः । कर्मापेक्ष्य फलदातृत्वमाक्षिप्याऽऽह । तंत्र : पूर्वसूत्रांशोऽनुवर्तते । ईशस्य कर्मसापेक्षत्वाद्वैषम्यनैर्घृण्ये नेति न युक्तम् । यदपेक्ष्य फलं ददात्तदपेक्षणीयं कर्म नास्ति । कुतः । अविभागात् अस्वातंत्र्यात् । तस्यापीश्कृतत्वादिति यावत् । स्वकृतापेक्षया फलदाने वैषम्यीदानिस्तारादिति चेन । अनादित्वात् कर्मणाम् । प्रवाहतोऽनादित्वादित्यर्थः । पूर्वपूर्वकर्मापेक्ष्य फलं ददातीत्युक्तौ दोषाभावादित्यर्थः । "तदनन्यत्वादि" नयसिद्धास्वातंत्र्यजगद्विभागादस्वातंत्र्यमिति म्चनाया विभागादियुक्तिः । "प्रतिज्ञाहानिरन्यतिरेकाच्छन्देभ्य" इति वदित्येके ॥ तर्हि कर्मादि सापेक्षस्य स्वातंत्र्यं न स्यादित्यत आह ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ न कर्माविभागादिति चेन्नानादित्वात् ॐ ॥ ३६ ॥
@@ -68,6 +87,13 @@ title = "१० वैषम्यनैर्घृण्याधिकरण�
 ‘पुण्यपापादिकं विष्णुः कारयेत्पूर्वकर्मणा ।
 
 अनादित्वात्कर्मणश्च न विरोधः कथञ्चन’ ॥ इति ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**If it be said that the Lord cannot be said to measure his gifts by the works of the soul, on account of His being the cause of such activity also, the objection is to be rejected for the (series of) action is eternal.**
+
+It may be stated that the thing in consideration of which the Lord dispenses the fruit cannot be the action (of souls) for even the action proceeds from (caused by) Him. And this is supported by the Sruti, "The Lord only makes him do righteous deeds whom the Lord chooses to lift up; and He (Hari) only makes him do unrighteous deeds whom the Lord chooses to hurl down." (Kau. III. 8.) But this objection is futile; for there being an antecedent Karma as the cause of everyone of the subsequent Karmas which the Lord causes the soul to do, the series of Karmas is eternal. The same idea is expressed in the Bhavishyat Purana—"Vishnu impels the soul on such a course of action as is the necessary consequence of some previous action of the soul. Thus Karma or action being eternal, the fault of being partial and merciless can in no wise attach itself to the Lord.
+</details>
 
 ### **सत्तर्कदीपावली**
 
@@ -112,3 +138,64 @@ title = "१० वैषम्यनैर्घृण्याधिकरण�
     
 
 [Load More](javaऽcriptःvoid(0))
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+वैषम्यनैर्घृण्यादिदोषपरिहाराय ईशेनापेक्षणीयं यत्कर्म तन्नास्तीति विशिष्यनिषेधः । कुतः अविभागात् तस्य कर्मणः अस्वतन्त्रवस्तुभ्यः अविभक्तत्वात् । अस्वतन्त्रत्वादितियावत् । तथा च स्वाधीनकर्मापेक्षया वैषम्यादेरपरिहार इति चेन्न । कुतः अनादित्वात् कर्मपरम्परायाः अनादित्वादित्यर्थः । तथा चेश्वरः पूर्वपूर्वमपेक्ष्योत्तरोत्तकरकर्म जीवेन कारयतीत्यङ्गीकारेण कर्मणः अपेक्षणीयत्वापेत्तेः नोक्तदोष इति भावः ॥
+</details>
+
+## ॐ उपपद्यते चाप्युपलभ्यते च ॐ
+
+## **सूत्रभाष्यम्**
+
+॥ ॐ उपपद्यते चाप्युपलभ्यते च ॐ॥ ३७॥
+
+न च कर्मापेक्षत्वेनेश्वरस्यास्वातन्त्र्यम् ।  
+द्रव्यं कर्म च कालश्च स्वभावो जीव एव च । यदनुग्रहतः सन्ति न सन्ति यदुपेक्षया ।।  
+इत्यादिना कर्मादीनां सत्त्वस्यापि तदधीनत्वात् । न च पुनर्वैषम्याद्यापातेन दोषः । तादृशवैषम्यादेरुपलभ्यमानत्वात् ।  
+‘स कारयेत् पुण्यमथापि पापं न तावता दोषवानीशितापि ।   
+ईशो यतो गुणदोषादिसत्त्वे स्वयं परोनादिरादिः प्रजानाम् ।।' इति चतुर्वेदशिखायाम् ।।37।।  
+।। इति वैषम्यनैर्घृण्याधिकरणम् ।।10।।  
+अवशिष्टैरुपसंहरति-
+
+<details><summary>Subba Rau (English)</summary>
+
+**The inequality of dispensation recommends itself to reason and it is also seen (from Scripture).**
+
+Because the Lord's dispensation depends upon Karma, He cannot be supposed to become dependent (or conditioned). From such texts as, "He is Supreme Lord by whose grace (alone) do exist Matter, action, time, nature and the Soul; and by whose displeasure all these cease to exist," it is clearly understood that even the very existence of Karma and other things depends upon the Lord. (Nor would it be proper still to think that the fault of inequality, etc., attaches itself to the Lord); for Scripture clearly intimates such inequality (partiality) to be admissible in the Lord as in Chathurveda Sikha text, "Though the Lord Himself able to rule and change the very nature of things, causes the souls to do right as well as wrong, still He cannot be held to be affected thereby. For the Lord is the cause of the very being of merit and demerit. But He is far different from all these, He is without a beginning; and He is the beginning of all.
+
+To clear the remaining objections and thereby proving in the Lord, the existence of all excellences and absence of all defects, the Sutrakara concludes the enquiry by affirming the Lord's perfectness (in the following Sutra).
+</details>
+
+<details><summary>त्रिविक्रमपण्डिताचार्यः (तत्त्वप्रदीपः)</summary>
+
+उपपद्यते चाप्युपलभ्यते च ॥
+
+नच कर्मापेक्षत्वेनेश्वरस्यास्वातन्त्र्यम् ।
+द्रव्यं कर्म च कालश्च स्वभावो जीव एव च ।
+यदनुग्रहतः सन्ति न सन्ति यदुपेक्षेयेति कर्मादीनां सत्त्वस्यापि तदपेक्षत्वात् ॥
+
+नच पुनर्वैषम्याद्यापातेन दोषः ।
+तादृशवैषम्यादेरुपलभ्यमानत्वात् ॥
+
+स कारयेत्पुण्यमथापि पापं न तावता दोषवानीशिताऽपि ।
+ईशो यतो गुणदोषादिसत्त्वे स्वयं परोऽनादिरादिः प्रजानामिति चतुर्वेदशिखायाम् ॥
+
+॥ ॐ इति वैषम्यनैर्घृण्याधिकरणम् ॥ १० ॥
+
+कर्मापेक्षत्वे तस्यास्वातन्त्र्यादीश्वरत्वानुपपत्तिरित्यत आह-- उपपद्यते चाप्युपलभ्यते च ॥ उपपद्यते च तस्य स्वातन्त्र्यम् । कारणभूतानां कर्मणां जडत्वात् । जीवस्य चास्वातन्त्र्यस्य दर्शितत्वात् । ऋते च स्वतन्त्रादखिलव्यवहारानुपपत्तेः । कर्मादीनां सत्त्वस्यापि तदपेक्षत्वमुपलभ्यते च श्रुतिस्मृत्योः । अतः कुतोऽस्वातन्त्र्यम् ? नित्यस्यानाशित्वं च यदनुग्रहादेवेत्यर्थः । नच पुनः स्वोत्पादितकर्मानुकूल्येन कर्मान्तरं कारयतीति वैषम्याद्यापातेन दोषः । उपपद्यत एव तादृशं वैषम्यादि, उपलभ्यत्वात् । नहि प्रमाणोपलभ्यमनुपपन्नं भवति । अयं श्रुत्यर्थः --पुण्यं पुण्यं १ कारयेत्, पापं पापं , मिश्रकर्माणं अथापि मिश्रमेव । न चैवमेव कारयतीत्येतावता दोषवान् । अन्यथा कर्तुमीशिता सन्नपि दोषाद्यापादेन तेषां दोषादित्वापादेन च ॥ परः स्वयमेवेश इति यतः । न चायं सकर्तृकः, येन पराधीनतया दोषसम्भवः । प्रजानां चायमेव सर्वकर्ता । नच कस्यापि स्वदोषेच्छा भवति । अतो न दोषवान्परमेश्वरः । सर्वस्वातन्त्र्यात्सर्वगुणपरिपूर्ण एव । एवं स्वाभाविकीं योग्यतामनपोह्य त्रिविधांस्त्रिधा कारयतीत्यतभ्युपगमः श्रुत्याद्यनुग्रहाच्चोपपद्यते । वक्ष्यन्ते च नियमातद्रूपाभावाः २ । उपपद्यते चैवंनियमवत्त्वं स्वतन्त्रस्य । उपलभ्यते चैवंस्वभावत्वं "देवस्यैष स्वभावोऽयमि " ति श्रुतौ ३॥ ॥ छ ॥
+
+इति वैषम्यनैर्घृण्याधिकरणम् १ पुण्यवन्तं प्रतीत्यर्थः । एवं पापमिति च ॥
+
+२ तृतीये चतुर्थे चत्वारिंशे सूत्रे । अवशिष्टैरुपसंहरति --
+</details>
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+ईश्वरस्य कर्मापेक्षायामप्युपपद्यते स्वातन्त्यं युज्यत एव । कमर्णः स्वाधीनत्वात् । ननु पुनः स्वाधीनकर्मसापेक्षत्वकृतवैषम्यापात इत्यत उक्तं उपलभ्यतेचेति । "स कारयेत्’ (चतु.शि) इति श्रुत्या तादृशवैषम्यं अदोषत्वेन ज्ञायते चेत्यर्थः ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+• तंत्र : चोऽवधारणे । स्वातंत्र्यमिति शेषः । कर्मापेक्षणेऽपि स्वातंत्र्यमुपपद्यत एव । तस्य स्वाधीनत्वादित्यर्थः । एवं तर्हि तदपेक्षा नामाऽनपेक्षैव । तथा च पुनर्वैषम्याधापत्तिरित्यत उक्तम् । उपलभ्यते चेति । वैषम्यनैर्घृण्ये इत्यर्थि । उपलभ्यते हीदशं कर्मसापेक्षत्वकृतं वैषम्यं नैर्घृण्यं च । "स कारयेत्पुण्यमथापि पापं न तावता दोषवानि" त्यादाविति प्रत्येकमन्वयः । अतो नेदमनिष्टम् । वेदाप्रामाण्याद्यहेतुत्वादिति भावः । तत्वप्रदीपे तु उपपद्यते स्वातंत्र्यं उपलभ्यते च कर्मादेस्तदधीनत्वमित्येककमर्थमुक्त्वा उपपद्यते च तादृशं वैषम्यादि उपलभ्यमानत्वाऽप्रमाणैरित्यादावृत्त्याऽनेकधा योजितम् । तंत्र : अत्र सर्वगुणपूर्तौ सर्वदोषराहित्ये च युक्त्यविरोध उच्यते । सर्वेषां धर्माणां ज्ञानानंदादिसद्गुणानां दुःखद्वेषादिदोषाभावानां चेश उपपत्तेः । ब्रह्म सदाप्राप्तसर्वसद्गुणं तत्प्रेसुत्वे सति तत्र शक्तत्वात् सामान्यव्याप्त्या सम्मतवत् । ब्रह्म सदा त्यक्त क. ददाति सर्वदोषं तज्जिहासुत्वे सति तत्र शक्तत्वात्सम्मतवदित्युपपत्तिसिद्धत्वात् । चशब्दात् "गुणाः श्रुताः सुविरुद्धाश्च देव" इति श्रुतेरेक्यर्थः ।
+</details>

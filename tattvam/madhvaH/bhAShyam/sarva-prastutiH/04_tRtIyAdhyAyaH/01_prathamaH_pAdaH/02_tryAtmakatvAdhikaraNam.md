@@ -11,6 +11,13 @@ title = "०२ त्र्यात्मकत्वाधिकरणम्"
 
 अप्शब्दस्तु त्र्यात्मकत्वाद्युज्यते । भूयस्त्वाच्चापाम् । ‘तापापनोदो भूयस्त्वमम्भसो वृत्तयस्त्विमा’ इति च भागवते ।
 
+<details><summary>Subba Rau (English)</summary>
+
+**(The soul goes enveloped in all the elements, not merely in water), because water consists of three elements and also preponderates (over other elements in the body); (therefore the term water indicates all the three).**
+
+(When it has to be said that all the elements accompany the departing soul), the use of the term 'water' in the text is appropriate; for it is a compound of the three elements, (fire, water and earth), and the proportion of water (in all the three kinds of body taken together), is greater than that of either of the two other elements. This characteristic of preponderating over other elements is mentioned along with its other properties in the Bhagavata as follows: "Moistening, adhesion, satisfaction, force, gratification, condensation, mitigation of heat, preponderance,—these are the properties of water."
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 अपां भूयस्त्वमनाप्यशरीरेष्वपि प्रधानादन्यत्रेत्युक्तम् ।
@@ -56,3 +63,9 @@ title = "०२ त्र्यात्मकत्वाधिकरणम्"
 अपां त्र्यात्मकत्वाद् भूजलाग्न्यात्मकत्वात् सर्वत्रापामेव भूतेजोऽपेक्षया बाहुल्यादाप इति विशेषोक्तिसम्भवेन सर्वभूतसम्बद्ध एव जीवो गच्छतीत्यर्थः । तत्र प्रश्नपरिहारयोः ॥ सर्वदेहे-ष्विति ॥ पार्थिवशरीरे पृथिव्या भागचतुष्टयम् अपां भागत्रयं तेजस एको भागः । आप्यशरीरे अपां भागचतुष्टयं पृथिव्या भागत्रयं तेजस एको भागः । तैजसशरीरे तेजसो भागचतुष्टयम् अपां भागत्रयं पृथिव्या एको भाग इति । त्रिविधशरीरेषु सम्भूय मिलित्वा अपां भागदशकं पृथिव्या भागाष्टकं तेजसो भागषट्कमित्यपामेव भूयस्त्वादित्यर्थः ।
 
 ॥ इति त्र्यात्मकत्वाधिकरणम् ॥ २ ॥
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+जीवः सर्वभूतपरिष्वक्त एव गच्छति । नाद्भिरेव । आप इति विशेषोक्तिस्तु त्यात्मकत्वात् अपां क्षितिसलिलानकात्मकत्वात् । तेष्वप्यपां भूयस्त्वात् । बाहुल्यात् । युजयते । अतो न तद्विरोध इत्यर्थः ॥
+</details>
+

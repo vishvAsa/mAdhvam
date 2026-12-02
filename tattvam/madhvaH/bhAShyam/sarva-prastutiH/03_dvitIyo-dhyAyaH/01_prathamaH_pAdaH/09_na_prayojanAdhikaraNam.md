@@ -13,6 +13,15 @@ title = "०९ न प्रयोजनाधिकरणम्"
 
 ‘अथैष एव परम आनन्द’ (बृ.उ.६-३-३३) इत्यादिना कृतकृत्यत्वान्न प्र योजनाय सृष्टिः ।
 
+<details><summary>Subba Rau (English)</summary>
+
+**None (i.e., the Lord has no purpose to gain anew,) (the Lord) being (ever) accomplished.**
+
+As the text "Now this Lord alone consists of absolute bliss," etc. (Br. vi. iii. 33), says, the creation of the Lord whose purposes are always accomplished, (but never to be accomplished), does not proceed, from a purpose.
+
+But (what then)?
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 ननु सृष्ट्यादावीश्वरस्य प्र योजनमस्ति वा न वा । आद्ये कल्पे यस्य प्र योजनस्य प्राप्तये सृष्ट्यादिस्तत्पूर्वं तदूनत्वान्न पूर्णता । अपूर्णस्य चानीश्वरत्वादसृष्टिः । अन्योऽपि नोपादेयः । प्र योजनार्थं हि लोके सृष्ट्यादि । न हि प्र योजनमनुद्दिश्य बुद्धिमन्तः प्र वर्तन्ते । अतस्तदूनत्वा-न्निष्फलत्वान्न पूर्णता तस्य सृष्ट्यादिप्र वृत्तेः । अतो व्यर्थाया अनारम्भ एव स्यादित्यत आह– न प्र योजनवत्त्वात् ॥ न भविष्यत्प्र योजनवत्त्वेन सृष्टिः । प्राप्तप्र योजनत्वात् ।
@@ -54,3 +63,44 @@ title = "०९ न प्रयोजनाधिकरणम्"
 अपूर्णत्वप्रसङ्गादिति ॥ सृष्ट्यादिना यत्प्र योजनं तदूनत्वादिति भावः । नेश्वरप्र वृत्तिः स्वप्र योजनार्था कुतः प्र योजनवत्वात् । प्र वृत्त्या यत्प्र योजनं प्रागेव तद्वत्वादिति भावः ॥ प्राप्त-प्राप्तव्येति ॥ प्राप्तं प्राप्तव्यं येनासौ तथोक्तस्तस्मादित्यर्थः ।
 
 [Load More](javaऽcriptःvoid(0))
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+ईश्वरस्य सृष्ययादौ प्रवृत्तिर्न स्वप्रयोजनोद्देशेन । कुतः प्रयोजनवत्त्वात् । पूर्णानन्दत्वेन प्राप्तप्राप्तव्यत्वादित्यर्थः ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : नेत्यावर्तते । "अचक्षुःश्रोत्रं तदपाणिपादमि" त्यादिश्रुत्या हस्तादि करण - शून्यत्वाच्चेशस्य कर्तृत्वमिति चेन्न । तत् करणराहित्यं प्राकृतपाण्यादिविषयमिति "न तस्य कार्यं करणं च विद्यत" इति तत्रैवोक्तं यतोऽतं इति योज्यम् । "विचित्राश्च हि" त्येनेनाऽशेषविरोधनिरासेपि चिदानंदाद्यात्मकाविग्रहत्वादिविशेषयुक्तिमुत्सया पुनःशंकेति श्येयम् । तंत्र : अत्र फलमुखदृढयुक्त्यविरोध उच्यते । हेतुविशेषोक्त्या स्वप्रयोजनार्थमिति लक्ष्यते । प्रकृतमीशस्य कर्तृत्वं न स्वप्रयोजनार्थं । कुतः । प्रयोजनवत्त्वात् । विश्वकर्तृ-त्वेनाभ्यं यत्प्रयोजनं प्रागेव तद्वत्त्वात् । यद्वा दयालुप्रवृत्ताविव परप्रयोजनवत्त्वादित्यर्थः । यद्वा नेत्यावर्तते । स्वप्रयोजनार्थं न । कुतः नप्रयोजनवत्त्वात् । नसमासोऽयम् । व्याख्यानादौ हस्तचालनादाविव प्रयोजनाभावादित्यर्थः ॥ फलाभावे कथमीशस्य प्रेक्षावतः प्रवृत्तिरित्यत आह । तंत्र : तुरेव । मत्तादेर्नृत्तगानादिका क्रिया यथा तथेशस्यापि सृष्टिक्रिया लीलायाः कैवल्यं केवलं प्रयोजनं विना लीलैवेत्यर्थः । फलाभावेपि सुखोद्रेकात्स्वभावादेव विश्वसृष्टिरिति भावः । तंत्र : अत्र कर्मादिसापेक्षत्वेऽनपेक्षत्वे च दोष इति बहुदृढयुक्त्यविरोध  उच्यते । युक्तमीशकर्तृत्वमिति प्रकृतम् । तत्तत्कर्मानपेक्ष्य निर्निमित्तं प्राणिनां विभागेन सुख
+</details>
+
+## ॐ लोकवत्तु लीलाकैवल्यम् ॐ
+
+## **सूत्रभाष्यम्**
+
+॥ ॐ लोकवत्तु लीलाकैवल्यम् ॐ॥ ३४॥
+
+यथा लोके मत्तस्य सुखोद्रेकादेव नृत्तगानादिलीला न तु प्रयोजनापेक्षया एवमेवेश्वरस्य । नारायणसंहितायां च-  
+सृष्ट्यादिकं हरिर्नैव प्रयोजनमपेक्ष्य तु । कुरुते केवलानन्दाद्यथा मत्तस्य नर्तनम् ।।  
+पूर्णानन्दस्य तस्येह प्रयोजनमतिः कुतः । मुक्ता अप्याप्तकामाः स्युः किमु तस्याखलिात्मनः ।। इति ।।  
+‘देवस्यैष स्वभावोयमाप्तकामस्य का स्पृहा' इति च श्रुतिः ।।34।।  
+।। इति नप्रयोजनत्वाधिकरणम् ।।9।।  
+सर्वकर्तृत्वे वैषम्यनैघृण्ये तस्येत्यतो वक्ति-
+
+<details><summary>Subba Rau (English)</summary>
+
+**But as observed in the world, the creation is mere sport only (proceeding from overflowing blissfulness).**
+
+Just as in the world, the mad man and the like dance, sing, etc., only in estasy, but not in pursuit of an object, so also the creation of the Lord is the result of His overflowing blessedness (and mercy). The same idea is found expressed in the Narayana Samhita,—" Hari is engaged in creation, etc., not with a view to accomplishing any object (of His own), but only by virtue of His absolutely blissful state, even as the mad man dances. Why should the Lord who is perfect in bliss, think of any purpose in it (in His work of creation, etc.) Even the released souls happen to be the beings of accomplished desires. What then should make the Lord of all desire anything?"
+
+The Sruti also expresses the same idea. "This creative activity according to design is the essential nature of the Lord; for there is nothing to be desired by Him who has all that is desirable."
+
+If the Lord is the cause of all, partiality and mercilessness may then have to be predicated of Him. To refute this objection the Sutrakara states:
+</details>
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+तुशब्द एवाथरे । लोकवत् लोके मत्तादिप्रवृत्तेतेरिवेश्वरप्रवृत्तेः । लीलाकैवल्यं केवललीलारूपत्वमेव न स्वप्रयोजनोद्देश्यत्वमित्यर्थः ॥
+
+॥ वैषम्यनैर्घ्रण्याधिकरणम् ॥
+</details>

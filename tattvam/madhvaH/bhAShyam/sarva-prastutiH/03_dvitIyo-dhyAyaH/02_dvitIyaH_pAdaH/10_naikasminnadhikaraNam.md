@@ -13,6 +13,15 @@ title = "१० नैकस्मिन्नधिकरणम्"
 
 सत्स्यादसत्स्यात्सदसत्स्यात्ततोऽन्यच्च स्यादित्येतन्नैकस्मिन्युज्यते । अदृष्टत्वेनासम्भवात् ।
 
+<details><summary>Subba Rau (English)</summary>
+
+**On account of the impossibility (of contradictory attributes) in one and the same thing (at the same time), the doctrine is not acceptable).**
+
+For the seven moods in which one and the same thing is said to be (at the same time) are contradictor and, consequently cannot be admitted to be in the same thing. The moods are, "Somehow it is; somehow it is not; somehow it is and is not; somehow it is indescribable; somehow it is, and is indescribable; somehow it is not and is indescribable; somehow it is and is not and is indescribable."
+
+("It might be being, it might be non-being; it might be being as well as non-being; it might be different from what is being as well as non-being, etc."). These contradictory attributes cannot be admitted to be in one and the same thing from their very nature, i.e., such an admission would be against all reason and proof, while authorities to prove it are totally absent.
+</details>
+
 ### ***सत्तर्कदीपावली***
 
 वेदप्रामाण्याभ्युपगमरहितत्वाविशेषाद्बौद्धपक्षनिराकरणानन्तरं जैनपक्षमुपक्षिप्य दूषयति ॥ स्यादित्यादिना ॥ जगत्सत्स्यादसत्स्यात्सदसत्स्यात् सदसद्विलक्षणं च स्यादिति स्याद्वादिमतं न युज्यते । परस्परपराहतत्वात् । न हि यदेव वस्तु सत्स्यादित्युक्तं तदेव तत्रैव तस्मिन्काल एव स्वेनैव रूपेणासत्स्यादितिवक्तुं शक्यते विरोधात् ।
@@ -81,11 +90,28 @@ title = "१० नैकस्मिन्नधिकरणम्"
 
 ॐ एवञ्चाऽऽत्माकार्त्स्न्यम् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+जैनोक्तसप्तप्रकारा एकस्मिन्वस्तुनि न युक्ताः । कुतः असम्भवात् अप्रामाणिकत्वेन तेषामेकत्रासम्भावितत्वादित्यथर्ः । सप्तप्रकारास्तु सत्वं, असत्वं, सदसत्वं, सद्विलक्षणत्वं, सत्त्वे सति सद्विलक्षणत्वं, असत्त्वे सति असदिलक्षणत्वं, सदसत्त्वे सति सदसद्विलक्षणत्वमित्येवंरूपाः ज्ञातव्याः ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+सदसदात्मकत्वे सति सदसद्विलक्षणत्वमित्यनियतसप्रकारा एकस्मिन्वस्तुनि न युक्ताः । कुतः । असंभवात् । अप्रामाणिकत्वेनासंभावितत्वादित्यर्थः ॥ यद्यपि देहपरिमाणत्वं जीवस्येष्टं तत्कि सर्वदेहगतचेष्टोपपत्यर्थमुपेयते अथ देहावच्छेदं विनाऽऽत्मनः परिमाणाभावाद्वा । आद्य आह । तंत्र : जैनमतप्रसंगसन्निधापितमात्मनो देहपरिमाणत्वमेवमिति परामृश्यते । एवं च देहपरिमाणत्वे सत्यात्मनो महाकादिदेहस्यात्मनो गजादिदेहप्राप्तावकात्स्न्यमपूर्णत्वं सर्वदेहाव्यापित्वं स्यादित्यर्थः । ततश्च न सर्वदेहचेष्टेति भावः । यद्वाऽऽत्मनो गजादिदेहस्थस्य महाकादिदेहप्राप्तावात्मनोऽकात्स्न्यं देह एव कात्स्न्यं न स्यादतिरेकः स्यादित्यर्थः । ततश्च कायपरिमाणत्वभंग इति भावः । चशब्देनैनैवोऽप्यर्थःसंप्राप्तो न वृत्त्यंतरेणेत्येके ॥ यदा यदेहमाप्नोति तदा तदेहपरिमाण इत्यत आह । तंत्र : पर्यायादपि क्रमादपि । क्रमात्तत्तद्देहपरिमाणत्वांगीकारादपि अविरोधो न भवति । कुतः । विकारादिभ्यः विकारित्वापत्तेः । ततश्चानित्यत्वानिर्मोक्षित्वशास्त्रवैयर्थ्यानि तेभ्य इत्यर्थः । स्वमते जीवस्य सुखादिभोगकर्तोच्चत्वनीचत्वरूपविकारोऽस्ति । तस्य स्वरूपविकाससंकोचरूपत्वात् । तथापि चैतन्यादियावद्द्रव्यभाविधर्मनिवृत्तावेवानित्यत्वोपगमा-न्यानित्यत्वमित्युक्तं सुधायाम् । उक्तंच नयचंद्रिकायां संकोचविकासादन्यथाऽभावाच्चाशो नेति ॥ प्रागुक्तांत्यपक्षं प्रत्याह ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ एवञ्चाऽऽत्माकार्त्स्न्यम् ॐ ॥ ३४ ॥
 
 जीवस्य शरीरपरिमितत्वाङ्गीकारेऽण्वादिशरीरस्थस्य हस्त्यादिशरीरेऽकार्त्स्न्यं स्यात् ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**And likewise, (according to the Gaina doctrine), (there would result that) the soul is too big or too small (for the different bodies) it may occupy.**
+
+If (according to the Gaina doctrine), the size of the soul were admitted to be that of the body occupied, then the soul dwelling in such a little body as that of the ant, passing by force of Karma into a big body as that of the elephant, or vice versa, the soul, the occupant of the huge body of the elephant, etc., passing into the body of an ant etc., would find itself too small or too big, (i.e., could not be the proper occupant of the particular body).
+</details>
 
 ### ***सत्तर्कदीपावली***
 
@@ -135,11 +161,23 @@ title = "१० नैकस्मिन्नधिकरणम्"
 
 ॐ न च पर्यायादप्यविरोधो विकारादिभ्यः ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+एवञ्चात्मनः कायपरिमाणेऽङ्गीकृते सत्यात्माकात्स्नर्यं आत्मनः प्राक् पिपीलिकादेहं प्राप्तस्य तत्कायपरिमितस्य जीवस्याकात्स्नर्यं गजगर्दभादिशरीरप्राप्तावपूर्णता स्यादित्यर्थः । एवं गजशरीरं प्राप्तस्यात्मन; पिपीलिकादेहप्राप्तावकात्स्नर्यमाधिक्यं च स्यादित्यपि द्रष्यव्यम् ॥
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ न च पर्यायादप्यविरोधो विकारादिभ्यः ॐ ॥ ३५ ॥
 
 तत्तच्छरीरस्थस्य तत्तत्परिमाणत्वमिति न मन्तव्यम् । विकारित्वादनित्यत्वप्रसक्तेः ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**Nor could the contradiction (difficulty) be removed by supposing a change of size in succession, on account of its involving essential change etc., in the soul.**
+
+Neither could it be held by the Gaina that the soul comes to be of the same size as the body it may occupy. (Indeed such a view cannot be held); for it would be granting that the soul is essentially changeable and consequently perishable. (Hence would result the futility of the question of release, and of the philosophy that deals with it).
+</details>
 
 ### ***सत्तर्कदीपावली***
 
@@ -190,3 +228,36 @@ title = "१० नैकस्मिन्नधिकरणम्"
 पर्यायादपि क्रमात्तद्देहपरिमाणत्वाङ्गीकारादपि अविरोधो न च भवति कुतः विकारादिभ्यः विकारित्वानित्यत्वादिदोषप्राप्तेरित्यर्थः ।
 
 [Load More](javaऽcriptःvoid(0))
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+पर्यायात् क्रमात् क्रमेण तत्तद्देहपरिमाणत्वाङ्गीकारादपि । अविरोधः नोक्तदोष इति च न युज्यते । कुतः यतः पर्यायो न युज्यते । तदपि कुतः विकारादिभ्यः तथा सति तत्तत्कालीनपरिमाणभेदेन वस्तुभेदात् । आत्मनो विकारित्वापत्तेः । ततश्चानित्यत्वान्निर्मोक्षत्वादिदोषप्रसङ्गादित्यर्थः ॥
+</details>
+
+## ॐ अन्त्यावस्थितेश्चोभयनित्यत्वादविशेषत् ॐ
+
+## **सूत्रभाष्यम्**
+
+॥ ॐ अन्त्यावस्थितेश्चोभयनित्यत्वादविशेषत् ॐ॥ ३६॥
+
+परिमाणाभावे स्वरूपाभावप्राप्त्यान्त्यपरिमाणास्थितेस्तदर्थत्वेन शरीरस्थितेरुभयनित्यत्वादविशेषेण सर्वशरीरनित्यत्वं स्यात् ।।36।।  
+।।इति नैकस्मिन्नधिकरणम् (स्याद्वाद्यधिकरणम्)।।  
+पाशुपतपक्षमाक्षिपति-
+
+<details><summary>Subba Rau (English)</summary>
+
+**(And the doctrine is untenable) even on the supposition that the final size is permanent; for then, from parity (of reasoning), both (the soul and the body) would have to be admitted permanent.**
+
+If the soul should be devoid of size, there could be no existence of it. Therefore, in order that it might have that size with which it could remain (a permanent entity) in the released state, and according to the doctrine "no size being possible without a body to measure it, the body (occupied in the released state) also should become permanent. Thus generally, both the soul and the body would have to be granted as permanent entities; (especially) for the reason that the body in the mundane life is in no way different from the body which is granted to account for the size in the final state. From this, it follows that even the body during the mundane existence is permanent, (which is absurd).
+
+The Sutrakara refutes the Sidhanta (system) that holds Pasupati or Rudra to be the Supreme Being, (the system propounded in the Pâsupata Agamas).
+</details>
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+पूर्वसूत्रादेवेचेत्यनुषज्यते । अन्त्यावस्थितेरित्येतदावर्तते । चशब्दोऽवधारणे समुच्चये वा । तथा च एवं सति आत्मनः कायपरिमाणत्वेऽङ्गीकृते अन्त्यावस्थितेः प्रसङ्ग इति शेषः । मोक्षेऽपि सतः आत्मनः शरीरसत्त्वमङ्गीकार्यं स्यादित्यर्थः । कुतः अन्त्यावस्थितेश्च अन्त्यस्य मौक्तिकपरिमाणस्यावस्थितेरवश्यमङ्गीकायर्त्वात् । अवच्छेदकशरीरं विना अवच्छेद्यपरिमाणसत्त्वायोगादिति भावः । परिमाणमेव कुत इत्यतोऽप्याह । अन्त्येति । अन्त्यस्य मौक्तिकात्मस्वरूपस्य मुक्ताववस्थितेरवश्यं स्वरूपसत्त्वस्य परिमाणं विनाऽयोगादिति भावः । अस्तु मोक्षेऽपि शरीरं ततः किमित्यत उक्तं उभयनित्यत्वादिति । तथा सति उभयोः मुक्तकालीनयोर्देहात्मनोर्नित्यत्वप्रसङ्गादित्यर्थः । अस्तु मौक्तिकशरीरनित्यत्वं ततः किमित्यत आह । ततश्च सर्वनित्यत्वं स्यादित्यापाद्यवाक्यमध्याहार्यम् । अत एव समुच्चयार्थकश्चशब्दः । सर्वेषामधुनातनशरीराणां नित्यत्वं स्यादित्यर्थः । कुत इत्यत आह अविशेषादिति । मुक्तिकालीनानां अधुनातनानां च शरीराणां शरीत्वाविशेषादित्यर्थः । तस्मान्न कायपरिमाणत्वमात्मनो युक्तति भावः ॥
+
+। पत्युरधिकरणम् ॥ ११ ।
+३७) ॐ पत्यरसामञ्जस्यात् ॐ ॥
+पत्युः पशुपतेः जगत्कारणत्वं न युक्तम् । कुतः असामञ्जस्यात् पारतन्त्रोत्पत्त्यादिदोषवत्वादित्यर्थः ॥
+</details>

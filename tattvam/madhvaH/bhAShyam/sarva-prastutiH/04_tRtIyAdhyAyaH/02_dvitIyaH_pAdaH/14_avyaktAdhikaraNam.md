@@ -19,6 +19,13 @@ title = "१४ अव्यक्ताधिकरणम्"
 
 हि कौण्ठरव्यश्रुतिः ।
 
+<details><summary>Subba Rau (English)</summary>
+
+**That (Brahman) is non-manifest (i.e., transcending all perception); for (scripture) says that.**
+
+That, Brahman, is by nature always non-manifest; (hence in obtaining the direct vision of the Lord, the soul's efforts are of no avail without His grace). Accordingly the Kauntharavya Sruti says, "Brahman is the Imperishable, is never manifest; it is without (physical) form or colour, without parts; having seen whom the soul obtains release, yea, undiminishable and eternal bliss."
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 अथ जीवो ज्ञानयोग्योऽपि श्रवणादिमानपि न स्वशक्त्या भगवन्तं पश्यति । किन्तु तत्प्रसादा-देवेति वक्तुं तस्य स्वभावविशेषमाह । ॐ तदव्यक्तमाह हि ॐ ॥ यथा प्रकाशदेशादिसामर्थ्या-त्पदार्थानामभिव्यक्तिर्न तथा ब्रह्मणोऽभिव्यक्तिः प्रकाशरूपस्यापि स्वतः ॥
@@ -81,6 +88,18 @@ title = "१४ अव्यक्ताधिकरणम्"
 
 ॐ अपि संराधने प्रत्यक्षानुमानाभ्याम् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+तत् ब्रह्म । अव्यक्तं पुरुषप्रयत्नेन द्रष्युमशक्यस्वभावम् । कुतः हि यस्मात् । अव्यक्तं च निष्कलमिति (कौण्ठरव्य)
+
+श्रुतिस्तथाऽह तस्मादित्यर्थः ।
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : तदव्यक्तमित्यस्ति । भक्तिहीनाराधनेपि तद्वाऽव्यक्तमेव । न व्यज्यते । आराधनेऽप्यव्यक्तत्वेत्यन्वेति । तस्य ज्ञानिप्रत्यक्षेण सूक्ष्मत्वहेतुकानुमानेन च सिद्ध-त्वादिति शेषः । अज्ञापेक्षयाऽनुमानोक्तिः । ज्ञानिप्रत्यक्षमस्तीत्येतच्च "न तमारा धयित्वापि" त्यादिस्मृत्या बोध्यम् ॥ अव्यक्तस्यापीशस्य स्वशक्त्या ज्ञानिनं प्रति प्रत्यक्षत्वस्याप्रे व्यक्त-त्वादव्यक्तत्वं प्रत्यक्षमिति व्याहतिरिति न शंक्यम् ॥ अग्रेभूतस्य स्थूलसूक्ष्मरूपेण व्यक्ताव्यक्तत्ववदीशस्यापि मूलरूपेणाव्यक्तस्य गृहीतरूपैर्व्यक्तताऽस्तित्वत्यत आह । तंत्र : तदव्यक्तमित्यास्ति । चो नत्वर्थः । तद् ब्रह्म प्रकाशवच्च प्रकाशत्र । अग्नि वत्सूक्ष्मरूपेणाव्यक्तं स्थूलरूपेण व्यक्तमिति न । किं त्वव्यक्तमेव । कुतः । अवैशेष्य । तस्य ब्रह्मणोऽविशेषत्वं अत इति योज्यम् । ताद्दशविशेषाभावादित्यर्थः । "नासौ सूक्ष्मो न स्थूल" इत्यादेः सर्वत्रैकरूपत्वादिति भावः ॥ तस्य सर्वथा अव्यक्तत्वे किं भक्त्यादिनेत्यत आह । तंत्र : कर्मणीति कर्मकारकमुच्यते । न क्रिया । तदिति सत्रम्यंततयाऽनुवर्तते । कर्मणि कर्मकारके विषयभूते तस्मिन् ब्रह्मण्यभ्यासात् । श्रवणादेरिति योग्यताऽन्वेति ब्रह्म- विषयकश्रवणादेः पौनःपुन्येन प्रकाशश्च तदपरोक्षज्ञानं च भवतीत्यर्थः । "द्रष्टव्यः श्रोतव्य" इत्यादेरिति भावः । कर्मणीत्युक्तिरान्वाच्यस्य शास्त्राविषयत्वान्न श्रवणादीति न शंक्यम् । "ईक्षति" नये वाच्यत्वोक्त्या विषयत्वसाधनादिति तन्न्यायस्मारणार्थां । स्मारणं चात्राव्यक्तत्वोक्त्याऽविषयत्वशंकोत्थानादिंत्युक्तं तत्वप्रदीपे ॥ कथमव्यक्तस्य साधनशतेनापि प्रकाश इत्यत आह ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ अपि संराधने प्रत्यक्षानुमानाभ्याम् ॐ ॥ २४ ॥
@@ -90,6 +109,15 @@ title = "१४ अव्यक्ताधिकरणम्"
 ‘न तमाराधयित्वाऽपि कश्चिद्व्यक्तीकरिष्यति ।
 
 नित्याव्यक्तो यतो देवः परमात्मा सनातन’ इति ब्रह्मवैवर्ते ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**However intensely devout the worship may be, (Brahman remains but non-manifest), as apparent (to the wise) and inferred (by others).**
+
+Even when He is worshipped with intense devotion and sought to be propitiated, Brahman remains only non-manifest. He is understood to be such by direct perception by the wise; and by other people, by means of inference from its characteristic of being most subtle. This is said in the Brahma Vaivarta: "No one could make it manifest (reveal itself) even by intensely devout worship; for (He) the blessed and eternal Lord of all, is eternally non-manifest."
+
+Brahman in His eternal and subtle form remains but non-manifest for ever; however He may assume some manifest (visible) form and become cognisable; just as fire, etc., (water and earth) invisible in their undeveloped or unevolved state are perceptible in their phenomenal forms, so, the same (may be said of Brahman). But this supposition cannot be made, for,
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -133,6 +161,11 @@ title = "१४ अव्यक्ताधिकरणम्"
 
 ॐ प्रकाशवच्चावैशेष्यम् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+अपि भक्तिरहिताराधनेनापि न ब्रह्म व्यक्तीकर्तुं शक्यम् । कुतः संराधनेऽपि सम्पूजनेऽपि । अव्यक्तत्वस्य प्रत्यक्षानुमानाभ्यां ज्ञानिप्रत्यक्षसूक्ष्मत्यहेतुकानुमानाभ्यां सिद्धत्वादित्यर्थः ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 नित्याव्यक्तेन रूपेण तथैव तिष्ठति । व्यक्तं किञ्चिद्रूपं गृहीत्वा दृश्यते । यथाऽग्न्या-दयस्तन्मात्रारूपेणाऽदृश्या अपि स्थूलरूपेण दृश्यन्त एवमिति चेन्न ।
@@ -150,6 +183,15 @@ title = "१४ अव्यक्ताधिकरणम्"
 ‘अव्यक्तव्यक्तभावौ च न क्वचित्परमेश्वरे ।
 
 सर्वत्राव्यक्तरूपोऽयं यत एव जनार्दन’ इति कौर्मे ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**And as there is in the case of light (fire, etc.), no difference exists (in the case of Brahman).**
+
+For there are no differences of forms as gross (developed) and subtle (undeveloped), as there are in the case of fire, etc., (water and earth). Accordingly the Mandavya Sruti says, "He is not the subtle (undeveloped), nor the gross (developed); far different indeed is He; therefore they call Him the Most High and absolutely different." It is said in the Gâruda also: "In the Supreme Lord the different states of being subtle and gross do not happen to be at any time or place; for the Lord who is not produced (not an effect), is identically the same in all the forms (manifest or non-manifest)"; also the Kurmapurana says, "In the Supreme Lord the change of states of being manifest and non-manifest (apparent and unapparent) never occurs. For this Lord who rescues the soul from birth is always of non-manifest essence."
+
+If Brahman is thus absolutely non-manifest or imperceptible, then of what avail are all the endeavours after His realisation? The Sutrakara answers this question (in the following aphorism).
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -195,6 +237,11 @@ title = "१४ अव्यक्ताधिकरणम्"
 
 ॐ प्रकाशश्च कर्मण्यभ्यासात् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+चो नञर्थः । प्रकाशवत् यथाग्नेः स्थूलसूक्ष्माभ्यां व्यक्तत्वाव्यक्तत्वे । तथा ब्रह्म न किन्तु स्वतोऽव्यक्तमेव । कुतः यतः अवैशेष्यं ब्रह्मणि स्थूलसूक्ष्मत्वविशेषो नास्ति । अत इत्यर्थः ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 तर्हि किं यत्नेनेत्यत आह—
@@ -202,6 +249,15 @@ title = "१४ अव्यक्ताधिकरणम्"
 ॥ ॐ प्रकाशश्च कर्मण्यभ्यासात् ॐ ॥ २६ ॥
 
 विषयभूते तस्मिन्नेव श्रवणाद्यभ्यासात्प्रकाशश्च भवति । ‘आत्मा वा ओ द्रष्टव्यः श्रोतव्यो मन्तव्यो निदिध्यासितव्य’ (बृ.उ.४-४-५) इति श्रुतेः ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**And there is light (possibility of perception dawning upon the soul) according as the practice of devotion, etc., is intense (towards the object Brahman).**
+
+Of Him who is the object of enquiry and devotion, direct vision too results from the constant and intense practice of study, etc., for the Sruti says, "Verily Atman is to be seen, (and for that purpose), He is to be heard, to be thought and to be deeply contemplated" (Bri. IV. 4.5).
+
+How then is it possible that he who is never manifest reveals Himself? This query is answered in the following.
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -240,3 +296,67 @@ title = "१४ अव्यक्ताधिकरणम्"
 कर्मणि ब्रह्मविषये कृतादभ्यासात् पुनः पुनः कृतश्रवणादेः सकाशात्प्रकाशश्चापरोक्षज्ञानं भवतीत्यर्थः ।
 
 [Load More](javaऽcriptःvoid(0))
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+प्रकाशश्च अपरोक्षज्ञानञ्च । कर्मणि विषयभूते ब्रह्मणि । अभ्यासात् श्रवणादेरावर्तनात् । भवीत्यर्थः ।
+</details>
+
+## ॐ अतोऽनन्तेन तथा हि लिङ्गम् ॐ
+
+## **सूत्रभाष्यम्**
+
+॥ ॐ अतोऽनन्तेन तथा हि लिङ्गम् ॐ॥ २७॥
+
+उभयत्र प्रमाणभावात् तत्प्रसादादेव प्रकाशो भवति । ‘तस्याभिध्यानात् योजनात् तत्त्वभावात् भूयश्चान्ते विश्वमायानिवृत्तिः' इति लिङ्गात् ।   
+युज्यते च तस्यानन्तशक्तित्वात् ।   
+‘नित्याव्यक्तोपि भगवानीक्ष्यते निजशक्तितः । तमृते परमात्मानं कः पश्येतामितं प्रभुम् ।।' इति नारायणाध्यात्मे ।।27।।  
+।। इति अव्यक्ताधिकरणम् ।।14।।  
+स्वरूपेणानन्दादिना कथमानन्दित्वादिरित्यत उच्यते-
+
+<details><summary>Subba Rau (English)</summary>
+
+**Hence (from authority as to the Lord's being non-manifest and becoming manifest) the revelation is possible through the grace of the Lord of boundless powers; for scripture also conveys an indication to that effect.**
+
+As there are authorities to support both the statements of being non-manifest and becoming manifest, the light revealing Him comes only through His grace, not by the influence of the means adopted by the individual. This is understood from the characteristic attributes indicated by the Sruti: "Through the gracious will of the Lord whose grace is obtained, by devoting the mind to Him and constantly contemplating Him in the true light, the mundane bondage which had no beginning wholly melts away at the end" (Sv. I. 10). Further this is possible (reasonable) since the Lord is of boundless powers. The same is stated in the Nârâyaṇâdhyâtma: "Though the glorious Lord is eternally non-manifest, still in virtue of His own powers, He reveals Himself to the vision (of the eligible); but for the grace of the Supreme Lord, who could see Him, the immeasurable and almighty Being?"
+
+If Brahman essentially consists of bliss, knowledge, etc., how can He be called also the blissful, wise, etc.? To solve this difficulty the following is stated.
+</details>
+
+<details><summary>त्रिविक्रमपण्डिताचार्यः (तत्त्वप्रदीपः)</summary>
+
+अतोऽनन्तेन तथाहि लिङ्गम् ॥
+
+उभयत्र प्रमाणभावात्तत्प्रसादादेव प्रकाशो भवति ।
+तस्याभिध्यानाद्योजनात्तत्त्वभावाद्भूयश्चान्ते विश्वमायानिवृत्तिरिति लिङ्गात् ॥
+
+युज्यते च तस्यानन्तशक्तित्वात् ।
+नित्याव्यक्तोऽपि भगवानीक्ष्यते निजशक्तितः।
+तमृते परमात्मानं कः पश्येतामितं प्रभुमिति च नारायणाध्यात्मे ॥
+
+॥ इत्यव्यक्ताधिकरणम् ॥ १४ ॥
+
+अथ जीवो ज्ञानयोग्योऽपि श्रवणादिमानपि न स्वशक्त्या भगवन्तं पश्यति । किन्तु तत्प्रसादादेवेति वक्तुं तस्य स्वभावविशेषमाह । तदव्यक्तमाहहि ॥ यथा प्रकाशदेशादिसामर्थ्यात्पदार्थानामभिव्यक्तिर्न तथा ब्रह्मणोऽभिव्यक्तिः प्रकाशरूपस्यापि स्वतः॥छ॥
+
+स्वतोऽव्यक्तमप्याराधनेन व्यक्तं करिष्यतीत्यत आह - अपि संराधनेप्रत्यक्षानुमानाभ्याम् ॥ आराधनेऽप्यव्यक्तमेव न व्यक्तं क्रियते। तदाऽपि ज्ञानिनामव्यक्तत्वेन स्थितेर्दृश्यमानत्वात् । नह्याराधितवन्तोऽपि ज्ञानिनो व्यक्तत्वमापादयन्ति । सूक्ष्मा अपि परमाण्वादयो १ न स्पष्टा भवन्ति। किं पुनरत्यन्तसूक्ष्मं तद्ब्रह्मेत्यनुमानम् ॥ ॥ छ ॥
+
+प्रकाशवच्चावैशेष्यम् । अग्न्यादीनां भिन्नावयवोपचयापचयकृत एव स्थूलसूक्ष्मादिव्यवहारः । अग्न्यादिष्वपि सूक्ष्मं रूपं केषाञ्चिन्महतामेव स्पष्टं प्रकाशते । अत्यन्तसूक्ष्मत्वात् ब्रह्म परममित्युच्यते । ’’ सर्वतः प्रकृतिः सूक्ष्मा प्रकृतेः परमेश्वर ’’ इति श्रुतेः १ प्रकृतिवच्च नास्य सूक्ष्मत्वं नैव चाग्न्यादिवदिति चकारार्थः । जनिमतां तु जननात्पूर्वं सूक्ष्मं रूपमूर्ध्वं स्थूलमिति विभागो युक्तः । स नैवास्मिन्निति २ ’’ सर्वरूपेष्वजो यत ’’ इत्युक्तम्॥छ॥
+
+यद्येवं स्वतोऽव्यक्तं परतोऽप्यव्यक्तं रूपान्तरेऽप्यव्यक्तमेव । तर्हि तदृर्शनार्थं श्रवणादिना यत्नेन किं स्यादित्यत आह -- प्रकाशश्च कर्मण्यभ्यासात् ॥ निराकृतेऽप्यशब्दत्वे तदव्यक्तमित्युक्त्या कस्यचिदविषयत्वाशङ्का स्यादिति विषयभूते तस्मिन्नेवेत्युक्तम् । तद्विषयाण्येव श्रवणादीन्यभ्यसनीयानीत्यभिप्रायः । नह्यत्रावाच्यत्वमज्ञेयत्वं चाभिमतम् । अत एव श्रुतिरव्यक्तमित्युक्त्वा ’’ यञ्ज्ञात्वामुच्यते जन्तुरि ’’ त्याह ॥
+
+अतोऽनन्तेन तथाहि लिङ्गम् ॥ अव्यक्तोऽपि प्रकाशते प्रसन्नः सन् । तादृशक्तिमत्त्वात् । नचाव्यक्तं प्रकाशत इति विरुद्धम् । अव्यक्तं ज्ञात्वा मुच्यत इति श्रुतेरेव । ’’ नित्याव्यक्तोऽपि भगवानीक्ष्यते निजशक्तित ’’ इति स्मृतेश्च ॥ ॥ छ ॥
+
+इत्यव्यक्ताधिकरणम् स्वुरूपेणाऽनन्दादिना कथमानन्दित्वादिरित्यत्रोच्यते --
+</details>
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+अतः अव्यक्तत्वे प्रत्यक्षत्वे प्रमाणसद्भावात् । तदन्यथाऽनुपपत्त्या । अनन्तेन अपरिच्छिन्नेन ब्रह्मणा । तत्प्रसादेनाव्यक्तस्यापरोक्ष्यं भवतीति ज्ञायते । न केवलमनुपपत्तिमात्रात् किं तर्हि । हि यस्मात् । तथा लिङ्गं तस्याभिध्यानादित्युक्तमीशप्रसादस्य बन्धनिवृत्तिहेतुत्वरपम् । प्रसादस्य दर्शनहेतुत्वज्ञापकमस्ति तस्मादित्यर्थः ।
+
+॥ १४ ॥ अहिकुण्डलाधिकरम् ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : प्रकाश इत्यस्ति । "अत" इति "आह ही" ति "प्रकाशश्च"एत्यत्र चाभिप्रेतश्रुतिद्वयं परामृश्यते । अव्यक्तत्वे प्रत्यक्षत्वे च प्रमाणसत्वादित्यर्थः । अनंतेनाऽपरिच्छिन्नशक्तिकेनेशेन । तत्प्रसादेनेति यावत् । अतोऽव्यक्तस्यापि प्रकाशो भवतीति ज्ञायत इति योज्यम् । अन्यथा श्रुतिद्वयायोगादिति भावः । बलवत्युक्त्या चैवमित्युक्तम् । तथा हि लिंगमिति । तथेति समुच्चये । हि हेतौ । "तत्याभिध्यानादि" त्यादिश्रुतयुक्तमीशप्रसादसाध्यबंधनिवृत्तिरूपं लिंगं च प्रसादहेतुप्रकाशज्ञापकं हि यस्मादस्ति तस्मादेतत् ज्ञायत इत्यर्थः । प्रकाशस्य प्रसादसाध्यत्वादिति भावः । तेनेति वाच्येऽनंतेनेत्युक्तिरव्यक्तस्य प्रसादेनापि कथं प्रकाश इति न शंक्यम् । तस्यानंतशक्तित्वादिति द्योतयितुम् । तंत्र : अत्र ईशस्य गुणित्वं गुणत्वं साध्यते । उभयस्य गुणित्वस्य गुणात्मकत्वस्य च "आनंदं ब्रह्मणः" "एष परमानंद" इत्यादौ व्यपदेशात् गुणित्वं गुणत्वं चेत्यर्थः । श्रौतमपि कथमेतत् क्वाप्यद्देष्टरित्यत उक्तम् । अहीति । अहिश्च कुंडलं च तयोरिव । अहिकुंडलयोस्तादात्म्येऽपि विशेषशक्त्या कुंडलकुंडलिभावो यथा तथैवेति । यद्वा कर्मधारयतत्पुरुषौ । अहिरूपं कुंडलं अहेः कुंडलं यथा तथेति । कोऽर्थः । अद्यात्मकमपि कुंडलं यथा तद्धर्मस्तथाऽऽनंदादिधर्मा अपीत्यर्थः । अहिना कुंडलस्य भेदाभेदत्वेपि मंदानामभेदे बुद्धिमवतारयितुमिदम् । "यथा पृथिव्यामोषधयः संभवंती" तिवदित्युक्तं सुधायाम् । भष्ये च तुशब्दः श्रुत्येकगम्यत्वरूपविशेषार्थः तेन नेशो गुणवान् गुणात्मकत्वादित्यादियुक्तिविरोधो न शंक्यः ॥ दृष्टांतांततरेणैतदाह ।
+</details>

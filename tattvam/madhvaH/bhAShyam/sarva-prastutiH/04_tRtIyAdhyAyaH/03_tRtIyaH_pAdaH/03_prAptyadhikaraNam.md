@@ -15,6 +15,13 @@ title = "०३ प्राप्त्यधिकरणम्"
 
 अन्यैर्यथाक्रमं चैव मानुषैः कैश्चिदेव तु’इति भविष्यत्पर्वणि ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**And (both the views) are justifiable according as (eligibility and the power of comprehension) exist.**
+
+It is consistent to make the statement that all the qualities are to be comprehended in one mental act or that they are not to be comprehended, according as eligibility or capability (of the souls) differs. The following is said in the Bhavishyatparvan: "By Brahma the four-faced, the Supreme Lord is to be meditated on with the complete comprehension of all the qualities; by the other gods, etc., only to the appropriate extent according to their capability; but by men only with the comprehension of a few qualities."
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 उपसंहारः कर्तव्य इत्युक्तम् । न वा सर्वगुणोपसंहार इति चोक्तम् । तक्तथमित्यत आह–प्राप्तेश्च समञ्जसम् ॥ ब्रह्मणः सर्वगुणोपसंहारयोग्यता । ततः क्रमेण न्यूनोपसंहारो देवपित्रादिषु । मानुषेष्वल्पोपसंहारयोग्यता ।
@@ -69,3 +76,11 @@ title = "०३ प्राप्त्यधिकरणम्"
 उक्तबाधेति ॥ पूर्वाधिकरणोक्तस्योभयोरपि कर्तव्यत्वस्य बाधेत्यर्थः । प्रतिपादनम् उक्तरीत्या-विरोधः ॥ अन्योन्यनियमेनेति ॥ नियामकेत्यर्थः ॥ ॐ प्राप्तेश्च समञ्जसं ॐ ॥ न केवल-मुक्तरीत्योपसंहारानुपसंहारयोः कर्तव्यत्वमपि तु तद्द्वयं समञ्जसं च युक्तं, कुतः प्राप्तेर् योग्यताया व्यवस्थितत्वादित्यर्थः ॥ यस्येति ॥ यस्योपासकस्योपासनासमये स्वभुजवद्यावन्तोभ गवतो गुणाः स्पष्टं युगपत्प्रतिभासन्ते स तावत एव गुणान् ध्यायेदिति सम्बन्धः ॥ एतदेवेति ॥ योग्यताविशेषादित्यनेनोक्तमेवेत्यर्थः । कैश्चिदित्यस्यानिर्दिष्टयत्किञ्चिद्गुणपरत्वप्रतीतिनिरासायाह ॥ आनन्दादीति ॥ यस्य यावद्गुणाः स्पष्टमित्युक्तयुगपत्प्रतीतियोग्यताविशेषो नात्र चतुर्मुख-सम्बन्धित्वेनोच्यत इत्यत आह ॥ युगपदिति ॥ ‘युगपद्ब्रह्मणः सर्वे भासन्ते हि गुणा हरेः । तदन्येषां यथायोग्यम्’इति श्रुतेरिति भावः ।
 
 ॥ इति प्राप्त्यधिकरणम् ॥ ३ ॥
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+उपसंहारानुपसंहारयोः कर्तव्यत्वम् । समञ्जसं युक्तम् । कुतः प्राप्तेः तत्तद्योग्यपुरुषभेदेन तयोः व्यवस्थितत्वादविरोधप्राप्तेश्चेत्यर्थः ।
+
+॥ ४ ॥ सर्वाभेदाधिकरणम् ॥
+</details>
+

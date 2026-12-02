@@ -35,6 +35,17 @@ title = "०३ असम्भवाधिकरणम्"
 
 ॥ इति असम्भवाधिकरणम् ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**But there is no origination of that which IS (i.e., of Vishnu), on account of its impossibility.**
+
+"Non-Being (Asat) indeed was in the beginning of this (world); from it indeed sprang (Sat) Being" (Tait II. 7). "From Non-Being sprang Being." (Rv. X. 72. 2). From such texts if it be said that Being (Entity) also has an origin, it is denied. Being or Sat (a positive entity) has no origin at all (cannot at all be created). By the particle 'But,' the Sutrakara declares the inapplicability of the principle instituted in the previous Adhikaranas, (i.e., the origination in part and non-origination in part should not be predicated of Sat or an eternal existence).
+
+For Sat (Being) does not originate from Asat (Non-Being) ; for such (a case) has not been in the range of observation and therefore it is impossible.
+
+"That indeed they call Brahman which is perfect and makes other things perfect. That (Brahman) indeed they call (Asat) Non-Being, because no body can undo it. That they call the Supreme (perfect), because it is perceived (by the wise) to be the Most High." From this text, it is clear the word Non-Being (Asat) denotes Brahman. Accordingly the Paingins' Sruti says, "In the text, 'In the beginning (of creation) of the gods, from Asat sprang Sat,' Brahman is indeed the Non-Being ; the Being is Prana (breath), which Prana they call the Great, the Enduring, the Powerful, the Strong." The following is from the Bhagavata, "O brilliant Lord, Thou art provident, absolutely unborn ; still thou hast introduced Thy essence into Sakti (Lakshmi), who is (also) unborn, the source of qualities, actions, etc. ; from her we, Sat (Prana) and others have issued ; the purpose for which we are made, how could we accomplish for Thee ?" Also Sruti has, "The Lord who is unborn becomes many." (T. A. III. 13). Padmapurana says, "The birth of Hari consists in His revealing Himself ; under no circumstances, it is modification, (embodiment in gross matter) ; in the case of the intelligent soul, the non-intelligent Prakriti (matter), Time, Mahat, etc., birth is by degrees undergoing change, (i.e., to be in an embodied state). And this state is (a condition forming) a necessary and distinguishing attribute of the intelligent soul, for it is said that change or modification is also to be in a particular state of dependency. And the Bhâgavata Tantra has the following: "The glorious Lord though of immutable essence, makes everything (the world) which is the effect of change; because He is the Almighty, and His powers are immutable; further the powers of the Lord are not at all distinct from the Lord's Self, and identical as they are, they are (still spoken of as distinct ones, as will, etc., (for the sake of extending our knowledge).
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 असम्भाव्यमानोत्पत्तिकयोर्वियत्पवनयोः कथञ्चिदुत्पत्तावुक्तायामत्यन्तासम्भाव्यामपि ब्रह्मण उत्पत्तिं प्रत्यतिशङ्कामुन्मूलयितुमयमारम्भः । असम्भवस्तु सतोऽनुपपत्तेः । अनुत्पत्तिरेव परब्रह्मणः । न भागोत्पत्तिरपि । नापि पराधीनविशेषः । अतो नात्र पूर्वोक्तव्यवस्था । न ह्यसतः सदुत्पद्यते । अदृष्टत्वात् प्रमाणतस्तदुत्पत्तेः । बृहति वर्धते । नित्यवृद्धस्याप्ययं व्यपदेश आत्माऽस्तीतिवत् ।

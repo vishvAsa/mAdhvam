@@ -17,6 +17,13 @@ title = "३९ विकल्पाधिकरणम्"
 
 उपास्यते यथायोगं न वा फलविभेदत’ इति (च) ब्रह्मतर्के ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**There is a choice as to meditating on other forms of Brahman with reference to special purposes.**
+
+After the meditation for which an individual is eligible, the meditation with reference to particular objects of some one form of Brahman may be optionally made. This is said in the Brahma Tarka : "For the sake of release the meditation to which one is fitted is indeed to be first practised, and then for the sake of getting rid of (the present) evils, etc., Nrisimha and other manifestations of Brahman are contemplated by the devotees according to their fitness ; others do not resort to this meditation at all as their purpose differs or as they have no such purpose, (i.e., either because they have no evils to rid, or they think this may interfere with their chief meditation, or they may have everything accomplished by the chief meditation).
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 स्वयोग्यरूपं यथोक्तकालमुपास्य पश्चात्सामान्यस्य वैष्णवत्वेन समानतया वर्तमानस्य कस्य-चिद्रूपस्योपासनं विकल्पेन भवति कर्तव्यं न वेति । न स्वयोग्यं यथोक्तकालमनुपास्य ।
@@ -85,3 +92,11 @@ title = "३९ विकल्पाधिकरणम्"
 ॐ विकल्पो विशिष्टफलत्वात् ॐ ॥ अबिम्बोपासनस्य विकल्पो विविधकल्पोऽनियम इति यावत् । कुतः विशिष्टफलत्वाद् विलक्षणफलकत्वादित्यर्थः ॥ उक्तदोषद्वयेति ॥ उक्तहेतुद्वयेन क्रमेण विघ्नकारित्वमुमुक्ष्वतत्वयोर्निरासादिति भावः । नृसिंहादितोऽन्यदिति भ्रमं निवारयति ॥ नृसिंहादिकमिति ॥ तथा च योग्योपासनादन्यनृसिंहादिकमित्यन्वय इति भावः ।
 
 ॥ इति विकल्पाधिकरणम् ॥ ३९ ॥
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+विकल्पः स्वस्वमोक्षसाधनान्यनृसिंहाद्युपासनं कार्यं न वेति द्विविधः प्रकारः स्यात् । कुतः विशिष्यफलत्वात् तथोपासनस्य दुरितनिवृत्तिरूपफलविशेषमपेक्ष्य कर्तव्यत्वने तदनुसारेण विकल्पस्यैव युक्तत्वादित्यर्थः ।
+
+॥ ४० ॥ काम्याधिकरणम् ॥
+</details>
+

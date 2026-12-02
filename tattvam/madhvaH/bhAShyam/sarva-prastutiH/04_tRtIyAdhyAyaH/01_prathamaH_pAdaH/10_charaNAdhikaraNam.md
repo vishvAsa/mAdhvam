@@ -17,6 +17,13 @@ title = "१० चरणाधिकरणम्"
 
 स्मृतेरिति चेन्न । यज्ञाद्युपलक्षणार्था चरणादिश्रुतिरिति कार्ष्णाजिनिर्मन्यते ।
 
+<details><summary>Subba Rau (English)</summary>
+
+**From the Sruti referring to 'conduct' should it be said (that the going and coming back) result from the conduct (but not from the sacrificial acts); this is denied; for Karshnajini thinks that 'conduct' is meant to imply them (sacrificial acts as well).**
+
+"Among them (who perform Karma) those whose conduct here has been good are born among good (desirable) classes of beings; those whose conduct is bad (not pious) are born as detestable (low) creatures." (Ch. V. 10.7). From this Sruti, it may be supposed that going and coming back are only the result of conduct, but not of sacrificial and other sacred duties, (but not the result accruing to the sacrificer). Moreover, the Smriti says, "That is described as conduct (pious) which being observed as part of a main act adds to its purity and holiness, and that which is considered (unrighteous) conduct is the cause of defilement; thus both are generally denominated conduct." But this objection is not valid; for the sage Karshnajini considers that Scripture making mention of conduct is meant to imply and include sacrifices and other sacred acts as well.
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 न यज्ञादिकृतो यज्ञादिफलं गमनागमनम् । चरणशब्दस्य यज्ञाद्यतिरिक्तविषयत्वात् । तत्र प्रमाणमाह– आचार इत्यादि पूर्ववादी ॥ उत्तरभाष्यस्यायमर्थः । यज्ञादिपुण्योपलक्षणार्था रमणीयचरणश्रुतिः । पापोपलक्षणार्था कपूयचरणश्रुतिः ।
@@ -83,11 +90,27 @@ title = "१० चरणाधिकरणम्"
 
 ॐ आनर्थक्यमिति चेन्न तदपेक्षत्वात् ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+गतागतं न यज्ञादेर्भवति । किन्तु चरणात् यज्ञाङ्गभूताचारादेव । चरणाचार इति श्रुतेरिति चेन्न । कुतः यतः श्रुतिः तदुपलीणार्थाजहत्स्वार्थलक्षणया यज्ञाचारोभयप्रतिपादिकेति कार्ष्णाजिनिराचार्यो मन्यते । अत इत्यर्थः ।
+
+॥ ११ ॥ आनर्थक्यमिति चेन्न तदपेक्षत्वात् ॐ ॥
+
+उपलक्षणार्थत्वे चरणशब्दस्यानर्थक्यम् । कुतः रमणीयकपूयपदाभ्यामेव कर्मोपलक्षणसम्भवादिति चेन्न । कुतः तदपेक्षत्वात् तस्य साध्वसाधुयज्ञादित्त्वस्य तदपेक्षत्वात् आचारादिसापेक्षत्वात् । तथा च तद्बोधार्थं तत्पदसार्थक्यं सम्भवतीत्यर्थः ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॐ आनर्थक्यमिति चेन्न तदपेक्षत्वात् ॐ ॥ ११ ॥
 
 तर्हि रमणीयाः कपूया इत्येव स्यात् । चरणशब्दस्यानर्थक्यमिति चेन्न । चरणापेक्ष-त्वाद्रमणीयत्वादेस्तज्ज्ञापनार्थत्वेनोपपत्तेः ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**If it be objected that the word 'conduct' would then be purposeless, we reply it is not; for the quality of the sacrificial acts depends on that (conduct).**
+
+If according to Karshnajini the word 'conduct' be understood to imply sacrificial and other duties also, then it would be sufficient to have the words 'good' and 'bad' in the Scriptural text and the word 'conduct' would be useless. Thus an objection may be taken; but this is not valid. As 'conduct' is indispensable for the acts to be called 'good' etc., the word 'conduct' is felt necessary to intimate the same.
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -124,3 +147,41 @@ title = "१० चरणाधिकरणम्"
     
 
 [Load More](javaऽcriptःvoid(0))
+
+## ॐ सुकृतदुष्कृते एवेति तु बादरिः ॐ
+
+## **सूत्रभाष्यम्**
+
+॥ ॐ सुकृतदुष्कृते एवेति तु बादरिः ॐ॥ १२॥
+
+‘धर्मं चरत माधर्मम्' इत्यादिप्रयोगात् सुकृतदुष्कृते एव चरणशब्दोक्तम् इति बादरिर्मन्यते । तुशब्दात् स्वसिद्धान्तोपि स एवेति सूचयति ।   
+‘तुशब्दस्तु विशेषे स्यात् स्वसिद्धान्तेवधारणे' इति च नाममहोदधौ ।।12।।  
+इति चरणाधिकरणम् ।।10।।  
+पुण्यकृतामेव गमनागमने नेतरेषामित्यत आह-
+
+<details><summary>Subba Rau (English)</summary>
+
+**But Badari thinks that only righteous and unrighteous deeds are meant by the word 'conduct.'**
+
+According to the usage in such statements as, "Do what is right; not what is wrong," Badari thinks that the righteous and the unrighteous acts, are meant by the word 'conduct.' By the word 'but,' the Sutrakara indicates that this is his conclusion too. "The particle 'Tu' (but) is used to intimate speciality, one's own conclusion, and to add emphasis" (Namamahodadhi).
+
+It may appear that this going and coming back are the lot of only those that perform meritorious works, (but) not of others. Hence the Sutrakara says:
+</details>
+
+<details><summary>त्रिविक्रमपण्डिताचार्यः (तत्त्वप्रदीपः)</summary>
+
+सुकृतदुष्कृते एवेति तु बादरिः ॥
+
+धर्मं चरत माऽधर्ममित्यादिप्रयोगात्सुकृतदुष्कृते एव चरणशब्दोक्ते इति बादरिर्मन्यते । पा.१]तत्त्वदीपीकासहितम् तुशब्दात्स्वसिद्धान्तोऽपि स एवेति सूचयति । तु शब्दस्तु विशेषे स्यात्स्वसिद्धान्तेऽवधारण इति च नाममहोदधौ ॥
+
+॥ इति चरणाधिकरणम् ॥ १० ॥
+
+पुण्यकृतामेव गमनागमने नेतरेषामित्यत आह--
+</details>
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+सुकृथदुष्कृते साध्यसाधुकर्मणी एव श्रुतिस्थचरणशब्दवाच्ये न तु तदङ्गाचरणमिति बादरिराचार्यो मन्त इत्यर्थः । तुशब्दात् स्वशब्दात् स्वसिद्धान्तोऽपि स एव इति सूचयति ।
+
+॥ ११ ॥ अनिष्याधिकरणम् ॥
+</details>

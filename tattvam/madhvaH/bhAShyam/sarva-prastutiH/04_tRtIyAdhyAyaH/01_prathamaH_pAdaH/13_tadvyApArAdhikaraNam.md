@@ -19,6 +19,15 @@ title = "१३ तद्व्यापाराधिकरणम्"
 
 नासौ नीचोच्चतां याति पश्यत्येव प्रभुत्वतः’ इति भागवततन्त्रे ।
 
+<details><summary>Subba Rau (English)</summary>
+
+**And because even there everything proceeds under His guiding power, there is no contradiction.**
+
+By the particle 'and' is intimated that the Lord does His work even in hell untouched by anything undesirable. (And) the contradiction ceases to be, as may be, seen from the Pautrayana Sruti, "He is in heaven ; He is on the earth, He is in hell; He is in the Blinding Darkness ; He dwells everywhere as the sole master of all activity. But the Lord is not subject to the experience of pain or misery; for He is all-powerful, He sees everything and causes everything to be done; and (even) he who knows this is exempt from the experience of misery." It is also said in the Bhagavata Tantra. "The Lord, though present in hell, cannot be said to experience the sufferings ; for the suffering or experience is said to consist in the notion of being exalted or depressed ; and the Lord is not subject to such exaltation or depression of notions; but as the ruler of all He only sees them (is only their witness)."
+
+"Now by neither of these two paths all these inferior souls of mixed character go. They are beings that frequently go and return; and they have a third place where they are frequently born and dead" (Ch. V. 10.8.). From this Sruti it appears that the beings are independent in the matter of passage. Here the Sutrakara says :
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 दुर्गतिभेदः प्राधान्येनोदितः । यदि तत्रस्थ ईश्वरो दुःखं भोजयति स्वयं कथं तदस्पर्शी स्यात् । दुःखस्पर्श ईश्वरत्वमेव न स्यात् । अभोजकत्वे ‘सर्वं रमयति सर्वं न रमयति’ इत्यादिश्रुतिविरोधश्च । यो जनो रमते तं सर्वं रमयति यो न रमते तं सर्वं न रमयतीत्यर्थः । एवमाशङ्कायामाह– ‘ॐ तत्रापि च तद्व्यापारादविरोधः ॐ ॥ प्रवर्तनव्यापाराददुःखानुभवाच्च न विरोधः । स्वातन्त्र्यादेव ।
@@ -74,3 +83,11 @@ title = "१३ तद्व्यापाराधिकरणम्"
 उभयविधस्थानेति ॥ निर्दुःखं स्वर्गादिकं सदुःखं भूम्यादिकमित्यर्थः । ननु ‘ॐ सम्भोगप्राप्तिरिति चेन्न वैशेष्याद्’ इति सूत्रेण सार्वज्ञादिसामर्थ्यविशेषवत्वेन जीवसहावस्थितावपि न जीवसमानभोगप्राप्तिरित्युक्तत्वात्कथमियं शङ्केत्याशङ्क्य निषेधति ॥ न च वैशेष्येति ॥ सार्वज्ञाभावप्रसङ्गादिति ॥ तथा च सार्वज्ञादिसामर्थ्यवैशेष्ययुक्तिरेवासिद्धेति भावः । ननु साधूनेव रमयति नासाधून् असाधूनेवारमयति न साधूनतः कथं सर्वं रमयति सर्वं न रमयतीत्युक्तमित्यत आह ॥ योग्यं सर्वमिति ॥ ॐ तत्रापि च तद्व्यापारादविरोधः ॐ ॥ तत्रापि च नरकेऽपि च दुःखाभोगेनैव तद्व्यापारात्तस्य हरेः प्रेरणाख्यव्यापारादविरोधः हरेर्दुःखभोगप्रसङ्गेन वा सर्वं रमयतीति श्रुत्या वा न विरोध इत्यर्थः ।
 
 ॥ इति तद्व्यापाराधिकरणम् ॥ १३ ॥
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+चशब्दो दुःखानुभवं विनैवेत्यर्थसूचकः । तथा च तत्रापि नरकेऽपि । तद्वयापारात् दुःखानुभवं विनैव तस्येश्वरस्य प्रेरणाख्यव्यापारसत्वादविरोधः । ईश्वरस्य नरके स्थित्वा तत्स्थजीवानियन्तृत्वे "सर्वं’ इति श्रुतिविरोधः । तन्नियन्तृत्वे दुःखभोक्तृत्वमित्युभयविधविरोधो नेत्यर्थः ।
+
+॥ १४ ॥ विद्याधिकरणम् ॥
+</details>
+

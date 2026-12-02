@@ -11,6 +11,13 @@ title = "१२ समानाधिकरणम्"
 
 अपूर्वत्वेऽपि समानानामेवोपसंहारः । न तु त्रिविक्रमत्वादीनां कादाचित्कानां पृथक्त्वेन । नित्यविक्रान्त्यादिष्वन्तर्भावात् ॥
 
+<details><summary>Subba Rau (English)</summary>
+
+**Still, the comprehension (in the case of some) must be only of general attributes, the special not being different from, (being implied by, them).**
+
+Even among the extraordinary attributes, the comprehension must take place only of the general attributes but not of the occasional attributes separately such as 'being three-footed'; for they are implied and included in the general attributes of the eternal prowess, etc., (of the Lord).
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 सर्वानुपसंहारप्रमाणं सर्वोपसंहारार्थं चोक्तम् । योजनाभेदेन बह्वर्थत्वाद्वेदवाक्यानां ब्रह्मादि-षूत्तमाधिकारिषु तात्पर्याधिक्याच्च गुणानामुपास्तावित्थम्भावश्चोक्तः । इदनीमवान्तरोपसंहारप्रकारं दर्शयति ॥ समान एवञ्चाभेदात् ॥ अलौकिकत्वविषयस्य सर्वत्रानुचिन्तनीयत्वज्ञापनार्थमपूर्वत्वेऽ-पीत्युपरि चानुवर्णयति । समानानामेवोपसंहारो न तु क्रियासु विशेषोपसंहारः । नित्यक्रियास्वेव विशेषाणां कादाचित्कानामन्तर्भाव्योपास्तिसम्भवात् । अधिकारिविशेषश्चात्र विवेचनीयः ।
@@ -78,3 +85,44 @@ title = "१२ समानाधिकरणम्"
 
 
 [Load More](javaऽcriptःvoid(0))
+
+## ॐ संबन्धादेवमन्यत्रापि ॐ
+
+## **सूत्रभाष्यम्**
+
+॥ ॐ संबन्धादेवमन्यत्रापि ॐ॥ २१॥
+
+परमात्मसम्बन्धित्वेन नित्यत्वात् त्रिविक्रमत्वादिष्वप्युपसंहार्यत्वं युज्यते ।   
+गुणास्त्रैविक्रमाद्याश्च संहर्तव्या न संशयः । विरिञ्चस्यैव नान्येषां स हि सर्वगुणाधिकः ।। इति बृहत्तन्त्रे ।।21।।  
+।। इति समानाधिकरणम् ।।12।।
+
+<details><summary>Subba Rau (English)</summary>
+
+**(But in the case of Brahma), the same (i.e., comprehension) even of the other attributes is admitted, on account of their being (eternally) connected (with Brahman), (in his comprehension).**
+
+Such qualities as 'being three-footed,' etc., being connected with the Supreme and hence being eternal are fit to be comprehended (in detail) during meditation (by Brahma, the four-faced). This is said in the Brihat Tantra also: "Doubtless the quality of 'being three-footed' and all others are to be comprehended only by Brahma; and others are not entitled to it; for he is the most exalted by his virtues of all the eligible."
+</details>
+
+<details><summary>त्रिविक्रमपण्डिताचार्यः (तत्त्वप्रदीपः)</summary>
+
+सम्बन्धादेवमन्यत्रापि ॥
+
+परमात्मसम्बन्धित्वेन नित्यत्वात् त्रिविक्रमत्वादिष्वप्युपसंहार्यत्वं युज्यते ॥
+
+गुणास्त्रैविक्रमाद्यश्च संहर्तव्या न संशयः ।
+विरिञ्चस्यैव नान्येषां स हि सर्वगुणाधिक इति हि बृहत्तन्त्रे ॥
+
+॥ इति समानाधिकरणम् ॥ १२ ॥
+</details>
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+हिरण्यगर्भस्य तु अन्यत्रापि त्रिविक्रमत्वादिक्रियाविशेषेऽपि । एवं सर्वदोपसंहारो युज्यते । कुतः सम्बन्धात् क्रियाणां ब्रह्मणा तादात्म्यरूपसम्बन्धेन नित्यत्वादित्यथर्ः । ॥
+
+॥ १३ ॥ नवाधिकरणम् ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : संबंधः तादात्म्यं । अन्यत्रापि त्रिविक्रमत्वादिक्रियाविशेषेऽपि एवं उपसंहारः कार्यः । संबंधादीशतादात्म्यात्तासां निःसत्त्वादिति भावः । नित्यत्वादिति वाच्ये एवमुक्तिस्तत्र युक्तिसूचनाय । तादात्म्यं च "गुणक्रियादयो भावाः स्वरूपं नान्यदिष्यत" इत्यादि वचनसिद्धम् । संबंधादियुक्तित्तादात्म्येपि विशेषांक्रियातद्वत्वं व्यक्त्यात्मना कादाचित्कत्वमित्यादि सूचयिमुम् । तंत्र : अत्र "आत्मशब्दाचे" इयुक्तानुपसंहारमानत्वमात्मशब्दस्य साध्यते । आत्मगृहीतिरित्यस्ति । अन्यदित्यतः सर्वगुणानामिति च । वा शब्दो व्यवस्थितविकल्पार्थः । न वा सर्वगुणानामात्मपदेन गृहीतिः । कुतः । विशेषात् । योग्यताविशेषादित्यर्थः । आत्म पदस्य सर्वगुणोक्तिशक्तावप्यधिकारिविशेषानुरोधेन तत्तद्योग्यबोधकत्वात्तेन यस्य यावंतो गुणा युगपद्वांति तेन तावंतो ध्येया इति नाऽव्यवस्थितिरिति भावः ॥ इत्यश्वेत्रमित्याह । तंत्र : "सर्वान् गुणान् आत्मशब्दो ब्रवीति ब्रह्मादीनां इतरेषां न चैवे" ति श्रुतिदर्शयति । न वा सर्वेषामात्मपदेन गृहीतिरित्यर्थः । न केवलं विशेषादित्युक्तैषोऽर्थः सिद्ध इति चार्थः ।
+</details>

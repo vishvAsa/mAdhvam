@@ -11,6 +11,13 @@ title = "०५ उभयलिङ्गाधिकरणम्"
 
 सर्वप्रकारेणोत्साहेऽपि ये ज्ञानयोग्यास्त एव ज्ञानं प्राप्नुवन्ति नान्ये । ‘य आत्माऽपहतपाप्मा विजरो विमृत्युर्विशोकोऽविजिघत्सोऽपिपासः सत्यकामः सत्यसङ्कल्पः सोऽन्वेष्टव्यः स विजिज्ञासितव्यः’(छां.उ.८-७-३) इति श्रुत्याऽऽचार्योपदेशसाम्येऽपि विरोचनो विपरीतज्ञान-मापेन्द्रः सम्यग्ज्ञानमित्युभयविधलिङ्गात् ।
 
+<details><summary>Subba Rau (English)</summary>
+
+**By all the means (that may be tried) they (the eligible) alone (obtain knowledge); but (not the ineligible); from indication of both as to both.**
+
+Whatever may be the effort made, only those that are eligible for knowledge obtain it, not others. For there is the indication of both, viz., the eligible Indra obtaining right knowledge and the ineligible Virochana obtaining wrong knowledge, though what was imparted by the preceptor was the same, which is contained in the Śruti, "He who is the sole Lord, absolutely sinless and as such free from old age, death, sorrow, pains, of hunger and thirst, whose wishes and thoughts are real, He is to be sought for and thoroughly enquired into" (Ch. VIII. 7.3).
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 अयोग्या अपि क्वापि तप आदिभिर्महोत्साहैः कथञ्चिज्ज्ञानमाप्नुयुः । योग्यताया एव हेतुत्वे महोत्साहवैयर्थ्यादित्यत आह– ॐ सर्वथाऽपि तु त एवोभयलिङ्गात् ॐ ॥ तपोगुरुशुश्रूषा-श्रवणादिभिरप्ययोग्या न ज्ञानमाप्नुवन्ति । तत्वजिज्ञासू हीन्द्रविरोचनौ द्वात्रिंशतं वर्षाणि प्रजापतौ ब्रह्मचर्यमूषतुः । तस्मादेवाऽचार्या‘द्य आत्मा’ इत्यादिश्रुत्यात्मकं समानमुपदेशं समानकालमेव प्रापतुः । तथाऽपि विरोचनो विपरीतज्ञानं सद्यः सम्प्राप्य प्रतस्थे । इन्द्रः सम्यग्ज्ञानमापेत्युभयत्रापि लिङ्गात् । अयोग्य उत्साहेनापि न ज्ञानं प्राप्नोति । तुशब्दाद्विपर्ययं प्राप्नोतीति च । अमृतार्थं प्रयतमान इव राहुः शिरश्च्छेदम् । योग्य उत्साहेन ज्ञानं प्राप्नोति, अमृतमिवामराः । योग्यतैव ज्ञानहेतुरिति न ब्रूमः । येनोत्साहवैयर्थ्यम् । योग्यस्य महोत्साह इत्येव ब्रूमः । पुनरपि चिरकालममरासुर-गुरुचरणपरिचर्यया हि विबुधपतिः परमविबोधमवाप । ‘वसापराणि द्वात्रिंशतं वर्षाणी’ इत्यादिनाऽसकृत्परिवास्य हि प्रजापतिरुपदेशमुपसञ्चहार ।
@@ -64,11 +71,23 @@ title = "०५ उभयलिङ्गाधिकरणम्"
 
 ॐ अनभिभवं च दर्शयति ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+सर्वथापि देशकालगुरूपदेशाद्यनेकसाधनसम्पत्तावपि ये ज्ञानयोग्याः त एव ज्ञानमाप्नुवन्ति । नायोग्याः । कुतः उभयलिंगात् । उभयोः योग्यायोग्ययोः इन्द्रविरोचनयोः । विरिञ्चोपदेशसाम्येऽपि सम्यग्विपरीतज्ञानप्राप्तिरूपज्ञापकादेवेत्यर्थः ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ अनभिभवं च दर्शयति ॐ ॥ ३५ ॥
 
 ‘दैवीमेव सम्पत्तिं देवा अभिगच्छन्त्यासुरीमेव चासुरा नैवैतयोरभिभवः कदाचित्स्वभाव एव ह्यवतिष्ठत’ इति स्वभावानभिभवं च दर्शयति ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**(Scripture) shows also the immutability (of their nature).**
+
+The following Śruti shows the unchangeableness of (essential) nature thus: "The gods attain to (develop), the divine nature and Asuras to the A'sura (evil) nature; and of these two there is never a change in respect of their essential character; for nature does only continue to stand (assert itself).
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -114,11 +133,30 @@ title = "०५ उभयलिङ्गाधिकरणम्"
 
 ॐ अन्तरा चापि तु तद्दृष्टेः ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+चो यतः । "दैवीमेव’ इति श्रतिः । न केवलं योग्यायोग्यस्वरूपं दर्शयति । किन्त्वनभिभवं च स्वभावतिरस्काराभिभवञ्च । दर्शयति प्रतिपादयति । अतो नायोग्यानां ज्ञानप्राप्तिरित्यर्थः ।
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : अत्र ज्ञानस्याधिकारिमात्रप्राप्यत्वं साध्यते । उभशब्दपर्यायोऽत्रोभयशब्दः । सर्वथाऽपि देशकालगुरूपसत्त्यश्रवणादिनैकोत्सोहपि त एव प्रस्तुतयोग्या एव ज्ञानं प्राप्नुवंतीति शेषः । न त्वयोग्याः । प्रत्युतविपरीतज्ञानमाप्नुवंतीति तोऱ्यस्तत्वप्रदीपोक्तः । कुतः । उभयलिंगात् योग्यायोग्ययोर्ज्ञानप्राप्त्यप्राप्तिरूपोभयलिंगदर्शनादित्यर्थः । इंद्रविरोचनयो "य एषोऽतरक्षिणि पुरुषो दृश्यते एष आत्मेति होवाचे" ति प्रजापतिनोपदिष्टयोर्ज्ञानप्राप्यप्राप्यो: श्रुतौ दर्शनादिति भाव: । यद्वो भयत्रायोग्येनोत्साहेनापि ज्ञानं नाप्यते प्रत्युत विपरीत माप्यत इति उभयत्र लिंगदर्शनात् विरोचनस्य ज्ञानाऽनाभिविपरीतावाभिदर्शनरूपलिंगादित्यर्थ: । सर्वथापीत्युक्ति "रसावित्रिकी" ति नयसिद्धाऽनधिकारेऽपि प्रयत्नेन ज्ञानं तैराप्यतामिति शंकाब्दुदासाय ॥ महायत्नेनायोग्यताऽभिभवसंभवादयोग्यानामपि ज्ञानाऽवाभिरस्तु । गाधिराजस्य विप्रत्वाविआभिवदित्यत आह । तंत्र : स्वभावस्येति शेष: । "दैवीमेव संपत्तिं देवाअभिगच्छन्त्यासुरीमेव चासुरा नैतयोरभिभव: कदाचित्स्वभाव एव ह्यवतिष्ठत" इति श्रुति: स्वभावस्यानभिभवं च दर्शयति । अयोग्यता च स्वभाव इति कथं तदभिभव इति चार्थ: । क्षात्रियत्वादिकं स्वस्वाभाविकमिति भाव: ॥ नीचोच्चानां तद्भावेपि मध्यमानां स्वभावाभिभवेन ज्ञानप्राप्तिरस्तित्यत आह ।
+
+तंत्र : अपिमिश्रबुद्धीनामिति समुच्चिनोति । स्वभावानभिभव इत्यस्ति । "सर्वथाऽपि त्वि" इत्यत्र प्रस्तुतसम्यग्ज्ञानविपरीतज्ञानयोरिहान्वय: । च एव । सम्यग्ज्ञानासम्यग्ज्ञाने अंतरा च तयोर्मध्य एव स्थितिरिति शेष: । केषां । तद्द्वययोग्यदेवासुरान्येषां । मानवानामिति यावत् । यद्वा अपिरनभिभवाकर्षक: । अंतरास्थितानामिति शेष: । सम्यग्ज्ञानविपरीतज्ञानयोर्मध्ये स्थितानां मानवानामिति यावत् । अनभिभव एव मिश्रबुद्धित्वमेव । न केवलं ज्ञानादिप्राप्तिरित्यर्थ: । मिश्रबुद्धीनामपि स्वभावाभिभवो नास्ति । कुत: । तद्दृष्टे: । तदिति तंत्रम् । तुर्विशेषे । तेषां तत्र मिश्रबुद्धित्वे एव तस्य दार्ढ्यं विशेषेण दृष्टेरित्यर्थ: ॥ देवासुरमनुष्याणामेवंस्वभावत्वं कुत: । तथात्वे फलस्यापि तदनुगुणत्वापत्तेरित्यत आह । तंत्र : "असुरा आसुरेणे" ति स्मृत्या तादृक्त्वभावत्वं तदनुगुणफलमिति तद्ध्यं स्मर्येतऽपीत्यर्थ: ॥ इतश्च देवानामेव सम्यग्ज्ञानतत्फले नान्येषामित्याह ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ अन्तरा चापि तु तद्दृष्टेः ॐ ॥ ३६ ॥
 
 सम्यग्ज्ञानविपरीतज्ञानयोरन्तरा स्थितानामपि देवासुरभावयोर्दार्ढ्यदृष्टेः ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**Even in the case (of men) who stand between (these two), (their mixed character is also immutable; for Scripture declares that (to be the case).**
+
+Even in the case of those who are between those eligible for right knowledge and those eligible for wrong knowledge, there is permanency of the knowledge which is mixed in character, i.e., partaking of the nature of the Devas and of the Asuras; and the immutability of the nature of these also is seen.
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -164,6 +202,11 @@ title = "०५ उभयलिङ्गाधिकरणम्"
 
 ॐ अपि स्मर्यते ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+चशब्दोऽवधारणे । तुशब्दो विशेषार्थः ।अन्तरा सम्यग्ज्ञानविपरीतज्ञानयोः मध्ये । स्थितानां नित्यसंसारिणामपि मिश्रस्वभावानभिभव एव । कुतः तद्दृष्येः तेषां तस्मिन् मिश्रज्ञान एव तस्योदाहृतस्य दृष्येर्दर्शनादित्यर्थः ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ अपि स्मर्यते ॐ ॥ ३७ ॥
@@ -179,6 +222,13 @@ title = "०५ उभयलिङ्गाधिकरणम्"
 नानयोरन्यथाभावः कदाचित्क्वापि विद्यते ।
 
 मानुषा मिश्रमतयो विमिश्रगतयोऽपि च’ इति स्कान्दे ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**It is also declared by Smriti.**
+
+“Asuras by their A'sura (evil) nature, A'sura intelligence, A'sura act and perverse knowledge surely go to the hell of darkness; the gods by their godly nature, godly act and right knowledge certainly attain to the highest abode of Vishnu; at no time or place and on no account the essential nature of either becomes changed; and men are of mixed understanding and of mixed course,” says the Skanda Purana.
+</details>
 
 ### ***तत्त्वप्रकाशिका***
 
@@ -234,6 +284,11 @@ title = "०५ उभयलिङ्गाधिकरणम्"
 
 ॐ विशेषानुग्रहं च ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+कृष्णादिभिः (गीतायां) स्वभावानभिभवः "असुराः’ इति (स्कान्दे) स्मर्यते च । अतोऽपि देवदानवमानवस्वभावानां नाभिभव इत्यर्थः ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ विशेषानुग्रहं च ॐ ॥ ३८ ॥
@@ -247,6 +302,13 @@ title = "०५ उभयलिङ्गाधिकरणम्"
 ‘असुरान्दमयन्विष्णुः स्वपदं च सुरान्नयन् ।
 
 पुनः पुनर्मानुषांस्तु सृतावावर्तयत्यसौ’ इति भविष्यत्पर्वणि ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**(Scripture shows) there is special grace of the Lord bestowed upon the gods and (consequently better fruits).**
+
+“The glorious Lord of lords that always goes to the end of (accomplishes) what He begins, punishes those of wicked nature (by casting them into hell and lifts up those that are other than the aforesaid, i.e., those of good nature, enabling these to rise from the mundane existence; the Lord who does not like him that tries to exceed his eligibility, who is the king of the two classes of beings (Devas and Asuras), ever keeps men in the cycle of samsara” (Rv. VI. 47. 16). This text makes it plain that the gods are the receptacle of special grace of the Supreme Lord. The Bhavishyatparvan says: “This Vishnu inflicts punishment on the Asuras, leads the gods to His abode and makes men to move again and again in the cycle of life.”
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -288,6 +350,16 @@ title = "०५ उभयलिङ्गाधिकरणम्"
 
 ॐ अतस्त्वितरज्ज्यायो लिङ्गाच्च ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+चशब्दो युक्तिसमुच्चये । यतः "ऋण्वे वी’ (ऋ.६-४७-१६) इति श्रुतेः देवेषु परमेश्वरस्य विशेषानुग्रहञ्च दर्शयति प्रतिपादयति । अतो देवानामेव सम्यक् ज्ञानतत्फले नान्येषामित्यर्थः ।
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : देवेष्वीश्वस्य विशेषानुग्रहं च । "शृण्वे वीर उग्रमुग्रमि" ति श्रुतिर्दर्शयतीत्यस्ति । अतश्च तद्वेतुज्ञानमपि तेषामेवेत्यर्थ: । दैत्यानां स्वभावाभिभवो नेत्येतयुक्त्याऽऽह ।  क. ख. गाधिराजन्यविप्रत्वाविआभिरित्यत आह २ क. ताद्दक्त्व भावत्वं घ. ताद्दशस्वभावत्वं क. देवतागणस्य २ क. च. कनीयस एव....ज्यायस ज. प्रस्तुतदेवभागस्य ३ क. नियम श्रुति.... तंत्र : अत इति "विशेषे" ति देवभागस्य परामर्श: । तुरेव । अग्रेऽन्वेति । अतो देवभागात् इतरत् असुरजातमेव ज्यायः: अतिबहुलमस्ति । यतोऽत: स्वभावानभिभव इत्यनुषंग: । अन्यथा देवभागादूनता स्यादिति भाव: । ज्यायस्त्वमेव कुत: । लिंगात् "तस्मान्न जनतामियादि" ति जनसंघाप्रवेशोक्त्यन्यथाऽनुपपत्तिरूपलिंगात् । "कनीयसा एव देवा ज्यायसा असुरा" इति श्रुतेरिति चार्थ: ॥ जैमिनिमतेनाप्येषोऽर्थ: सिद्ध इत्याह । तंत्र : तदिति प्रस्तुतदेवादित्रयपरामर्श: । तुरेव । भूप्राप्तौ । तद्भूतस्य तत्त्वं देवादित्वं प्राप्तस्यैव देवादे: तद्भावो देवादिभाव: जैमिनेरपि सिद्ध: । न व्यासस्यैवेत्यपेरर्थ: । तेन "पुरुषार्थ" नय इव व्यवस्थितविकल्पो नेति सूचयति । कुत: । नियमास तद्रूपाभावेभ्य: । एतेन नियंमादि श्रुतिलक्ष्यते । तद्रूपं प्राग्विद्यमानस्वभाव: तत्रेत्यद्रूपम् । भावप्रधानम् । अभाव: अभूति: । भूतेरप्युपलक्षणम् । "नासुरा दैवीमि"ति नियमश्रुते: । "नासुराणां दैवं रूपमि" त्याद्यतद्रूपत्वश्रुते: । "तं भूतिरिति देवा उपासांचक्रिरे ते बभूवु: अभूतिरित्यसुरास्ते पराबभूवुरि"ति देवासुर भूत्यभूति श्रुतेरित्यर्थ: । १८०. न चाधिकारिकाधिकरणम्
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ अतस्त्वितरज्ज्यायो लिङ्गाच्च ॐ ॥ ३९ ॥
@@ -295,6 +367,13 @@ title = "०५ उभयलिङ्गाधिकरणम्"
 देवभागादसुरभाग एव बहुलः । ‘तस्मान्न जनतामियात्’ (बृ.उ.३-३-१०) इति लिङ्गात् । चशब्दात् ‘ततः कनीयसा एव देवा ज्यायसा असुरा’ (बृ.उ.३-३-१) इति श्रुतेश्च ।
 
 ‘असुरा बहुला यस्मात्तस्मान्न जनतामियात्’ इति च ब्राह्मे ॥
+
+<details><summary>Subba Rau (English)</summary>
+
+**(The evil-natured do not attain to the rank of the gods by changing their nature); and for this very reason, that the number of the other class (the Asuras) is much greater, on account of such indication (and scriptural statement).**
+
+In fact the numerical strength is greater on the side of the Asuras than on that of the gods. This appears from the indication contained in “Therefore let him not go to the crowd” (Bri. III. 3. 10), and from the Sruti, "Only fewer in number are the gods and the greater in number are the Asuras (Bri. III. 3. 1), the same fact is distinctly seen." So also the Brahma Purana says: "Since the Asuras are very numerous, let him not go to the crowd."
+</details>
 
 ### ***तत्त्वप्रदीपिका***
 
@@ -341,3 +420,85 @@ title = "०५ उभयलिङ्गाधिकरणम्"
 
 
 [Load More](javaऽcriptःvoid(0))
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+तुशब्दोऽवधारणे । अतो देवभागादसुरभागस्य कदाप्यूनत्वाभावात् । इतरत् असुरवृन्दमेव । अतो देवभागाज्ज्यायः बहुलम् । कुतः लिंगात् "तस्मान्न जनतामियात्’ इति (बृ.३-३-१०) जनसङ्घप्रवेशनिषेधोक्त्यन्यथाऽनुपपत्तिरूपलिङ्गात् । चशब्दसूचित "ततः कनीयसा’ इति (बृ.३-३-१) श्रुतेश्चेत्यर्थः ।
+</details>
+
+## ॐ तद्भूतस्य तु तद्भावो जैमिनेरपि नियमातद्रूपाऽभावेभ्यः ॐ
+
+## **सूत्रभाष्यम्**
+
+॥ ॐ तद्भूतस्य तु तद्भावो जैमिनेरपि नियमातद्रूपाऽभावेभ्यः ॐ॥ ४०॥
+
+असुरजातेरेवासुरत्वं देवजातेरेव देवत्वं जैमिनेरपि सिद्धमेव । ‘नासुरा दैवीं न देवा आसुरीं च मनुष्या दैवीमासुरीं च गतिमीयुरात्मीयामेव   
+जातिमनुभवन्ति' इति नियमश्रुतेः । ‘नासुराणां दैवं रूपं न देवानामासुरं न चोभयं मनुष्याणां यो यद्रूपः स तद्रूपो निसर्गो ह्येष भवति'   
+इत्यतद्रूपत्वश्रुतेः । ‘तं भूतिरिति देवा उपासाञ्चक्रिरे ते बभूवुस्तस्माद्धाप्येतर्हि सुप्तो भूर्भूरित्येव प्रश्वसित्यभूतिरित्यसुरास्ते ह पराबभूवुः' इति   
+देवासुराणां भावाभावश्रुतेश्च ।  
+देवानां भूतिरित्येव मनो विष्णौ स्वभावतः । असुराणामभूतित्वेनैतन्नेयमतोन्यथा ।।  
+देवाः शापाभिभूतत्वात् प्रह्लादाद्या बभूविरे । अतः सुगतिरेतेषां नान्यथा व्यत्ययो भवेत् ।। इति चाध्यात्मे ।।40।।  
+।। इति उभयलिङ्गाधिकरणम् ।।5।।
+
+<details><summary>Subba Rau (English)</summary>
+
+**It is the conclusion also of Gaimini that what each is is its own nature, as may be seen from Srutis declaring the invariable rule, the absence of (acquiring) the nature it has not, (and the permanency of its own nature).**
+
+The state of being Asura belongs to the Asura class alone; and the state of being god also belongs only to the class of the gods. This is actually admitted by Gaimini too. For the restrictive rule is contained in the following Sruti: "The Asuras do not attain to the nature of the gods, nor do the gods attain to the state of being Asuras essentially; nor do men attain to either state, that of the gods or that of the Asuras; but all attain to their own nature." "The Asuras do not obtain the godly form (qualities) nor do the gods attain to that of the Asuras; and to neither do men attain. So every one is of the same nature as he (essentially) is and this (perpetual possession of right knowledge and other qualities) really constitutes Nature." Thus the Sruti shows that one does not lose one's nature and acquire that of another; and this is seen from the text which describes the auspicious and the inauspicious results (respectively) in the case of the gods and Asuras thus: "The gods contemplated Him as Bhuti (prosperity) and they prospered; therefore Vayu who abides in them, while they are asleep breathes even now as Bhuti, Bhuh (the Lord is the giver of prosperity); and the Asuras contemplate Him as Abhuh (destroyer of prosperity). Hence they are destroyed (thrown into hell" "(A. II. 1. 8). The following is said in the Adhyatma. "The mind of the gods is by nature set upon Vishnu as Bhuti (prosperity) and that of the Asuras as Abhuti (destroyer of prosperity); and it is an invariable rule that this nature does not change. But the gods only when overpowered by curses, became Prahlada and others; hence they (afterwards) attained to right knowledge and its fruit; otherwise no change of nature takes place."
+</details>
+
+<details><summary>त्रिविक्रमपण्डिताचार्यः (तत्त्वप्रदीपः)</summary>
+
+तद्भूतस्य तु तद्भावो जैमिनेरपि नियमातद्रूपाभावेभ्यः ॥
+
+असुरजातेरेवासुरत्वं देवजातेरेव देवत्वं जैमिनेरपि सिद्धमेव । नासुरा दैवीं न देवा आसुरीं न मनुष्या दैवीमासुरीं च गतिमीयुरात्मीयामेव जातिमनुभवन्तीति नियमश्रुतेः ॥
+
+नासुराणां दैवं रुपं न देवानामासुरं नचोभयं मनुष्याणां यो यद्रूपः सतद्रूपो निसर्गो ह्येवैष भवतीत्यद्रूपत्वश्रुतेः ॥
+
+विशेषानुग्रहं च ॥ "शृण्वे वीर "इत्यादेरयमर्थः । देवासुराणामीश्वरोऽध्यवसायान्तगामी स्वयोग्यताधिकवृद्धिह्रासमसहमानोऽसुरानन्धे तमसि क्षिपन्देवानत्युच्चं स्वपदं नयन्मनुष्यान्सर्गे भूमौ नरके च प्रेङ्खोलयतीत्येवं श्रूयते ॥ ॥ छ ॥
+
+अतस्त्वितरज्ज्यायो लिङ्गाच्च-- "द्वया ब्रह्मसुतास्तत्र दैतयो बहवः स्मृताः । तमोभूताः सत्वरुपा अल्पसंख्याः सुराः स्मृता "इति महासंहितायाम् ॥ ॥ छ ॥
+
+अनन्तेषु जीवेषु कियांश्चिदेव जनो ज्ञानाधिकारीत्युक्तम् । श्रुतिलिङ्गाभ्यां च बहुजनेषु विरलो ज्ञानयोग्यो देवभाग इति पर्यवसितम् । "मनुष्याणां सहस्त्रेषु कश्चिद्यतति सिद्धय" इति च भगवद्वचनम् । अतस्तस्य कदाचित्समाप्तेः पुनरनन्तकाले मोक्षवाक्यानां विषयाविच्छेदार्थं योग्यसन्ततिसापेक्षत्वाद्यथोक्तयोग्यतानियतेः क्वापि कदाचिदन्यथात्वं स्यादित्यत आह--तद्भूतस्येत्यादि सूत्रम् । जेवजातीनामसुरजातीनां मनुष्यजातीनां च न क्वापि व्यत्यासः । जैमिनेरपि सिद्धमेवेति मतान्तराभावोपन्यासेन विषयभेदाशङकां निरस्यति , उक्तव्यवस्था क्वापि तं भूतिरिति देवा उपासाञ्चक्रिरे ते बभूवुस्तस्माद्धाप्येतर्हि सुप्तो भूर्भूरित्येव प्रश्वसित्यभूतिरित्यसुरास्ते ह पराबभूवुरिति देवासुराणां भावाभावश्रुतेश्च ॥
+
+देवानां भूतिरित्येव मनो विष्णौ स्वभावतः ।
+असुराणामभूतित्वेनैतन्नेयमतोऽन्यथा ॥
+
+देवाः शापाभिभूतित्वेनैतन्नेयमतोऽन्यथा ॥
+
+देवाः शापाभिभूतत्वात्प्रह्लादाद्या बभूविरे ।
+अतः सुगतिरेतेषां नान्यथा व्यत्ययो भवेदिति चाध्यात्मे ॥
+
+॥ इत्युभयलिङ्गाधिकरणम् ॥ ५ ॥
+
+किञ्चिदपि न प्रायिकतां प्राप्नोतीति स्थापयितुम् ।
+"देवासुरनरत्वाद्या जीवानां तु निसर्गतः ।
+निसर्गो नान्यथैतेषां केनचित्क्वचिद्वेव वा ॥
+
+देवाः शापबलादेव प्रह्लादादित्वमागताः ।
+अतः पुनश्च देवत्वं ते यान्ति निजमेव तु ॥
+
+हेतुतः सोऽन्यथाभावो रक्तता स्फटिके यथा ।
+ततो नित्यश्च नाप्येष स्वभावविनिवर्तकः ॥
+
+किन्त्वाक्रम्यैव तं तिष्ठेद्देवसर्गस्ततो हि यः । अशोच्य एव विज्ञेयो मोक्षयोग्यो हरेः प्रिय "इति ब्रह्मवैवर्ते , नारदीये च । नचानादिकालान्मुच्यमानानां जीवानां कदाचित्समाप्तिरिति मन्तव्यम् । एकैकपदयोग्यानामेवानन्तत्वात् ॥
+
+"अनागता अतीताश्च यावन्तः सहिताः क्षणाः ।
+अतीतानागताश्चैव यावन्तः परमाणवः ।
+ततोऽप्यनन्तगुणिता जीवानां राशयः पृथगि "ति च वत्सश्रुतिः ॥
+
+"परमाणुप्रदेशेऽपि ह्यनन्ताः प्राणिराशयः ।
+सूक्ष्मत्वादीशशक्त्यैव स्थूला अपि हि संस्थिताः "इति ॥
+
+"सहस्त्रयोजनसभां प्रभावाद्विश्वकर्मणः ।
+अनन्ता राशयोऽनन्ताः प्रजानामधिसंस्थिता "इति स्कान्दे ॥
+
+"स एष भूतिश्चाभूतिश्च तं भूतिरिति देवा "इत्यादेरर्थस्तु ऋक्संहितावचनादवगम्यते--
+</details>
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+तद्भूतस्य तु देवभूतस्यैव । तद्भावः देवताभावः एवमसुरस्यैवासुरभावः जैमिनेराचार्यस्यापि सिद्ध एव । कुतः नियमातद्रूपाभावेभ्यः नासुरा इति चशब्दसूचितश्रुतेः "यो यद्रूपः’ इति अतद्रूपशब्दोक्तान्यस्यान्यरूपत्वाभावश्रुतेः । अभावः अभूतिः । देवासुराणाम् । "ते भूतिः’ इति (ऐ.आ.२-१-८) इति भावशब्दितश्रुतेरित्यर्थः ।
+
+॥ ६ ॥ आधिकारिकाधिकरणम् ॥
+</details>

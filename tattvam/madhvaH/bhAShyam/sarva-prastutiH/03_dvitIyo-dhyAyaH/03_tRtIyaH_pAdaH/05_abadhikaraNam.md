@@ -27,6 +27,17 @@ title = "०५ अबधिकरणम्"
 
 धर्मात्स्वेदादिदृष्टेः पुनः प्रतिषेधः ।
 
+<details><summary>Subba Rau (English)</summary>
+
+**Water (is produced hence; thus the text declares.)**
+
+It is from Brahman that the creation of water, etc., proceeds, as shown by the text, "Brahman only was in the beginning of this (world); that created water; and (from) that (Brahman) all this (the element Vayu, etc.,) (has come), though the text, 'From fire, water is produced' (Tait II. 1), declares otherwise. For the text says, "From this (Highest Brahman) are produced the Chief of breaths, mind, all organs of senses, ether, air, fire, water, and earth which supports all" (Ath. II. 1. 3), and so on. Indeed Vishnu is beyond doubt the only one who is the author of all; for the very existence, etc., of all other things depend wholly on His decree." (Bhavishyat Purana). And the Vamana Purana has "Vishnu (the all-pervading Lord) who abides in the various things, awakening their various powers, who, being of immeasurable power, makes everything and single-handed makes it well."
+
+The refutation of this point was here again taken up, as the argument 'Water is produced from fire,' seems to be rather strengthened by the reasoning furnished by the (popular) observation that heat, etc., (high temperature), etc., are followed by sweat, etc.
+
+"They (waters) mused, 'may we become many, may we produce many;' they produced Anna (Ch. VI. 2)." In this text, the production of Anna is declared to be from water. In some other text, the production of earth is said to proceed from water, as in "From water, earth" (Tait II. 1). From this contradiction (if not explained) scripture would lose its authoritativeness. Wherefore the Sutrakara says:
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 अत एव परादापो जायन्ते । ‘ब्रह्मैवेदमग्र आसीत्तदपोऽसृजत’ इति ह्याह । ‘अग्नेराप’ इति वचनेऽपि ब्रह्मण एवाबादिसृष्टिः । उक्तन्यायेन ‘तदपोऽसृजत’ इत्युक्तेऽपि नाकाशादिक्रमपरित्यागो मन्तव्य इत्येतदर्थमाह । ‘खं वायुर्ज्योतिरापः’ इत्यादि सति चैवमुपादानाद्यसिद्धिर्ब्रह्मैव वा तदस्त्विति चेन्मैवम् । तत्सत्ताशक्त्यादिकमपि ब्रह्माधीनमित्येतदेवाऽकूतम् । आह च– ‘कर्ता सर्वस्य वै विष्णुः’ इत्यादिना । अत्र च सृष्टिक्रमप्रदर्शनं द्वारविशेषप्रकाशनं वाक्यान्तरोपसङ्ग्रह इति महत्प्रयोजनमित्यगतार्थत्वम् । अन्यच्च, आह हि भगवानाप इति सूत्रस्य विशेषशङ्कानिरासार्थत्वम्– प्रत्यक्षत इति ॥ प्रत्यक्षत एव घर्मभयशोकात्स्वेददृष्टिबाष्पादिदृष्टेस् तन्निमित्ता शङ्का स्यादिति ।
@@ -78,3 +89,9 @@ title = "०५ अबधिकरणम्"
 प्रत्यक्षमूलव्याप्तिकत्वेन युक्तेः प्राबल्यमुक्त्वा श्रुतिमूलव्याप्तिकत्वेनापि तदाह ॥ तथा च श्रुत्यन्तरमिति ॥ तत्तेज इति ॥ तत्तेजो रमाख्यमैक्षत विचारमकरोत् ॥ किमिति ॥ अहं बहुरूपं स्यां तदर्थं जगदुत्पादयामीति इत्थं विचिन्त्य तत्तेजोपोऽम्नामकप्राणसहितं तदभिमन्यमानमबाख्यं भूतमसृजद् यस्मादादौ तेजस एवापो जातास्तस्मादद्यापि पुरुषः यत्र क्वचिद्देशे काले वा शोचति रोदते स्वेदते प्रस्विद्यते वा तत्तत्रापस्तेजस एव जायन्त इति हि प्रसिद्धमित्यर्थः ॥ ॐ आपः ॐ ॥ आपोप्यत एव जायन्ते यस्माद्ब्रह्मैवेदमिति श्रुतिस्तथाहेत्यर्थः । तर्ह्यसूत्रितत्वं स्यादित्यत आह ॥ सूत्रेऽप्पदमिति ॥ तद्विषयं तेजोगतभगवद्विषयम् । पूर्वं न्यायेनैवेति ॥ द्वारत्व-प्रतिपादकत्वन्यायेनेत्यर्थः ।
 
 ॥ इति अबधिकरणम् ॥
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+अत्रापि अतः तथाह्याहेत्यनुवर्तते । तथा च आपः अतः विष्णोरेवोत्पत्तिमत्यः । न त्वन्यतः । कुतः हि यस्मात् ब्रह्मैवेदमिति श्रुतिस्तथाऽऽह तस्मादित्यर्थः ॥
+</details>
+

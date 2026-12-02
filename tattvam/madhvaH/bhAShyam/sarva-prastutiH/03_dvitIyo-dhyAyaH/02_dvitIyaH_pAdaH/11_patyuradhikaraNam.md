@@ -25,6 +25,13 @@ title = "११ पत्युरधिकरणम्"
 
 इत्यादिश्रुतेः पारतन्त्र्येणासमञ्जसत्वान्न पशुपतिरीश्वरो जगत्कर्ता ।
 
+<details><summary>Subba Rau (English)</summary>
+
+**(The authorship of the world cannot be predicated) of Pati, on account of his being unfit (for the purpose).**
+
+Iswara, the Pasupati (Rudra) cannot be the cause of the world; for he is dependent and consequently unfit to be the cause, as appears from the texts, "Whomsoever I like, I make; I can make (Rudra) the fierce, Brahma (the fourfaced), the sage, the intelligent." (Rv. X., 125. 5). "I string the bow against Rudra, who brings miseries on the haters of Brahman, indeed, for killing him." (ib. 6) "O Asvins, you both have attained to this perfectly happy rank by the Grace of that Lord Vishnu,—the Lord who is most illustrious, and most powerful, and the Lord of all, having worshipped whom with offerings, and (sacrificial) acts and meditation, Rudra who is the presiding deity of Ahankaratatva, who impels the souls into worldly ways, obtained this proud rank of the Rudras"; (Rv. VII. 40. 5.) "Narayana alone was, then was neither Brahma, nor Isana (Rudra), nor were there Agni and Soma." (Mn. 1).
+</details>
+
 ### ***सत्तर्कदीपावली***
 
 अधुना पशुपतेर्जगत्कर्तृत्वं श्रुतिभिस् तावन्निराकरोति । यं कामय इत्यादिना ।
@@ -79,6 +86,13 @@ title = "११ पत्युरधिकरणम्"
 
 अशरीरत्वात्तस्य जगता सम्बन्धो न युज्यते कर्तृत्वेन मृतपुरुषवत् ।
 
+<details><summary>Subba Rau (English)</summary>
+
+**And on account of the impossibility of connection.**
+
+Pasupati is spoken of (by the Saivites) as Asarira, (i.e., one without a body). Therefore, he could not be connected with the world as its maker, even as the soul that has left the body.
+</details>
+
 ### ***सत्तर्कदीपावली***
 
 श्रुतिभिर्निराकृतं युक्तिभिश्च निराकरोति । सम्बन्धानुपपत्तेरित्यादिना । वैशेषिकादिवत्पशु-पतेरीश्वरस्याशरीरत्वेन अङ्गीकृतत्वात् । प्राक् सृष्टेस्तु भौतिकाभावेन लीलागृहीतदेहासम्भवात् ।
@@ -115,11 +129,28 @@ title = "११ पत्युरधिकरणम्"
 
 ॐ अधिष्ठानानुपपत्तेश्च ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+शिवस्याशरीरत्वेन जगता सम्बन्धानुपपत्तेः न तस्य कतरृत्वमित्यर्थः ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : अंत्यस्य मुक्तिगतात्मपरिमाणस्यावस्थितेरुदवच्छेदकतया नित्यदेहावश्यंभावे-नोभयस्य मुक्तात्मतद्देहयोर्नित्यत्वादनतद्देहानामपि नित्यत्वं स्यादविशेषाद्देहत्वा-विशेषादित्यर्थः । वृत्यंतरं तु अंत्या या अवस्थितिः सतताधर्वगतिरूपा मुक्त्याख्या तस्याश्च विकारात्तदूपादपि विकारादात्मनोऽनित्यत्वं स्यादिति पूर्वस्मादनुषंगः । न केवलं परिमाणपर्यायादिति चार्थः । एवमपि तस्य नित्यत्वे उभयानित्यत्वादात्मप्रपंचयोर्द्वयोरपि नित्यत्वापातादिकारित्वमात्रस्य त्वया अप्रयोजकीकृतत्वाधिकारावशेषस्य नाशव्यामल्येन त्वयाऽनंगीकारादिति भावः । यच्च स्थास्नूनां परिमाणभेदेनात्मनो विकारापत्त्या वा देहोच्छिद्यापत्ति-बाधकेन वा निरात्मकत्वमुपेतम् । तच्च न । आद्ये गजादिदेहस्याविशेषात् । अन्त्ये स्थास्नूनां मनुषावाविशेषात् । गीतादिश्रवणेन स्थास्नूनामपि विकासदृष्ट्या देहेंद्रियादनु-मानादिति सुधोक्तं ध्येयम् । अत्र प्रपंचस्यापि नित्यत्वादिति वाच्ये उभयेऽयुक्ति-न्यायसाम्यसूचनार्था । तंत्र : अत्र नये "नैकस्मिन्नि"त्युक्तदोषोऽत्र नेति प्राहं सौरादिमतोपलक्षणत्वेन शैवमतं निरस्यते । नेति कारणत्वमिति च वर्तते । पत्युः पशुपतेः न जगत्कारणत्वं युक्तम् । कुतः । पत्युरसामंजस्यात् पारतंत्र्यजनिमृत्यादिदोषित्वादित्यर्थः । तच्च श्रुत्या-दिसिद्धमिति भावः । पत्युरित्युभयत्रान्वेति ॥ इतश्च न युक्तमित्याह । तंत्र : पत्युरित्यस्ति । पत्युरशरीरत्वाज्जगता कार्यकर्तृभावरूपसंबंधानुपपत्तेश्च न पत्युः कर्तृत्वमित्यर्थः ॥ इतश्चेत्याह ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ अधिष्ठानानुपपत्तेश्च ॐ ॥ ३९ ॥
 
 पृथिव्याद्यधिष्ठाने स्थितो हि कुलालादिः कार्यं करोति । न चास्य तदस्ति ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**Further there is (in his case) the impossibility (absence) of place.**
+
+For an agent (like) the potter, etc., stands on the ground, viz., Prithivi, etc., (has a place to stand upon) and does his work. And that, Pasupati does not possess.
+</details>
 
 ### ***सत्तर्कदीपावली***
 
@@ -149,11 +180,28 @@ title = "११ पत्युरधिकरणम्"
 
 ॐ करणवच्चेन्न भोगादिभ्यः ॐ
 
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+प्रलये सर्वेषां नष्यत्वात् पुनः सृष्यिकाले पशुपतेः पृथिव्याद्याश्रयानुपपत्तेश्च न तस्य जगत्कर्तृत्वमित्यर्थः ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : पृथिव्याद्यधिष्ठानानुपपत्तेश्च न पत्युः कारणत्वमित्यर्थः । भूतानां प्रलीन-त्वेन सृष्ट्यादिकाले अभावादिति भावः । अभावादिति वाच्येऽनुपपत्तेरित्युक्तिः कारकत्रा-तस्यैवाधिष्ठानत्वे चेतनांतरत्वद्भोगप्राप्त्या तदनुषपत्तेरित्यग्रेतनदोषसूचनाय ॥ योगद्वयोक्त-माक्षिप्यांऽऽहः । तंत्र : करणमिति देह उच्यते । जीवस्य तत्तत्कार्यजनने तस्य सहकारित्वात् । अस्मादिशरीरवदिदं कारकजातं साक्षात्प्रयत्नाधिष्ठेयतया पत्युः शरीररूपमधिष्ठानरूपं चेति न संबंधानुपपत्यादीति चेन्न । भोगादिभ्यः सुखदुःखानुभवरूपभोगोत्पत्तिमरणाद्यः दोषेभ्य इत्यर्थः । कारकत्वात्यस्य शरीरत्वे तद्धर्मप्रसंगानिवारणादिति भावः । करणवच्चे-दित्युक्तं देहवत्त्वपक्षं संबंधेत्युक्तं तदभावपक्षं च दोषांतरेण निरस्यति । तंत्र : पत्युरित्यास्ति । शिवो देहवान् वा । आद्ये पत्युरंतवत्त्वं परिच्छिन्नत्वं स्यात् । अंत्येऽसर्वज्ञता स्यात् । अशरीरिणो ज्ञानस्यैवाभावादिति भावः । वा शब्दो विकल्पार्थः । न हि तादृशस्य चैत्रादिवत्कर्तृत्वं युक्तमिति भावः । एतेन लीलाविग्रहोपादानमस्तीति प्रत्युक्तम् । तस्यापि देहत्वेन मृतिरूपांतवत्वानिस्तारात् । स्मृते चैते दोषा "आत्मनि चैवमि" इत्यादिसूत्रेण श्रुतिबलान्निरस्ता इत्याकूतम् । तंत्र : अत्र पूर्वन्यायेन निरस्तमपि शक्तिमतं विशेषदोषविवक्षया पुनर्निरस्यते । न शक्तिर्जगत्कारणमित्यन्वेति । कुतः । उत्पत्त्यसंभवात् ततोऽपत्योत्पत्यसंभवादित्यर्थः । पुरुषानुगृहीत स्त्रीमात्रादपत्योत्पत्तेरदर्शनादिति भावः ॥ शिवानुगृहीता शक्तिः कारणमिति मध्यमवाममतं निराह ।
+</details>
+
 ## **सूत्रभाष्यम्**
 
 ॥ ॐ करणवच्चेन्न भोगादिभ्यः ॐ ॥ ४० ॥
 
 इदमेव जगत्तस्य करणवदधिष्ठानादिरूपं नित्यस्यापि कस्यचिद्भावाद्युज्यत इति चेन्न भोगादिप्राप्तेः । उत्पत्तिविनाशौ सुखदुःखभोगाश्च प्राप्यन्ते तद्गताः ।
+
+<details><summary>Subba Rau (English)</summary>
+
+**If it be said that this very world serves him as organs (a body), it cannot be admitted on account of his becoming thereby subject to the experiences of life, etc.**
+
+It may be stated that this world itself is his place (situation), etc.; and there may be something that eternally exists even during the Pralaya (period of dissolution); and that may possibly be (his means, his organs, etc.); hence it is right to hold that Pasupati is the cause of the world. But this defence is impossible; for there would result that he is subject to the experiences, etc.; that is, birth and death, the experiences of pain and pleasure, which the corporeal existence entails, (should) become his lot.
+</details>
 
 ### ***सत्तर्कदीपावली***
 
@@ -196,3 +244,44 @@ title = "११ पत्युरधिकरणम्"
 कारकजातमेव तस्य करणवद्देह इवातो न सम्बन्धानुपपत्तिरिति चेन्न भोगादिभ्यः दुःखा-द्यनुभवरूपभोगोत्पत्तिमरणाख्यदोषेभ्य इत्यर्थः । कारकग्रामस्य कारणसमुदायस्याग्रहादि-व्यावर्तनाय साक्षादित्युक्तम् । तत्रापि अस्मदादिशरीरेऽपि असम्भवात्पुनः सृष्टिकाले उपादान-हानयोरिति सतिसप्तमी ।
 
 [Load More](javaऽcriptःvoid(0))
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+ननु यतः साधनजातं पशुपतेः करणवत् शरीरवत् शरीरेण तुल्यं अधिष्ठानतुल्यं च अतो नोक्तदोष इति चेन्न । कुतः
+
+भोगादिभ्यः शरीरकृतसुखदुःखभोगोत्पत्तिमरणादिदोषेभ्य इत्यर्थः ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+तंत्र : कर्तुश्चानुग्राहकस्य शिवस्य ज्ञानादिसाधनं नास्तीत्यर्थः । शिवस्य करणोत्पादने केवलशक्तेरशक्तेरिति भावः ॥ ज्ञानदेहादिकरणवाननुग्राहकः शिव इत्यणुवाममतं निराह । तंत्र : कर्तुरित्यास्ति । विज्ञानादिभावेऽगीकृते सति तस्य प्रकृतशैवमतस्याप्रतिषेधः प्रतिषेधो न कृतः स्यात् । अनुमतिः स्वादित्यर्थः । तादृशशिवेनैव सर्वकार्योत्पत्तौ व्यर्थं शक्तिकर्तृत्वांगीकरणम् । शिवकर्तृत्वं च प्राङ्निरस्तमिति भावः ॥ एवं शाक्तेयमतत्रयं पृथङ्निरस्य सामान्येनापि निराह । तंत्र : सकलश्रुत्यादि विरुद्धत्वाच्चासमंजसं शक्तिमतमिति योज्यम् । १२ ॥ इति श्रीमद्राघवेंद्रयतिकृतायां तंत्रदीपिकायां द्वितीयाध्यायस्य द्वितीयः पादः ॥ श्रीमद्वेशार्पणमस्तु ॥ तंत्र : "विप्रतिषेधादि" इत्युक्तदोषो वैदिकमतेऽपि स्यादित्याशंकां न्युदसितुमत्र पादे श्रुतिविरोधो निरस्यते ।
+</details>
+
+## ॐ अन्तवत्त्वमसर्वज्ञता वा ॐ
+
+## **सूत्रभाष्यम्**
+
+॥ ॐ अन्तवत्त्वमसर्वज्ञता वा ॐ॥ ४१॥
+
+देहवत्वेन्तवत्वम् । अन्यथा ज्ञानाभावः । शरीरिण एव हि ज्ञानोत्पत्तिर्दृष्टा । विष्णोस्तु श्रुत्यैव सर्वे विरोधाः परिहृताः । ‘यदात्मको   
+भगवांस्तदात्मिका व्यक्तिः । किमात्मको भगवान् ज्ञानात्मकः ऐश्वर्यात्मकः शक्त्यात्मकः ।' इति । ‘बुद्धिमनोङ्गप्रत्यङ्गवत्तां भगवतो लक्षयामहे   
+। बुद्धिमान् मनोवान् अङ्गप्रत्यङ्गवान्' इति ।   
+‘सद्देहः सुखगन्धश्च ज्ञानभाः सत्पराक्रमः । ज्ञानज्ञानः सुखसुखः स विष्णुः परमाक्षरः ।।' इत्यादिकया ।।41।।  
+।। इति पत्युरधिकरणम् (पशुपत्यधिकरणम्) ।।11।।  
+शक्तिपक्षं दूषयति-
+
+<details><summary>Subba Rau (English)</summary>
+
+**(Again), either the state of being conditioned or the absence of omniscience (might be the objection against Pasupati.**
+
+For if he should have a body, then his existence would also be limited as that of Yagnadatta). If not, there would result the absence of knowledge (intelligence). For observation shows that only the being endowed with a body and organs acquires knowledge (is capable of perceiving).
+
+But in the case of Vishnu all (such) objections and difficulties are removed by scripture itself as follows: "Of what is the glorious Lord made? (Of that) His form is made; of what is the Lord made? He consists of intelligence and glorious power. (Ekayana Sruti)." "We now tell you of the Lord's being endowed with knowledge, mind, body and limbs. He is indeed possessed of knowledge, of mind, of body and of limbs; He is of imperishable body; He is fragrance; He is radiant with knowledge; He is of unthwarted prowess, of immense wisdom, of immense bliss; He is the Lord Vishnu, supreme and imperishable" (Paingins' Sruti), and so on.
+
+The Sutrakara refutes the system that holds Sakti to be the cause.
+</details>
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+यतः शिवस्य देहित्वतदभावपक्षयोः क्रमेणान्तवत्त्वं नाशवत्त्वं असर्वज्ञता न सर्वज्ञत्वं स्यात् अतो न तद्युक्तमित्यर्थः ॥
+</details>

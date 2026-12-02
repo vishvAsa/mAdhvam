@@ -15,6 +15,13 @@ title = "१९ अनियमाधिकरणम्"
 
 इत्युपसंहारविरोधादन्यत्राविरोधात् । ‘न कश्चिद्ब्रह्मवित्सृतिमनुभवति मुक्तो ह्येव भवति तस्मादाहुः सृतिहेती’इति कौण्डिन्यश्रुतेश्च । यथा केषाञ्चिन्मोक्ष एवमन्येषामित्यनुमानाच्च ।
 
+<details><summary>Subba Rau (English)</summary>
+
+**There is no restriction or exception to the (release) of all (that have directly seen the Lord), on account of there being nothing (said) against it, and on account of (the authority of) the Word and inference.**
+
+It should not be supposed that even of those that have attained the direct perception of the Lord, some obtain release and some do not, as in the matter of comprehending the qualities of Brahman; for though there is a restriction with regard to the comprehension of the attributes for the purpose of contemplation, as in the text, "All the qualities are to be contemplated by Brahma only but not by the other gods even; much less by men"; there is no such prohibition or restriction as to release (Moksha). This may be seen from the Kaundinya Sruti, "No one that has known Brahman is subject to the experiences of life in this world (Samsara); he certainly becomes, released (casting off Samsara). Hence they call Him the end of Samsara."
+</details>
+
 ### ***तत्त्वप्रदीपिका***
 
 अनियम इत्यादिसूत्रम् ॥ यथा गुणोपसंहारः केषाञ्चिदेव केषाञ्चिन्नेति नियमः । एवं ब्रह्मदर्शिनामपि केषाञ्चिन्मोक्षः केषाञ्चिन्नेति नियमोऽस्तु । उपपद्यते चायोग्यत्वादनिच्छया । तथा च भागवते– ‘कामं भवेम वृजिनैर्निरयेषु नष्टाश्चेतोऽलिवद्यदि हि ते पदयो रमेते’इत्यादीति न मन्तव्यम् । उक्तनियमे प्रमाणाभावात् । सर्वेषां मोक्षे प्रमाणसद्भावात् । भागवतावाक्यस्योत्तमानां भक्तेरेवात्यन्तापेक्षणीयत्वपरत्वात् ।
@@ -64,3 +71,14 @@ title = "१९ अनियमाधिकरणम्"
 ॐ अनियमः सर्वेषामविरोधाच्छब्दानुमानाभ्याम् ॐ ॥ सर्वेषां ज्ञानिनां मोक्षेऽनियम उक्तव्यवस्था नास्ति कुतो ऽविरोधाद् अनियमाङ्गीकारे विरोधाभावात् । प्रत्युत न कश्चिदिति श्रुत्या ज्ञानित्वानुमानाभ्यामनियमस्य सिद्धत्वादित्यर्थः ॥ उपसंहारानुमानेति ॥ विप्रतिपन्नाः सार्वत्रिकगुणोपसंहारिणो मोक्षाधिकारित्वाद्ब्रह्मवदित्याभासानुमानेन न तुल्यमित्यर्थः ॥ बाधकेति ॥ साधकबाधकभावाभाववदित्यर्थः ॥ साधकेति ॥ श्रुत्यादिरूपेत्यर्थः ॥
 
 ॥ इति अनियमाधिकरणम् ॥ १९ ॥
+
+<details><summary>जगन्नाथतीर्थः (सूत्रदीपिका)</summary>
+
+अनियमः अपरोक्षज्ञानिनां मध्ये केषाञ्चिन्मोक्षः केषाञ्चिन्नेत्येवंरूपव्यवस्थाभावो ज्ञायते । कुतः सर्वेषामपि मोक्षे । अविरोधात् निषेधकाभावात् । किञ्च शब्दानुमानाभ्यां "न कश्चित्’ इति (कौण्डिन्य) श्रुतेः तन्मूलकानुमानच्चेत्यर्थः ।
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः (तन्त्रदीपिका)</summary>
+
+गतेः मुक्तेरनियमः केषांचिदस्ति केषांचिनेति उपासनाकर्मनियमो व्यवस्था नास्ति । किं त्वनियम एव । कुतः । अविरोधात् । "सर्वे गुणा ब्रह्मणैव उपास्था नान्यैरिति" तत्र श्रुतिविरोधवदिह ताद्विरोधाभावात् । अविरोधेप्युक्तार्थे मानं किमित्यत उक्तं । शब्देति । "न कश्चिद् ब्रह्मविस्मृतिमनुभवति मुक्तोह्येव भवती" ति शब्दात् । विमता ज्ञानिनो नियतमोक्षाः ज्ञानित्वात्सम्मतवदित्यनुमानाच्चेत्यर्थः । उपसंहारानुमानतौल्यनिरासाय अस्य बाधकशून्यत्व श्रुतिमूलत्वे वक्तुं पश्चादुक्तिः । बाधकाभावसाधकयोः द्वयोरप्युक्तिः ज्ञानिनामपि केषांचिज्ज्ञासूनामुपसंहार इवायोग्यत्वं न शंक्यम् । ताभ्यां तदभाव निश्चयादिति सूचयितुम् । उपसंहारवैषम्यं वक्तुमेवानियम इत्युक्तिः । अन्यथा नियम इत्यवक्ष्यत् ।
+</details>
+
