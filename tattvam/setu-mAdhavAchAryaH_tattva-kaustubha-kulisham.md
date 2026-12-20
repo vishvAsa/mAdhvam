@@ -5,11 +5,15 @@ unicode_script = "devanagari"
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/mAdhvaH/setu-mAdhavAchAryaH_tattva-kaustubha-kulisham.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Sanskrit+English foreword proofread, Sanskrit hyphenation, and āghāta/adhikaraṇa headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Sanskrit+English foreword proofread, Sanskrit hyphenation, and āghāta/adhikaraṇa headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 मन्थस्यास्य प्रातिस्थानम्-
 श्रीः

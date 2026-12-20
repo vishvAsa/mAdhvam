@@ -5,11 +5,15 @@ unicode_script = "kannada"
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/mAdhvaH/satyadharma-tIrthaH_sattattva-ratna-mAlA_kn_bhIma-rAvaH.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (Kannada prose left unhyphenated; no proofreader stamp).
-> - Pending (paid, Kannada): native-level contextual proofread and prakaraṇa headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (Kannada prose left unhyphenated; no proofreader stamp).
+- Pending (paid, Kannada): native-level contextual proofread and prakaraṇa headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 ಸತ್ತತ್ವರತ್ನಮಾಲಾ
 (ಮೂಲಸಹಿತ ಕನ್ನಡ ಅರ್ಥಾನುವಾದ)

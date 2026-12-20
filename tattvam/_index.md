@@ -8,7 +8,12 @@ title = "+तत्त्वम्"
 4. jiva-jada
 5. jada-jada
 
-> **TODO: Pending details** — paid-LLM proofreading pending for:
-> - `satyadharma-tIrthaH_sattattva-ratna-mAlA_kn_bhIma-rAvaH.md` — paid Kannada-native proofread + prakaraṇa headings pending; see file top.
-> - `setu-mAdhavAchAryaH_tattva-kaustubha-kulisham.md` — paid/human Sanskrit+English proofread, hyphenation & headings pending; see file top.
-> Remove when the pending pass is completed; details in each file.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending for:
+
+- `satyadharma-tIrthaH_sattattva-ratna-mAlA_kn_bhIma-rAvaH.md` — paid Kannada-native proofread + prakaraṇa headings pending; see file top.
+- `setu-mAdhavAchAryaH_tattva-kaustubha-kulisham.md` — paid/human Sanskrit+English proofread, hyphenation & headings pending; see file top.
+
+Remove when the pending pass is completed; details in each file.
+</details>

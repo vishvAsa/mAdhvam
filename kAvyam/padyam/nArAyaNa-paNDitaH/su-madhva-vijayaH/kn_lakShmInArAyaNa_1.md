@@ -5,11 +5,15 @@ unicode_script = "kannada"
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/mAdhvaH/nArAyaNa-paNDitAchAryaH/sumadhva-vijayaH.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (Kannada prose left unhyphenated; no proofreader stamp).
-> - Pending (paid, Kannada): native-level contextual proofread of Kannada anuvāda/vivaraṇa and sarga 1–7 headings/interleaving.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (Kannada prose left unhyphenated; no proofreader stamp).
+- Pending (paid, Kannada): native-level contextual proofread of Kannada anuvāda/vivaraṇa and sarga 1–7 headings/interleaving.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 ಶ್ರೀಮತ್ಕವಿಕುಲತಿಲಕ-ಶ್ರೀತ್ರಿವಿಕ್ರಮಪಂಡಿತಾಚಾರ್ಯ ಸುತ ಶ್ರೀಮನ್ನಾರಾಯಣಪಂಡಿತಾಚಾರ್ಯವಿರಚಿತ
 ಶ್ರೀಸುಮಧ್ವವಿಜಯ
